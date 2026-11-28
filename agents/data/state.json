@@ -2,14 +2,35 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1795862870675,
-      "lastOk": 1795862870675,
+      "lastRun": 1795892706202,
+      "lastOk": 1795892706202,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "2 of 20 items match /claude|anthropic|llm|agent/",
+      "lastLine": "3 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
       "events": [
+        {
+          "t": 1795870215000,
+          "level": "notable",
+          "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+          "detail": "TLDR : Atkinson Hyperlegible Mono alternativeLuciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle (typographies.fr)Please tell me what you think ",
+          "url": "https://scriptor-pro.github.io/luciole-mono/"
+        },
+        {
+          "t": 1795867024000,
+          "level": "notable",
+          "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+          "detail": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 165 # Comments: 58",
+          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+        },
+        {
+          "t": 1795862260000,
+          "level": "notable",
+          "title": "Claude Code sabotage: preliminary benchmarking",
+          "detail": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 652 # Comments: 221",
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+        },
         {
           "t": 1795855029000,
           "level": "notable",
@@ -408,35 +429,14 @@
           "title": "Show HN: Mastra Factory, the open-source software factory we use to build Mastra",
           "detail": "Hi HN, we're Shane, Sam, and Abhi.Almost two years ago, we shared Mastra, our open-source TypeScript agent framework, on Show HN: https://news.ycombinator.com/item?id=43103073. It got a few hundred upvotes; a couple of weeks later our downloads had doubled, and we were off to the races.Today we're s",
           "url": "https://news.ycombinator.com/item?id=50548660"
-        },
-        {
-          "t": 1795016974000,
-          "level": "notable",
-          "title": "AI agents ask better questions than KPMG accountants in audit trial",
-          "detail": "Article URL: https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/ Comments URL: https://news.ycombinator.com/item?id=50547777 Points: 259 # Comments: 124",
-          "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/"
-        },
-        {
-          "t": 1794973663000,
-          "level": "notable",
-          "title": "Claude was trained on protein sequences at scale",
-          "detail": "Article URL: http://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences/ Comments URL: https://news.ycombinator.com/item?id=50541619 Points: 108 # Comments: 45",
-          "url": "http://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences/"
-        },
-        {
-          "t": 1794950172000,
-          "level": "notable",
-          "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
-          "detail": "Article URL: https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/ Comments URL: https://news.ycombinator.com/item?id=50538303 Points: 248 # Comments: 335",
-          "url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/"
         }
       ],
       "notifiedAt": {},
       "memo": {}
     },
     "claude-code-releases": {
-      "lastRun": 1795862871044,
-      "lastOk": 1795862871044,
+      "lastRun": 1795892706681,
+      "lastOk": 1795892706681,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "latest is anthropics/claude-code v2.1.332",
@@ -868,8 +868,8 @@
       "memo": {}
     },
     "career": {
-      "lastRun": 1795831715429,
-      "lastOk": 1795831715429,
+      "lastRun": 1795892706682,
+      "lastOk": 1795892706682,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "2 active goals · 1/6 milestones · 2 drifting",
@@ -1382,9 +1382,76 @@
         {
           "t": 1795831715429,
           "v": 17
+        },
+        {
+          "t": 1795892706682,
+          "v": 17
         }
       ],
       "events": [
+        {
+          "t": 1795892706682,
+          "level": "notable",
+          "title": "Log 50 supervised procedures — 33 days left",
+          "detail": "Finish fellowship strong, due 2026-12-31.",
+          "url": ""
+        },
+        {
+          "t": 1795892706682,
+          "level": "notable",
+          "title": "Present at the departmental meeting is past its date",
+          "detail": "Finish fellowship strong — was due 2026-11-15.",
+          "url": ""
+        },
+        {
+          "t": 1795892706682,
+          "level": "notable",
+          "title": "Mid-year review with supervisor — 64 days left",
+          "detail": "Finish fellowship strong, due 2027-01-31.",
+          "url": ""
+        },
+        {
+          "t": 1795892706682,
+          "level": "notable",
+          "title": "Finish fellowship strong hasn't moved in 88 days",
+          "detail": "Last note was 2026-09-01. Either it's still a goal and it needs an hour this week, or it isn't and it should come off the list.",
+          "url": ""
+        },
+        {
+          "t": 1795892706682,
+          "level": "notable",
+          "title": "✓ Protocol approved",
+          "detail": "First-author paper submitted — finished 2026-08-20.",
+          "url": ""
+        },
+        {
+          "t": 1795892706682,
+          "level": "notable",
+          "title": "Data collection complete — 17 days left",
+          "detail": "First-author paper submitted, due 2026-12-15.",
+          "url": ""
+        },
+        {
+          "t": 1795892706682,
+          "level": "notable",
+          "title": "Draft to co-authors — 65 days left",
+          "detail": "First-author paper submitted, due 2027-02-01.",
+          "url": ""
+        },
+        {
+          "t": 1795892706682,
+          "level": "notable",
+          "title": "First-author paper submitted hasn't moved in 100 days",
+          "detail": "Last note was 2026-08-20. Either it's still a goal and it needs an hour this week, or it isn't and it should come off the list.",
+          "url": ""
+        },
+        {
+          "t": 1795892706682,
+          "level": "notable",
+          "title": "Time for a goals review",
+          "detail": "It's been 150 days since 2026-07-01. Re-read the list, cut what's dead, set the next milestones.",
+          "url": ""
+        },
         {
           "t": 1795831715429,
           "level": "notable",
@@ -1741,69 +1808,6 @@
           "title": "Data collection complete — 21 days left",
           "detail": "First-author paper submitted, due 2026-12-15.",
           "url": ""
-        },
-        {
-          "t": 1795503816113,
-          "level": "notable",
-          "title": "Draft to co-authors — 69 days left",
-          "detail": "First-author paper submitted, due 2027-02-01.",
-          "url": ""
-        },
-        {
-          "t": 1795503816113,
-          "level": "notable",
-          "title": "First-author paper submitted hasn't moved in 96 days",
-          "detail": "Last note was 2026-08-20. Either it's still a goal and it needs an hour this week, or it isn't and it should come off the list.",
-          "url": ""
-        },
-        {
-          "t": 1795503816113,
-          "level": "notable",
-          "title": "Time for a goals review",
-          "detail": "It's been 146 days since 2026-07-01. Re-read the list, cut what's dead, set the next milestones.",
-          "url": ""
-        },
-        {
-          "t": 1795432145653,
-          "level": "notable",
-          "title": "Log 50 supervised procedures — 38 days left",
-          "detail": "Finish fellowship strong, due 2026-12-31.",
-          "url": ""
-        },
-        {
-          "t": 1795432145653,
-          "level": "notable",
-          "title": "Present at the departmental meeting is past its date",
-          "detail": "Finish fellowship strong — was due 2026-11-15.",
-          "url": ""
-        },
-        {
-          "t": 1795432145653,
-          "level": "notable",
-          "title": "Mid-year review with supervisor — 69 days left",
-          "detail": "Finish fellowship strong, due 2027-01-31.",
-          "url": ""
-        },
-        {
-          "t": 1795432145653,
-          "level": "notable",
-          "title": "Finish fellowship strong hasn't moved in 83 days",
-          "detail": "Last note was 2026-09-01. Either it's still a goal and it needs an hour this week, or it isn't and it should come off the list.",
-          "url": ""
-        },
-        {
-          "t": 1795432145653,
-          "level": "notable",
-          "title": "✓ Protocol approved",
-          "detail": "First-author paper submitted — finished 2026-08-20.",
-          "url": ""
-        },
-        {
-          "t": 1795432145653,
-          "level": "notable",
-          "title": "Data collection complete — 22 days left",
-          "detail": "First-author paper submitted, due 2026-12-15.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
@@ -1812,8 +1816,8 @@
       }
     },
     "reading": {
-      "lastRun": 1795831715430,
-      "lastOk": 1795831715430,
+      "lastRun": 1795892706683,
+      "lastOk": 1795892706683,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "3 unread (~8 hours) · 0 finished · 0 in the last month",
@@ -2326,9 +2330,34 @@
         {
           "t": 1795831715430,
           "v": 3
+        },
+        {
+          "t": 1795892706683,
+          "v": 3
         }
       ],
       "events": [
+        {
+          "t": 1795892706683,
+          "level": "notable",
+          "title": "Read next — Current society guideline — read the update in full, not the summary",
+          "detail": "about 60 min · core · on the list 119 days",
+          "url": ""
+        },
+        {
+          "t": 1795892706683,
+          "level": "notable",
+          "title": "Read next — Survival analysis, properly this time",
+          "detail": "about 45 min · research methods · already started",
+          "url": ""
+        },
+        {
+          "t": 1795892706683,
+          "level": "notable",
+          "title": "Still unread after 211 days — A book that has nothing to do with work",
+          "detail": "It's allowed to come off the list. That's not the same as failing to read it.",
+          "url": ""
+        },
         {
           "t": 1795831715430,
           "level": "notable",
@@ -2727,27 +2756,6 @@
           "title": "Still unread after 198 days — A book that has nothing to do with work",
           "detail": "It's allowed to come off the list. That's not the same as failing to read it.",
           "url": ""
-        },
-        {
-          "t": 1794684381714,
-          "level": "notable",
-          "title": "Read next — Current society guideline — read the update in full, not the summary",
-          "detail": "about 60 min · core · on the list 105 days",
-          "url": ""
-        },
-        {
-          "t": 1794684381714,
-          "level": "notable",
-          "title": "Read next — Survival analysis, properly this time",
-          "detail": "about 45 min · research methods · already started",
-          "url": ""
-        },
-        {
-          "t": 1794684381714,
-          "level": "notable",
-          "title": "Still unread after 197 days — A book that has nothing to do with work",
-          "detail": "It's allowed to come off the list. That's not the same as failing to read it.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
@@ -2756,8 +2764,8 @@
       }
     },
     "training": {
-      "lastRun": 1795831715430,
-      "lastOk": 1795831715430,
+      "lastRun": 1795892706684,
+      "lastOk": 1795892706684,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "0/4 this week · 0 min",
@@ -3270,9 +3278,20 @@
         {
           "t": 1795831715430,
           "v": 0
+        },
+        {
+          "t": 1795892706684,
+          "v": 0
         }
       ],
       "events": [
+        {
+          "t": 1795892706684,
+          "level": "notable",
+          "title": "80 days since the last session",
+          "detail": "That was run on 2026-09-09. Rest is part of it — this is just the point you asked to be told.",
+          "url": ""
+        },
         {
           "t": 1795831715430,
           "level": "notable",
@@ -3685,13 +3704,6 @@
           "title": "42 days since the last session",
           "detail": "That was run on 2026-09-09. Rest is part of it — this is just the point you asked to be told.",
           "url": ""
-        },
-        {
-          "t": 1792578698625,
-          "level": "notable",
-          "title": "42 days since the last session",
-          "detail": "That was run on 2026-09-09. Rest is part of it — this is just the point you asked to be told.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
@@ -3700,11 +3712,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1795862871590,
-      "lastOk": 1795862871590,
+      "lastRun": 1795892707356,
+      "lastOk": 1795892707356,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,959 (+23.3%) · excludes S&P 500 ETF",
+      "lastLine": "$2,972 (+23.9%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -4826,9 +4838,27 @@
         {
           "t": 1795862871591,
           "v": 2958.9
+        },
+        {
+          "t": 1795892707356,
+          "v": 2972.45
         }
       ],
       "events": [
+        {
+          "t": 1795892707345,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1795892707345,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1795862871577,
           "level": "notable",
@@ -5234,31 +5264,25 @@
           "title": "Couldn't price S&P 500 ETF",
           "detail": "fetch failed\nThe total below leaves it out, so it is lower than your real position.",
           "url": ""
-        },
-        {
-          "t": 1795012173732,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
-        },
-        {
-          "t": 1795012173733,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 59178
+          "BTC": 59449
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1795892707356,
+      "ran": 6,
+      "skipped": 4,
+      "failed": 0,
+      "notified": 0,
+      "held": 28
+    },
     {
       "t": 1795862871591,
       "ran": 3,
@@ -6850,14 +6874,6 @@
       "failed": 0,
       "notified": 0,
       "held": 24
-    },
-    {
-      "t": 1791710109429,
-      "ran": 3,
-      "skipped": 7,
-      "failed": 0,
-      "notified": 0,
-      "held": 15
     }
   ]
 }

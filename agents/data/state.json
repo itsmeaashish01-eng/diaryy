@@ -2,10 +2,13 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1795892706202,
+      "lastRun": 1795913228779,
       "lastOk": 1795892706202,
-      "errorCount": 0,
-      "lastError": null,
+      "errorCount": 1,
+      "lastError": {
+        "message": "HTTP 502 Bad Gateway",
+        "t": 1795913228779
+      },
       "lastLine": "3 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
@@ -3712,11 +3715,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1795892707356,
-      "lastOk": 1795892707356,
+      "lastRun": 1795913229420,
+      "lastOk": 1795913229420,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,972 (+23.9%) · excludes S&P 500 ETF",
+      "lastLine": "$2,958 (+23.2%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -4842,9 +4845,27 @@
         {
           "t": 1795892707356,
           "v": 2972.45
+        },
+        {
+          "t": 1795913229420,
+          "v": 2957.95
         }
       ],
       "events": [
+        {
+          "t": 1795913229411,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1795913229411,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1795892707345,
           "level": "notable",
@@ -5250,31 +5271,25 @@
           "title": "Couldn't price S&P 500 ETF",
           "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
           "url": ""
-        },
-        {
-          "t": 1795040211678,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
-        },
-        {
-          "t": 1795040211678,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "fetch failed\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 59449
+          "BTC": 59159
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1795913229420,
+      "ran": 1,
+      "skipped": 8,
+      "failed": 1,
+      "notified": 0,
+      "held": 2
+    },
     {
       "t": 1795892707356,
       "ran": 6,
@@ -6866,14 +6881,6 @@
       "failed": 0,
       "notified": 0,
       "held": 2
-    },
-    {
-      "t": 1791734140698,
-      "ran": 6,
-      "skipped": 4,
-      "failed": 0,
-      "notified": 0,
-      "held": 24
     }
   ]
 }

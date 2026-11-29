@@ -2,14 +2,21 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1795944027553,
-      "lastOk": 1795944027553,
+      "lastRun": 1795975941112,
+      "lastOk": 1795975941112,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "0 of 20 items match /claude|anthropic|llm|agent/",
+      "lastLine": "1 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
       "events": [
+        {
+          "t": 1795949191000,
+          "level": "notable",
+          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+          "detail": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 Comments URL: https://news.ycombinator.com/item?id=50686688 Points: 474 # Comments: 229",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+        },
         {
           "t": 1795870215000,
           "level": "notable",
@@ -422,21 +429,14 @@
           "title": "Launch HN: Maritime (YC F26) – A managed cloud for production AI agents",
           "detail": "Hi HN, we're Ary and Maria, co-founders of Maritime (https://maritime.sh). We're building an agent-native cloud that handles everything from custom environments to lifecycle management for AI agents.Demo: https://www.youtube.com/watch?v=lCWMdBQ96rYThere’s been an explosion of sandbox companies comin",
           "url": "https://news.ycombinator.com/item?id=50549188"
-        },
-        {
-          "t": 1795020822000,
-          "level": "notable",
-          "title": "Show HN: Mastra Factory, the open-source software factory we use to build Mastra",
-          "detail": "Hi HN, we're Shane, Sam, and Abhi.Almost two years ago, we shared Mastra, our open-source TypeScript agent framework, on Show HN: https://news.ycombinator.com/item?id=43103073. It got a few hundred upvotes; a couple of weeks later our downloads had doubled, and we were off to the races.Today we're s",
-          "url": "https://news.ycombinator.com/item?id=50548660"
         }
       ],
       "notifiedAt": {},
       "memo": {}
     },
     "claude-code-releases": {
-      "lastRun": 1795944028070,
-      "lastOk": 1795944028070,
+      "lastRun": 1795975942743,
+      "lastOk": 1795975942743,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "latest is anthropics/claude-code v2.1.332",
@@ -3724,11 +3724,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1795944028704,
-      "lastOk": 1795944028704,
+      "lastRun": 1795975943549,
+      "lastOk": 1795975943549,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,940 (+22.5%) · excludes S&P 500 ETF",
+      "lastLine": "$3,000 (+25.0%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -4862,9 +4862,27 @@
         {
           "t": 1795944028704,
           "v": 2939.75
+        },
+        {
+          "t": 1795975943549,
+          "v": 3000.3
         }
       ],
       "events": [
+        {
+          "t": 1795975943539,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1795975943539,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1795944028696,
           "level": "notable",
@@ -5270,31 +5288,25 @@
           "title": "Couldn't price S&P 500 ETF",
           "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
           "url": ""
-        },
-        {
-          "t": 1795096097075,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
-        },
-        {
-          "t": 1795096097075,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 58795
+          "BTC": 60006
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1795975943549,
+      "ran": 3,
+      "skipped": 7,
+      "failed": 0,
+      "notified": 0,
+      "held": 13
+    },
     {
       "t": 1795944028704,
       "ran": 6,
@@ -6886,14 +6898,6 @@
       "failed": 0,
       "notified": 0,
       "held": 24
-    },
-    {
-      "t": 1791762880934,
-      "ran": 2,
-      "skipped": 8,
-      "failed": 0,
-      "notified": 0,
-      "held": 11
     }
   ]
 }

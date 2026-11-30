@@ -2,14 +2,28 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1795999317030,
-      "lastOk": 1795999317030,
+      "lastRun": 1796034613549,
+      "lastOk": 1796034613549,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "1 of 20 items match /claude|anthropic|llm|agent/",
+      "lastLine": "2 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
       "events": [
+        {
+          "t": 1795995577000,
+          "level": "notable",
+          "title": "Claude and I found a dwarf planet candidate",
+          "detail": "https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 376 # Comments: 149",
+          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+        },
+        {
+          "t": 1795982042000,
+          "level": "notable",
+          "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+          "detail": "Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864 Comments URL: https://news.ycombinator.com/item?id=50691466 Points: 448 # Comments: 394",
+          "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
+        },
         {
           "t": 1795995577000,
           "level": "notable",
@@ -415,28 +429,14 @@
           "title": "LLM assisted reverse engineering",
           "detail": "Article URL: https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering Comments URL: https://news.ycombinator.com/item?id=50553225 Points: 94 # Comments: 28",
           "url": "https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering"
-        },
-        {
-          "t": 1795022788000,
-          "level": "notable",
-          "title": "Launch HN: Maritime (YC F26) – A managed cloud for production AI agents",
-          "detail": "Hi HN, we're Ary and Maria, co-founders of Maritime (https://maritime.sh). We're building an agent-native cloud that handles everything from custom environments to lifecycle management for AI agents.Demo: https://www.youtube.com/watch?v=lCWMdBQ96rYThere’s been an explosion of sandbox companies comin",
-          "url": "https://news.ycombinator.com/item?id=50549188"
-        },
-        {
-          "t": 1795016974000,
-          "level": "notable",
-          "title": "AI agents ask better questions than KPMG accountants in audit trial",
-          "detail": "Article URL: https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/ Comments URL: https://news.ycombinator.com/item?id=50547777 Points: 387 # Comments: 170",
-          "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/"
         }
       ],
       "notifiedAt": {},
       "memo": {}
     },
     "claude-code-releases": {
-      "lastRun": 1795999317372,
-      "lastOk": 1795999317372,
+      "lastRun": 1796034614055,
+      "lastOk": 1796034614055,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "latest is anthropics/claude-code v2.1.332",
@@ -3736,11 +3736,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1795999317898,
-      "lastOk": 1795999317898,
+      "lastRun": 1796034614574,
+      "lastOk": 1796034614574,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,999 (+25.0%) · excludes S&P 500 ETF",
+      "lastLine": "$2,979 (+24.1%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -4882,9 +4882,27 @@
         {
           "t": 1795999317899,
           "v": 2999.3
+        },
+        {
+          "t": 1796034614574,
+          "v": 2979.35
         }
       ],
       "events": [
+        {
+          "t": 1796034614562,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1796034614562,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1795999317885,
           "level": "notable",
@@ -5290,31 +5308,25 @@
           "title": "Couldn't price S&P 500 ETF",
           "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
           "url": ""
-        },
-        {
-          "t": 1795146080094,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
-        },
-        {
-          "t": 1795146080094,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 59986
+          "BTC": 59587
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1796034614574,
+      "ran": 3,
+      "skipped": 7,
+      "failed": 0,
+      "notified": 0,
+      "held": 14
+    },
     {
       "t": 1795999317899,
       "ran": 6,
@@ -6906,14 +6918,6 @@
       "failed": 0,
       "notified": 0,
       "held": 25
-    },
-    {
-      "t": 1791820812008,
-      "ran": 3,
-      "skipped": 7,
-      "failed": 0,
-      "notified": 0,
-      "held": 13
     }
   ]
 }

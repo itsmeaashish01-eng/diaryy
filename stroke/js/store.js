@@ -60,11 +60,23 @@
     await run("topics", "readwrite", (s) => s.delete(id));
   }
 
-  /* The starter topics go in once. Deleting one later must not bring it back. */
+  /* Each starter topic goes in once, remembered by id, so topics added to
+     seed.js later still reach a notebook that already exists, and one you
+     deleted doesn't come back. Version 1 kept only a yes/no flag, and its
+     seed was Grange syndrome alone. */
   async function ensureSeed() {
-    if (await getMeta("seeded")) return;
-    for (const t of ST.seed.seedTopics()) await run("topics", "readwrite", (s) => s.put(t));
-    await setMeta("seeded", true);
+    let done = await getMeta("seededIds");
+    if (!Array.isArray(done)) done = (await getMeta("seeded")) ? ["seed-grange-syndrome"] : [];
+    const have = new Set(done);
+    let added = 0;
+    for (const t of ST.seed.seedTopics()) {
+      if (have.has(t.id)) continue;
+      await run("topics", "readwrite", (s) => s.put(t));
+      have.add(t.id);
+      added++;
+    }
+    if (added || !(await getMeta("seededIds"))) await setMeta("seededIds", [...have]);
+    return added;
   }
 
   /* ---- backup ------------------------------------------------------- */

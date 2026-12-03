@@ -32,8 +32,10 @@ delete any of them. Open `index.html`; there's no build step.
 
 ## Adding a starter topic
 
-Add an object to `SEED` in `js/seed.js`. It only reaches browsers that
-haven't been seeded yet; on an existing notebook, use **New topic**.
+Add a `topic(...)` entry to `SEED` in `js/seed.js` with a new id. Each
+notebook remembers which starter ids it has received, so a new one shows
+up next time the page opens, and one you deleted stays deleted. Don't
+reuse or rename an id: renaming would bring the topic back as a copy.
 
 ## Checks
 

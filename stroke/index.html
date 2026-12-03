@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stroke Notes</title>
+  <meta name="description" content="An editable stroke and neuro-angiography notebook: topics with your own text, photos and links." />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <button class="logo" data-act="home" title="All topics">⚕ Stroke Notes</button>
+    <div class="topbar-right">
+      <button class="icon-btn" data-act="export" title="Export a backup (notes and photos)" aria-label="Export backup">⇩</button>
+      <button class="icon-btn" data-act="import" title="Import a backup" aria-label="Import backup">⇧</button>
+      <button class="icon-btn" data-act="theme" title="Toggle dark mode" aria-label="Toggle dark mode"><span id="darkIcon">☾</span></button>
+      <a class="icon-btn" href="../index.html" title="Back to My Diary" aria-label="Back to My Diary">✦</a>
+    </div>
+  </header>
+
+  <main class="app-main" id="view"></main>
+
+  <footer class="page-foot">
+    <p>
+      Study notes, not clinical guidance. Notes and photos stay in this browser:
+      export a backup now and then. Don't save images or text that identify a patient.
+    </p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Load order matters: each file hangs itself off window.ST -->
+  <script src="js/util.js"></script>
+  <script src="js/seed.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -17,6 +17,7 @@ and it runs.
 | `agents/` | Small watchers that GitHub Actions runs hourly. See `agents/README.md` |
 | `guide/` | RoamGuide, a travel planner that installs as a web app. See `guide/README.md` |
 | `evidence/` | Evidence Desk: capture a clinical answer or paper, get a summary, decision tree and graded reading list. See `evidence/README.md` |
+| `stroke/` | Stroke Notes: an editable stroke and neuro-angio notebook with text, photos and links. See `stroke/README.md` |
 | `guide/ios-app/` | The Capacitor wrapper for the App Store, and the only place with npm dependencies |
 
 Read the README of the app you're changing before you change it. They
@@ -31,8 +32,9 @@ the same steps on Node 20. They are offline and take a few seconds:
 node agents/selftest.mjs
 node guide/selftest.mjs
 node evidence/selftest.mjs
+node stroke/selftest.mjs
 node agents/runner.mjs --validate
-for f in agents/runner.mjs agents/selftest.mjs agents/core/*.mjs agents/types/*.mjs agents/app.js script.js guide/selftest.mjs guide/js/*.js evidence/selftest.mjs evidence/js/*.js; do node --check "$f"; done
+for f in agents/runner.mjs agents/selftest.mjs agents/core/*.mjs agents/types/*.mjs agents/app.js script.js guide/selftest.mjs guide/js/*.js evidence/selftest.mjs evidence/js/*.js stroke/selftest.mjs stroke/js/*.js; do node --check "$f"; done
 ```
 
 The diary and `tracker/` have no test suite. Check a change there by
@@ -45,7 +47,7 @@ opening the page.
   calls the Claude API over raw HTTP for this reason. Don't add a
   `package.json` outside `guide/ios-app/`.
 - **Browser scripts hang off a global**: `window.PT` in `tracker/`,
-  `window.RG` in `guide/`, `window.EV` in `evidence/`. The `<script>` order in each `index.html` matters.
+  `window.RG` in `guide/`, `window.EV` in `evidence/`, `window.ST` in `stroke/`. The `<script>` order in each `index.html` matters.
 - **Each file opens with a header comment** saying what it is, and comments
   explain why rather than what. Match the style of the file you're in.
 - **Render outside text as text.** Anything from a feed, a web page or the

@@ -204,7 +204,6 @@
     };
     const remove = async (i) => {
       const b = t.blocks[i];
-      if ((b.text || b.imageId) && !confirm("Delete this " + (b.type === "image" ? "photo" : b.type) + "?")) return;
       t.blocks.splice(i, 1);
       if (b.imageId) await store.deleteImage(b.imageId);
       save(true); drawBlocks();
@@ -267,7 +266,8 @@
             el("span", { class: "blk-kind", text: { heading: "Heading", text: "Text", link: "Link", image: "Photo" }[b.type] }),
             el("button", { class: "mini", title: "Move up", "aria-label": "Move up", onclick: () => move(i, -1), text: "↑" }),
             el("button", { class: "mini", title: "Move down", "aria-label": "Move down", onclick: () => move(i, 1), text: "↓" }),
-            el("button", { class: "mini danger", title: "Delete", "aria-label": "Delete block", onclick: () => remove(i), text: "✕" })),
+            twoTap(el("button", { class: "mini danger", title: "Delete", "aria-label": "Delete block", text: "✕" }),
+              b.text || b.imageId ? "Delete?" : null, () => remove(i))),
           inner));
       }
       if (!t.blocks.length) blocksEl.append(el("p", { class: "empty", text: "Add text, a heading, a photo or a link below." }));
@@ -301,7 +301,6 @@
     };
 
     const deleteTopic = async () => {
-      if (!confirm("Delete “" + t.title + "” and all its photos? This can't be undone.")) return;
       clearTimeout(timer);
       ST.ui.leaveEdit && ST.ui.leaveEdit();
       await store.deleteTopic(t.id);
@@ -332,13 +331,29 @@
         fileIn),
       el("p", { class: "hint", text: "Tip: paste a screenshot (⌘V) or drag image files onto the page to add them." }),
       el("div", { class: "danger-zone" },
-        el("button", { class: "btn danger", onclick: deleteTopic, text: "Delete topic" }))
+        twoTap(el("button", { class: "btn danger", text: "Delete topic" }),
+          "Tap again to delete this topic and its photos", deleteTopic))
     );
     store.allTopics().then((all) => {
       const dl = el("datalist", { id: "catList" }, [...new Set(all.map((x) => x.category).filter(Boolean))].map((c) => el("option", { value: c })));
       view().append(dl);
     });
     drawBlocks();
+  }
+
+  /* Deleting asks for a second tap instead of confirm(): embedded pages
+     (claude.ai, some in-app browsers) silently block confirm dialogs,
+     which would make delete do nothing. armedText null = no second tap. */
+  function twoTap(btn, armedText, fn) {
+    const label = btn.textContent;
+    let armed = null;
+    btn.addEventListener("click", () => {
+      if (!armedText || armed) { clearTimeout(armed); armed = null; return fn(); }
+      btn.textContent = armedText;
+      btn.classList.add("armed");
+      armed = setTimeout(() => { armed = null; btn.textContent = label; btn.classList.remove("armed"); }, 3000);
+    });
+    return btn;
   }
 
   function grow(ta) {

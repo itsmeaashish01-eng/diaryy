@@ -149,3 +149,5 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .cat-select { flex: 1 1 100%; }
   .topic-bar.sticky { top: 57px; }
 }
+.mini.armed { width: auto; padding: 0 10px; border-color: var(--danger); color: var(--danger); background: var(--danger-bg); }
+.btn.danger.armed { background: var(--danger-bg); }

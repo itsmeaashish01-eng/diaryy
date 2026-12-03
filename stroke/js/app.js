@@ -10,7 +10,8 @@
      than with the notes. Wrapped: private windows can refuse storage. */
   const getTheme = () => { try { return localStorage.getItem("stroke.theme") || ""; } catch (e) { return ""; } };
   function applyTheme() {
-    const pref = getTheme();
+    /* A host page (claude.ai) may set data-theme on <html>; that wins. */
+    const pref = document.documentElement.getAttribute("data-theme") || getTheme();
     const dark = pref ? pref === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
     document.body.classList.toggle("dark", dark);
     document.getElementById("darkIcon").textContent = dark ? "☀" : "☾";

@@ -24,35 +24,38 @@
   const SEED = [
     {
       id: "seed-grange-syndrome",
+      rev: 2, // v2: checked against the Stroke Manual page; livedo removed, cardiac and visceral features added
       title: "Grange syndrome",
       category: "Rare & genetic vasculopathies",
-      tags: ["genetic", "yy1ap1", "livedo", "fmd-like", "moyamoya-like", "young stroke"],
+      tags: ["genetic", "yy1ap1", "moyamoya-like", "renovascular", "young stroke"],
       blocks: [
         { type: "link", text: "Stroke Manual — Grange syndrome (source page)",
           url: "https://www.stroke-manual.com/grange-syndrome/" },
+        { type: "link", text: "Stroke Manual quiz — genetic stroke disorders",
+          url: "https://www.stroke-manual.com/quiz-genetic-stroke-disorders/" },
         { type: "text",
-          text: "Starter notes written from general knowledge, not copied from the page. Check each point against the source and the references before relying on it, then edit freely." },
+          text: "Study notes in our own words, checked against the source page (Stroke Manual, reviewed May 2026). Read the page for the full text and references." },
         { type: "heading", text: "What it is" },
         { type: "text",
-          text: "A rare autosomal recessive arteriopathy: stenoses and occlusions of medium-sized arteries (renal, abdominal, coronary, cerebral) in children and young adults, with features outside the vessels — bone fragility, hand anomalies, congenital heart defects and livedo.\n\nFirst described in one family by Grange et al. (1998). Biallelic loss-of-function variants in YY1AP1 were identified as the cause by Guo et al. (2017)." },
+          text: "A very rare autosomal recessive disease with severe occlusive arterial disease starting in childhood or young adulthood. First described in 1998 (Grange et al.).\n\nCause: biallelic (homozygous or compound heterozygous) loss-of-function variants in YY1AP1, on chromosome 1q22. Parents are healthy carriers. The protein matters for smooth muscle cell growth and differentiation in the vessel wall; how that turns into stenosis is not fully worked out." },
         { type: "heading", text: "Clinical picture" },
         { type: "text",
-          text: "• Early hypertension, often renovascular (renal artery stenosis)\n• Stroke / TIA at a young age; may be the presenting event\n• Livedo racemosa or reticularis (Sneddon-like skin)\n• Bone: osteopenia, fractures\n• Hands: brachydactyly, syndactyly\n• Congenital heart disease in some\n• Learning difficulties in some" },
+          text: "Vascular:\n• Stroke / TIA, and SAH\n• Renovascular hypertension (one or both renal arteries)\n• Coronary artery disease\n• Coeliac artery stenosis (postprandial abdominal pain)\n\nVariable, may be absent:\n• Brachydactyly, syndactyly\n• Fragile bones\n• Heart defects, ECG abnormalities\n• Migraine, learning difficulties\n\nMilder, later-onset forms (vascular disease without bone or developmental features) are reported." },
         { type: "heading", text: "Imaging and angiography" },
         { type: "text",
-          text: "• Multifocal stenosis/occlusion of intracranial and extracranial arteries; can look moyamoya-like with collaterals\n• Fibromuscular dysplasia-like changes in renal and other visceral arteries\n• Aneurysms may coexist\n• Image the whole arterial tree (head-to-pelvis CTA/MRA), not just the symptomatic territory" },
+          text: "• Intracranial: ICA and MCA stenoses with collaterals, a moyamoya-like pattern\n• Vessel-wall MRI: no inflammatory wall enhancement, which helps against vasculitis\n• Extracranial: renal, coeliac and coronary stenoses (Doppler, CTA, MRA or DSA)\n• Isolated intracranial stenosis can be the only finding, which makes diagnosis hard" },
         { type: "heading", text: "When to think of it" },
         { type: "text",
-          text: "Young stroke + renovascular hypertension + livedo, especially with fractures or hand anomalies, or consanguinity / an affected sibling.\n\nDifferential: Sneddon syndrome (incl. ADA2 deficiency), fibromuscular dysplasia, moyamoya disease/syndrome, Takayasu and other vasculitis, NF1 vasculopathy, ACTA2 and other monogenic arteriopathies, antiphospholipid syndrome." },
+          text: "Early-onset arterial stenoses, especially with hand anomalies (brachy-/syndactyly) or fractures, or an affected sibling or consanguinity.\n\nDifferential: moyamoya disease/syndrome, FMD, Takayasu and other vasculitis, NF1 vasculopathy, ACTA2 and other monogenic arteriopathies." },
         { type: "heading", text: "Workup" },
         { type: "text",
-          text: "• Genetic testing: YY1AP1 (usually within a vasculopathy / young-stroke panel or exome)\n• Whole-body arterial imaging; catheter angiography where it changes management\n• Echo, renal function, BP profile\n• Bone density\n• Exclude mimics: inflammatory markers, antiphospholipid antibodies, ADA2 activity where Sneddon-like" },
+          text: "• Genetic testing for biallelic YY1AP1 variants\n• Arterial imaging of head, neck, renal, coeliac and coronary beds\n• ECG regularly (prolonged QT reported)\n• Echocardiography for valve disease and cardiomyopathy" },
         { type: "heading", text: "Management" },
         { type: "text",
-          text: "No disease-specific therapy. Treat the consequences:\n• Blood pressure control; renal revascularisation for significant renovascular disease\n• Stroke secondary prevention individualised to the vascular lesion\n• Cerebral revascularisation (e.g. bypass) considered as for moyamoya when there is haemodynamic failure\n• Bone health, cardiac follow-up\n• Genetic counselling for the family" },
+          text: "No disease-specific treatment.\n• Antiplatelet therapy after ischaemic stroke or TIA\n• Treat vascular risk factors and blood pressure\n• Angioplasty or surgical repair for selected symptomatic extracranial stenoses; renal intervention for hard-to-control renovascular hypertension\n• Moyamoya-like disease: assess perfusion; surgical revascularisation in selected patients\n• Genetic counselling" },
         { type: "heading", text: "References to look up" },
         { type: "text",
-          text: "• Grange DK et al. Am J Med Genet 1998 — original family description\n• Guo DC et al. Am J Hum Genet 2017 — YY1AP1 loss-of-function variants" },
+          text: "• Grange DK et al. 1998 — original description\n• Guo DC et al. Am J Hum Genet 2017 — YY1AP1 identified\n• Volonghi 2012; Alamo 2019; Karakaya 2023 — cited on the source page" },
         { type: "heading", text: "My notes" },
         { type: "text", text: "Add your own cases, angiogram photos and pearls here." },
       ],
@@ -116,6 +119,126 @@
       ["References to look up", "• Joutel et al. — NOTCH3 identified (Nature 1996)\n• European Academy of Neurology guideline on CADASIL (2023)"],
     ]),
   ];
+
+  /* Every education subject on Stroke Manual, as a topic of its own with a
+     link to the page and space for your notes and images. The titles and
+     links are an index; the site's text stays on the site. Listed from its
+     home page in December 2026. Two subjects already have full starter
+     notes above (dissection, CVT), so they get the link there instead. */
+  const SM = "https://www.stroke-manual.com/";
+  const INDEX = [
+    // Anatomy & physiology
+    ["quiz-anatomy-of-cerebral-arteries", "Anatomy of cerebral arteries", "Anatomy & physiology"],
+    ["quiz-anatomical-variants-of-cerebral-circulation", "Anatomical variants of cerebral circulation", "Anatomy & physiology"],
+    ["quiz-embryology-of-cerebral-circulation", "Embryology of cerebral circulation", "Anatomy & physiology"],
+    ["quiz-ischemic-stroke-pathophysiology", "Ischemic stroke pathophysiology", "Anatomy & physiology"],
+    ["quiz-penumbra", "Penumbra", "Anatomy & physiology"],
+    ["quiz-reperfusion-hyperperfusion-no-reflow", "Reperfusion, hyperperfusion and no-reflow", "Anatomy & physiology"],
+    ["core-blood-brain-barrier-disruption-in-acute-ischemic-stroke", "Core blood–brain barrier disruption in acute ischemic stroke", "Anatomy & physiology"],
+    ["quiz-afferent-pathways", "Afferent pathways", "Anatomy & physiology"],
+    ["quiz-efferent-pathways", "Efferent pathways", "Anatomy & physiology"],
+    // Examination & syndromes
+    ["quiz-basic-neurological-examination", "Basic neurological examination", "Examination & syndromes"],
+    ["quiz-stroke-signs-and-symptoms", "Stroke signs and symptoms", "Examination & syndromes"],
+    ["quiz-brainstem-syndromes", "Brainstem syndromes", "Examination & syndromes"],
+    ["quiz-brainstem-reflexes", "Brainstem reflexes", "Examination & syndromes"],
+    ["quiz-pupillary-light-reflex", "Pupillary light reflex", "Examination & syndromes"],
+    ["quiz-oculomotor-nerves", "Oculomotor nerves", "Examination & syndromes"],
+    ["quiz-diplopia", "Diplopia", "Examination & syndromes"],
+    ["quiz-visual-pathway", "Visual pathway", "Examination & syndromes"],
+    ["quiz-visual-impairment", "Visual impairment", "Examination & syndromes"],
+    ["quiz-abnormal-posturing", "Abnormal posturing", "Examination & syndromes"],
+    ["quiz-spinal-cord-syndromes", "Spinal cord syndromes", "Examination & syndromes"],
+    ["quiz-stroke-mimics", "Stroke mimics", "Examination & syndromes"],
+    ["quiz-scales-and-scores", "Scales and scores", "Examination & syndromes"],
+    ["quiz-intracranial-hypertension", "Intracranial hypertension", "Examination & syndromes"],
+    ["quiz-brain-death-death-by-neurologic-criteria", "Brain death / death by neurologic criteria", "Examination & syndromes"],
+    // Imaging
+    ["quiz-ct-angiography", "CT angiography", "Imaging"],
+    ["quiz-ct-perfusion", "CT perfusion", "Imaging"],
+    ["quiz-magnetic-resonance-imaging", "Magnetic resonance imaging (MRI)", "Imaging"],
+    ["quiz-dwi-in-acute-stroke", "DWI in acute stroke", "Imaging"],
+    ["quiz-mri-diagnosis-of-intracerebral-hemorrhage", "MRI diagnosis of intracerebral hemorrhage", "Imaging"],
+    ["vessel-wall-mri-in-cerebrovascular-disease", "Vessel-wall MRI in cerebrovascular disease", "Imaging"],
+    ["quiz-transcranial-sonography-tccd-tcd", "Transcranial sonography (TCCD/TCD)", "Imaging"],
+    ["quiz-physical-principles-of-ultrasound", "Physical principles of ultrasound", "Imaging"],
+    ["quiz-physical-principles-of-ultrasound-ii-modes", "Physical principles of ultrasound II (modes)", "Imaging"],
+    ["quiz-imaging-cases", "Radiology training cases", "Imaging"],
+    // Acute ischemic stroke
+    ["quiz-aha-asa-guidelines-acute-stroke", "AHA/ASA acute stroke guidelines 2026", "Acute ischemic stroke"],
+    ["quiz-fibrinolytic-drugs", "Fibrinolytic drugs", "Acute ischemic stroke"],
+    ["quiz-tenecteplase", "Tenecteplase", "Acute ischemic stroke"],
+    ["quiz-contraindications-to-thrombolysis", "Contraindications to thrombolysis", "Acute ischemic stroke"],
+    ["quiz-mechanical-recanalization", "Mechanical recanalization", "Acute ischemic stroke"],
+    ["stroke-trials-mechanical-recanalization", "Mechanical recanalization trials", "Acute ischemic stroke"],
+    ["quiz-recanalization-in-an-extended-time-window", "Recanalization in an extended time window", "Acute ischemic stroke"],
+    ["quiz-hemorrhagic-complications-in-acute-ischemic-stroke", "Hemorrhagic complications in acute ischemic stroke", "Acute ischemic stroke"],
+    ["quiz-acute-stroke-complications", "Acute stroke complications", "Acute ischemic stroke"],
+    ["quiz-post-stroke-recrudescence-stroke-recurrence-and-stroke-in-evolution", "Post-stroke recrudescence, recurrence and stroke in evolution", "Acute ischemic stroke"],
+    ["quiz-blood-pressure-management", "Blood pressure management", "Acute ischemic stroke"],
+    // Causes of ischemic stroke
+    ["quiz-toast-classification", "TOAST classification", "Causes of ischemic stroke"],
+    ["quiz-atherosclerosis", "Atherosclerosis", "Causes of ischemic stroke"],
+    ["quiz-cardioembolic-stroke", "Cardioembolic stroke", "Causes of ischemic stroke"],
+    ["quiz-patent-foramen-ovale-pfo", "Patent foramen ovale (PFO)", "Causes of ischemic stroke"],
+    ["quiz-transient-ischemic-attack-tia", "Transient ischemic attack (TIA)", "Causes of ischemic stroke"],
+    ["quiz-vasculitides", "Less common vasculitides", "Causes of ischemic stroke"],
+    ["quiz-giant-cell-arteritis", "Giant cell arteritis", "Causes of ischemic stroke"],
+    ["quiz-connective-tissue-disorders", "Connective tissue disorders", "Causes of ischemic stroke"],
+    ["quiz-inherited-thrombophilia", "Inherited thrombophilia", "Causes of ischemic stroke"],
+    ["quiz-uncommon-causes-of-ischemic-stroke", "Uncommon causes of ischemic stroke", "Causes of ischemic stroke"],
+    ["quiz-cerebrovascular-events-following-cardiac-interventions", "Cerebrovascular events after cardiac interventions", "Causes of ischemic stroke"],
+    ["quiz-central-retinal-artery-occlusion-crao", "Central retinal artery occlusion (CRAO)", "Causes of ischemic stroke"],
+    ["quiz-vascular-ocular-disorders", "Vascular ocular disorders", "Causes of ischemic stroke"],
+    // Prevention & drugs
+    ["quiz-antiplatelet-therapy", "Antiplatelet therapy", "Prevention & drugs"],
+    ["quiz-direct-oral-anticoagulants-doacs", "Direct oral anticoagulants (DOACs)", "Prevention & drugs"],
+    ["quiz-low-molecular-weight-heparin-lmwh", "Low molecular weight heparin (LMWH)", "Prevention & drugs"],
+    ["quiz-switching-of-antithrombotic-therapy", "Switching antithrombotic therapy", "Prevention & drugs"],
+    ["quiz-factor-xi-xia-inhibitors", "Factor XIa inhibitors in stroke prevention", "Prevention & drugs"],
+    ["quiz-management-of-hyperlipidemia", "Management of hyperlipidemia", "Prevention & drugs"],
+    ["quiz-inclisiran-leqvio", "Inclisiran (Leqvio)", "Prevention & drugs"],
+    ["quiz-peripartum-management", "Peripartum management after prior stroke", "Prevention & drugs"],
+    // Revascularisation & interventions
+    ["quiz-carotid-endarterectomy", "Carotid endarterectomy (CEA)", "Revascularisation & interventions"],
+    ["quiz-angioplasty-and-stenting", "Angioplasty and stenting", "Revascularisation & interventions"],
+    ["quiz-ec-ic-bypass", "EC–IC bypass", "Revascularisation & interventions"],
+    ["quiz-neurointerventions", "Neurointerventions", "Revascularisation & interventions"],
+    // Haemorrhagic stroke
+    ["quiz-sources-of-intracerebral-hemorrhage", "Sources of intracerebral hemorrhage", "Haemorrhagic stroke"],
+    ["quiz-management-of-an-acute-intracerebral-hemorrhage", "Management of acute ICH", "Haemorrhagic stroke"],
+    ["quiz-diagnosis-of-subarachnoid-hemorrhage", "Diagnosis of subarachnoid hemorrhage", "Haemorrhagic stroke"],
+    ["quiz-management-of-subarachnoid-hemorrhage", "Management of subarachnoid hemorrhage", "Haemorrhagic stroke"],
+    // Recovery
+    ["quiz-consequences-of-stroke", "Consequences of stroke", "Recovery"],
+    // Practice
+    ["quiz-clinical-case-1", "Clinical case #1", "Practice"],
+    ["quiz-random-questions-for-quick-training", "Random 10 questions for quick training", "Practice"],
+  ];
+  for (const [slug, title, category] of INDEX)
+    SEED.push({
+      id: "sm-" + slug,
+      title,
+      category,
+      tags: ["stroke manual"],
+      blocks: [
+        { type: "link", text: "Open on Stroke Manual: " + title, url: SM + slug + "/" },
+        { type: "text", text: "Read the page on Stroke Manual, then write your own notes, key images and pearls here." },
+        { type: "heading", text: "My notes" },
+        { type: "text", text: "" },
+      ],
+    });
+
+  /* Topics with full notes that also have a Stroke Manual page. */
+  const EXTRA_LINKS = {
+    "seed-cervical-dissection": ["quiz-arterial-dissection", "Stroke Manual quiz — arterial dissection"],
+    "seed-cvt": ["quiz-cvst", "Stroke Manual quiz — cerebral venous sinus thrombosis"],
+    "seed-cadasil": ["quiz-genetic-stroke-disorders", "Stroke Manual quiz — genetic stroke disorders"],
+  };
+  for (const t of SEED) {
+    const x = EXTRA_LINKS[t.id];
+    if (x) t.blocks.splice(1, 0, { type: "link", text: x[1], url: SM + x[0] + "/" });
+  }
 
   function seedTopics() {
     const now = Date.now();

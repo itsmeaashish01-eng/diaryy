@@ -60,23 +60,36 @@
     await run("topics", "readwrite", (s) => s.delete(id));
   }
 
-  /* Each starter topic goes in once, remembered by id, so topics added to
-     seed.js later still reach a notebook that already exists, and one you
-     deleted doesn't come back. Version 1 kept only a yes/no flag, and its
-     seed was Grange syndrome alone. */
+  /* Each starter topic goes in once, remembered by id and revision, so
+     topics added to seed.js later reach a notebook that already exists,
+     and one you deleted doesn't come back. When a starter topic's `rev`
+     goes up, the new text replaces the old only if you never edited it
+     (seeded topics are stored with updated === created; any save of
+     yours moves `updated`). Older notebooks kept a yes/no flag (v1) or a
+     list of ids (v2); both count as revision 1. */
   async function ensureSeed() {
-    let done = await getMeta("seededIds");
-    if (!Array.isArray(done)) done = (await getMeta("seeded")) ? ["seed-grange-syndrome"] : [];
-    const have = new Set(done);
-    let added = 0;
-    for (const t of ST.seed.seedTopics()) {
-      if (have.has(t.id)) continue;
-      await run("topics", "readwrite", (s) => s.put(t));
-      have.add(t.id);
-      added++;
+    let revs = await getMeta("seededRevs");
+    if (!revs || typeof revs !== "object") {
+      revs = {};
+      const ids = await getMeta("seededIds");
+      if (Array.isArray(ids)) ids.forEach((id) => { revs[id] = 1; });
+      else if (await getMeta("seeded")) revs["seed-grange-syndrome"] = 1;
     }
-    if (added || !(await getMeta("seededIds"))) await setMeta("seededIds", [...have]);
-    return added;
+    let changed = 0;
+    for (const t of ST.seed.seedTopics()) {
+      const rev = t.rev || 1;
+      if (revs[t.id] >= rev) continue;
+      if (revs[t.id]) {
+        const mine = await getTopic(t.id);
+        if (!mine) { revs[t.id] = rev; changed++; continue; } // you deleted it
+        if (mine.updated !== mine.created) { revs[t.id] = rev; changed++; continue; } // you edited it
+      }
+      await run("topics", "readwrite", (s) => s.put(t));
+      revs[t.id] = rev;
+      changed++;
+    }
+    if (changed || !(await getMeta("seededRevs"))) await setMeta("seededRevs", revs);
+    return changed;
   }
 
   /* ---- backup ------------------------------------------------------- */

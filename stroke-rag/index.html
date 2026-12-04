@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stroke Library — search your own sources</title>
+  <meta name="description" content="Search your stroke guidelines and teaching files by passage, with class of recommendation and level of evidence." />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-left">
+      <span class="logo">✚ Stroke Library</span>
+      <nav class="nav-tabs" aria-label="Main">
+        <button class="nav-tab is-on" data-view="search">Search</button>
+        <button class="nav-tab" data-view="sources">Sources</button>
+        <button class="nav-tab" data-view="load">Library file</button>
+      </nav>
+    </div>
+    <div class="topbar-right">
+      <button class="icon-btn" data-act="theme" title="Toggle dark mode" aria-label="Toggle dark mode">☾</button>
+      <a class="icon-btn" href="../index.html" title="Back to My Diary" aria-label="Back to My Diary">✦</a>
+    </div>
+  </header>
+
+  <main class="app-main" id="view"><!-- drawn by app.js --></main>
+
+  <footer class="page-foot">
+    <p>
+      Finds passages in your own sources and shows them as written. It does not decide
+      anything: read the passage, check the date, and use your judgement.
+    </p>
+  </footer>
+
+  <script src="js/engine.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

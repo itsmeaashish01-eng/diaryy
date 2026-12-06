@@ -2,14 +2,21 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1796549120730,
-      "lastOk": 1796549120730,
+      "lastRun": 1796580569615,
+      "lastOk": 1796580569615,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "4 of 20 items match /claude|anthropic|llm|agent/",
+      "lastLine": "1 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
       "events": [
+        {
+          "t": 1796564171000,
+          "level": "notable",
+          "title": "LLM UI Smells and How to Avoid Them",
+          "detail": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 311 # Comments: 145",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+        },
         {
           "t": 1796524200000,
           "level": "notable",
@@ -422,21 +429,14 @@
           "title": "VP ≠ VNP over Every Field",
           "detail": "Article URL: https://github.com/anthropics/formal-math/tree/main/vp-vnp Comments URL: https://news.ycombinator.com/item?id=50620102 Points: 47 # Comments: 17",
           "url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp"
-        },
-        {
-          "t": 1795454365000,
-          "level": "notable",
-          "title": "How should an LLM see a computer?",
-          "detail": "Article URL: https://www.greptile.com/blog/trex-computer-use Comments URL: https://news.ycombinator.com/item?id=50615520 Points: 35 # Comments: 20",
-          "url": "https://www.greptile.com/blog/trex-computer-use"
         }
       ],
       "notifiedAt": {},
       "memo": {}
     },
     "claude-code-releases": {
-      "lastRun": 1796549121458,
-      "lastOk": 1796549121458,
+      "lastRun": 1796580570016,
+      "lastOk": 1796580570016,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "latest is anthropics/claude-code v2.1.337",
@@ -794,6 +794,13 @@
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.328"
         },
         {
+          "t": 1796412332000,
+          "level": "notable",
+          "title": "anthropics/claude-code v2.1.337",
+          "detail": "## What's changed\n\n- Added `overflowY=\"scroll\"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown\n- Added `/plugin install <git address>` in the terminal: type or paste a `git@`, `https://` or `owner/repo` address to install a plugin and use it right away\n- Added picture cards for mods: in the terminal, a `Button` can hol",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
+        },
+        {
           "t": 1796328971000,
           "level": "notable",
           "title": "anthropics/claude-code v2.1.336",
@@ -855,13 +862,6 @@
           "title": "anthropics/claude-code v2.1.328",
           "detail": "## What's changed\n\n- Added auto mode for Claude Opus 4.6 and Sonnet 4.6 on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude apps gateway; interactive sessions with no permission mode start in it\n- Added `\"onFailure\": \"block\"` for `mcp_tool` hooks, as for command and HTTP hooks: a hook whose call fails blocks the action\n- Added a warning when a message from a session that",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.328"
-        },
-        {
-          "t": 1794957465000,
-          "level": "notable",
-          "title": "anthropics/claude-code v2.1.327",
-          "detail": "## What's changed\n\n- Added a confirmation before `/install-github-app` changes a repository\n- Added `claude mcp add-json <name> -` to read the server's JSON from stdin, so tokens can stay off the command line; not available inside a Claude Code session\n- Added a line when a resumed session's earlier messages can't be loaded\n- Added a list in `/status` of broken agent, skill, command and output sty",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.327"
         }
       ],
       "notifiedAt": {},
@@ -3832,11 +3832,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1796549122238,
-      "lastOk": 1796549122238,
+      "lastRun": 1796580570837,
+      "lastOk": 1796580570837,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,197 (-8.5%) · excludes S&P 500 ETF",
+      "lastLine": "$2,327 (-3.0%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -5026,9 +5026,34 @@
         {
           "t": 1796549122238,
           "v": 2197
+        },
+        {
+          "t": 1796580570837,
+          "v": 2327.2
         }
       ],
       "events": [
+        {
+          "t": 1796580570837,
+          "level": "notable",
+          "title": "Bitcoin up 5.9%",
+          "detail": "$43,940 → $46,544 since the last check.",
+          "url": ""
+        },
+        {
+          "t": 1796580570837,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1796580570837,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1796549122225,
           "level": "notable",
@@ -5427,38 +5452,25 @@
           "title": "Couldn't price S&P 500 ETF",
           "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
           "url": ""
-        },
-        {
-          "t": 1795546991304,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
-        },
-        {
-          "t": 1795546991305,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
-        },
-        {
-          "t": 1795503816786,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 43940
+          "BTC": 46544
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1796580570837,
+      "ran": 3,
+      "skipped": 7,
+      "failed": 0,
+      "notified": 0,
+      "held": 14
+    },
     {
       "t": 1796549122238,
       "ran": 6,
@@ -7050,14 +7062,6 @@
       "failed": 0,
       "notified": 0,
       "held": 16
-    },
-    {
-      "t": 1792045301260,
-      "ran": 3,
-      "skipped": 7,
-      "failed": 0,
-      "notified": 0,
-      "held": 15
     }
   ]
 }

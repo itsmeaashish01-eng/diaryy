@@ -29,6 +29,36 @@
   "seeded": true,
   "alerts": [
     {
+      "id": "mxbrzlxz-az2zcz",
+      "watchId": "seed-demo",
+      "watchLabel": "Demo fare — checks with no network needed",
+      "kind": "flight",
+      "ruleType": "dropPct",
+      "ruleLabel": "Falls % below its recent average",
+      "severity": "good",
+      "message": "Down 11.6% vs its recent average — now $214.33",
+      "price": 214.33,
+      "currency": "USD",
+      "t": 1796557566167,
+      "read": false,
+      "kindLabel": "Flight"
+    },
+    {
+      "id": "mxbrzlxx-p6qsoj",
+      "watchId": "seed-btc",
+      "watchLabel": "Bitcoin",
+      "kind": "crypto",
+      "ruleType": "dropPct",
+      "ruleLabel": "Falls % below its recent average",
+      "severity": "good",
+      "message": "Down 14.1% vs its recent average — now $45,091",
+      "price": 45091,
+      "currency": "USD",
+      "t": 1796557566165,
+      "read": false,
+      "kindLabel": "Crypto"
+    },
+    {
       "id": "mxb9mbnx-uofwch",
       "watchId": "seed-demo",
       "watchLabel": "Demo fare — checks with no network needed",
@@ -3598,15 +3628,19 @@
         {
           "t": 1796526713211,
           "p": 44088
+        },
+        {
+          "t": 1796557566152,
+          "p": 45091
         }
       ],
-      "lastCheck": 1796526713211,
+      "lastCheck": 1796557566152,
       "nextCheck": null,
       "errorCount": 0,
       "lastError": null,
       "lastAlertAt": {
         "risePct": 1790142975862,
-        "dropPct": 1796507528890
+        "dropPct": 1796557566165
       },
       "cooldownMin": 360,
       "notes": "Live source, no API key. Checked automatically every hour."
@@ -6278,14 +6312,21 @@
           "meta": {
             "simulated": true
           }
+        },
+        {
+          "t": 1796557566167,
+          "p": 214.33,
+          "meta": {
+            "simulated": true
+          }
         }
       ],
-      "lastCheck": 1796526713228,
+      "lastCheck": 1796557566167,
       "nextCheck": null,
       "errorCount": 0,
       "lastError": null,
       "lastAlertAt": {
-        "dropPct": 1796526713229
+        "dropPct": 1796557566167
       },
       "cooldownMin": 180,
       "notes": "Simulated. Proves the hourly job runs end to end. Delete once your real watches are in."

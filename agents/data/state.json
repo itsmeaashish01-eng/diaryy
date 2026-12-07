@@ -2,14 +2,35 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1796603660665,
-      "lastOk": 1796603660665,
+      "lastRun": 1796633558756,
+      "lastOk": 1796633558756,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "2 of 20 items match /claude|anthropic|llm|agent/",
+      "lastLine": "3 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
       "events": [
+        {
+          "t": 1796613045000,
+          "level": "notable",
+          "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+          "detail": "Article URL: https://www.cnas.org/publications/reports/sovereign-agents Comments URL: https://news.ycombinator.com/item?id=50790538 Points: 86 # Comments: 70",
+          "url": "https://www.cnas.org/publications/reports/sovereign-agents"
+        },
+        {
+          "t": 1796597589000,
+          "level": "notable",
+          "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+          "detail": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 370 # Comments: 100",
+          "url": "https://twitter.com/game00dev/status/2129709935953076495"
+        },
+        {
+          "t": 1796587337000,
+          "level": "notable",
+          "title": "Learnings from running an LLM honeypot network",
+          "detail": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 101 # Comments: 19",
+          "url": "https://vectoral.com/blog/llm-honeypot-network"
+        },
         {
           "t": 1796597589000,
           "level": "notable",
@@ -408,35 +429,14 @@
           "title": "Anthropic Staff Openly Talk About ‘Taking Over the World’, Claims Max Tegmark",
           "detail": "Article URL: https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist/ Comments URL: https://news.ycombinator.com/item?id=50631210 Points: 145 # Comments: 71",
           "url": "https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist/"
-        },
-        {
-          "t": 1795524015000,
-          "level": "notable",
-          "title": "LLM agents work for their parent companies, not for you",
-          "detail": "Article URL: https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/ Comments URL: https://news.ycombinator.com/item?id=50627340 Points: 718 # Comments: 306",
-          "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/"
-        },
-        {
-          "t": 1795496681000,
-          "level": "notable",
-          "title": "Show HN: Genesis Map – Visualize your agent's changes. See where they can break",
-          "detail": "When agent ships code faster and faster, human review is no longer possible. Which brings 2 problems, at least for me:1. I need to understand what my agent changes as quickly and easily as possible, cuz I don't wanna lose track of the current status of my product, or be the main bottleneck in shippi",
-          "url": "https://github.com/GenesisAgentInfra/genesis"
-        },
-        {
-          "t": 1795472988000,
-          "level": "notable",
-          "title": "Latent Introspection: LLMs Can Detect Prior Concept Injections",
-          "detail": "Article URL: https://arxiv.org/abs/2602.20031 Comments URL: https://news.ycombinator.com/item?id=50620328 Points: 52 # Comments: 4",
-          "url": "https://arxiv.org/abs/2602.20031"
         }
       ],
       "notifiedAt": {},
       "memo": {}
     },
     "claude-code-releases": {
-      "lastRun": 1796603661432,
-      "lastOk": 1796603661432,
+      "lastRun": 1796633559210,
+      "lastOk": 1796633559210,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "latest is anthropics/claude-code v2.1.337",
@@ -3844,11 +3844,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1796603662266,
-      "lastOk": 1796603662266,
+      "lastRun": 1796633559667,
+      "lastOk": 1796633559667,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,322 (-3.2%) · excludes S&P 500 ETF",
+      "lastLine": "$2,419 (+0.8%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -5046,9 +5046,27 @@
         {
           "t": 1796603662267,
           "v": 2322.1
+        },
+        {
+          "t": 1796633559667,
+          "v": 2419.45
         }
       ],
       "events": [
+        {
+          "t": 1796633559657,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1796633559657,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1796603662254,
           "level": "notable",
@@ -5454,31 +5472,25 @@
           "title": "Couldn't price S&P 500 ETF",
           "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
           "url": ""
-        },
-        {
-          "t": 1795613079042,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
-        },
-        {
-          "t": 1795613079042,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 46442
+          "BTC": 48389
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1796633559667,
+      "ran": 3,
+      "skipped": 7,
+      "failed": 0,
+      "notified": 0,
+      "held": 15
+    },
     {
       "t": 1796603662267,
       "ran": 6,
@@ -7070,14 +7082,6 @@
       "failed": 0,
       "notified": 0,
       "held": 1
-    },
-    {
-      "t": 1792084701925,
-      "ran": 3,
-      "skipped": 7,
-      "failed": 0,
-      "notified": 0,
-      "held": 12
     }
   ]
 }

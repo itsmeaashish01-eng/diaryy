@@ -2,10 +2,13 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1796685162901,
+      "lastRun": 1796718655903,
       "lastOk": 1796685162901,
-      "errorCount": 0,
-      "lastError": null,
+      "errorCount": 1,
+      "lastError": {
+        "message": "fetch failed",
+        "t": 1796718655903
+      },
       "lastLine": "0 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
@@ -435,8 +438,8 @@
       "memo": {}
     },
     "claude-code-releases": {
-      "lastRun": 1796685163459,
-      "lastOk": 1796685163459,
+      "lastRun": 1796718656673,
+      "lastOk": 1796718656673,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "latest is anthropics/claude-code v2.1.339",
@@ -514,6 +517,13 @@
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329"
         },
         {
+          "t": 1796678626000,
+          "level": "notable",
+          "title": "anthropics/claude-code v2.1.339",
+          "detail": "## What's changed\n\n- Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry\n- Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy\n- Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` to t",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339"
+        },
+        {
           "t": 1796412332000,
           "level": "notable",
           "title": "anthropics/claude-code v2.1.337",
@@ -575,13 +585,6 @@
           "title": "anthropics/claude-code v2.1.329",
           "detail": "## What's changed\n\n- Added a trust dialog warning that says where a folder's hooks are declared\n- Added a warning in the conversation, in Claude Desktop and other non-interactive hosts, when hooks in managed settings fail to load\n- Added this session's scheduled tasks, `/loop` wakeups, the goal and this conversation's forks to `/tasks`; x stops one after asking\n- Added a \"Server message\" row to a ",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329"
-        },
-        {
-          "t": 1795050844000,
-          "level": "notable",
-          "title": "anthropics/claude-code v2.1.328",
-          "detail": "## What's changed\n\n- Added auto mode for Claude Opus 4.6 and Sonnet 4.6 on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude apps gateway; interactive sessions with no permission mode start in it\n- Added `\"onFailure\": \"block\"` for `mcp_tool` hooks, as for command and HTTP hooks: a hook whose call fails blocks the action\n- Added a warning when a message from a session that",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.328"
         },
         {
           "t": 1796412332000,
@@ -3856,11 +3859,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1796685164244,
-      "lastOk": 1796685164244,
+      "lastRun": 1796718657471,
+      "lastOk": 1796718657471,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,388 (-0.5%) · excludes S&P 500 ETF",
+      "lastLine": "$2,371 (-1.2%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -5066,9 +5069,27 @@
         {
           "t": 1796685164244,
           "v": 2387.6
+        },
+        {
+          "t": 1796718657471,
+          "v": 2370.6
         }
       ],
       "events": [
+        {
+          "t": 1796718657462,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1796718657463,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1796685164234,
           "level": "notable",
@@ -5474,31 +5495,25 @@
           "title": "Couldn't price S&P 500 ETF",
           "detail": "fetch failed\nThe total below leaves it out, so it is lower than your real position.",
           "url": ""
-        },
-        {
-          "t": 1795670587793,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
-        },
-        {
-          "t": 1795670587793,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 47752
+          "BTC": 47412
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1796718657471,
+      "ran": 2,
+      "skipped": 7,
+      "failed": 1,
+      "notified": 0,
+      "held": 12
+    },
     {
       "t": 1796685164244,
       "ran": 6,
@@ -7090,14 +7105,6 @@
       "failed": 0,
       "notified": 0,
       "held": 21
-    },
-    {
-      "t": 1792106056830,
-      "ran": 2,
-      "skipped": 8,
-      "failed": 0,
-      "notified": 0,
-      "held": 2
     }
   ]
 }

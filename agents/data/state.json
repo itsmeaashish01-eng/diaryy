@@ -2,14 +2,35 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1796896583578,
-      "lastOk": 1796896583578,
+      "lastRun": 1796960796813,
+      "lastOk": 1796960796813,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "1 of 20 items match /claude|anthropic|llm|agent/",
+      "lastLine": "3 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
       "events": [
+        {
+          "t": 1796954315000,
+          "level": "notable",
+          "title": "An Anthropic AI tried to hide its thinking in a made-up language",
+          "detail": "Article URL: https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained Comments URL: https://news.ycombinator.com/item?id=50847550 Points: 27 # Comments: 26",
+          "url": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained"
+        },
+        {
+          "t": 1796953326000,
+          "level": "notable",
+          "title": "Pretraining Data Can Play a Large Role in Misalignment",
+          "detail": "Article URL: https://alignment.anthropic.com/2026/pretraining-misalignment/ Comments URL: https://news.ycombinator.com/item?id=50847451 Points: 47 # Comments: 28",
+          "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+        },
+        {
+          "t": 1796937365000,
+          "level": "notable",
+          "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
+          "detail": "Article URL: https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure Comments URL: https://news.ycombinator.com/item?id=50844617 Points: 0 # Comments: 0",
+          "url": "https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure"
+        },
         {
           "t": 1796841830000,
           "level": "notable",
@@ -408,42 +429,91 @@
           "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
           "detail": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 165 # Comments: 58",
           "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
-        },
-        {
-          "t": 1795862260000,
-          "level": "notable",
-          "title": "Claude Code sabotage: preliminary benchmarking",
-          "detail": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 652 # Comments: 221",
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
-        },
-        {
-          "t": 1795855029000,
-          "level": "notable",
-          "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-          "detail": "Hi HN! I ran into many problems when I started running lots of Claude Code sessions in parallel. I quickly ran out of usage, so I signed up for more Claude subs (which Anthropic terms allow.)Running so many different accounts meant that I couldn't use claude.ai artifacts anymore, because the browser",
-          "url": "https://fleetlayer.ai/"
-        },
-        {
-          "t": 1795813654000,
-          "level": "notable",
-          "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
-          "detail": "Article URL: https://sessiongraph.ai/ Comments URL: https://news.ycombinator.com/item?id=50671651 Points: 60 # Comments: 26",
-          "url": "https://sessiongraph.ai/"
         }
       ],
       "notifiedAt": {},
       "memo": {}
     },
     "claude-code-releases": {
-      "lastRun": 1796896584122,
-      "lastOk": 1796896584122,
+      "lastRun": 1796960797204,
+      "lastOk": 1796960797204,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "latest is anthropics/claude-code v2.1.341",
+      "lastLine": "latest is anthropics/claude-code v2.1.345",
       "seen": [],
       "metrics": [],
       "events": [
         {
+          "t": 1796940295000,
+          "level": "notable",
+          "title": "anthropics/claude-code v2.1.345",
+          "detail": "## What's changed\n\n- Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again\n- Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code\n- Added a notice for subscribers that fast mode draws from usage credits: ",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
+        },
+        {
+          "t": 1796847955000,
+          "level": "notable",
+          "title": "anthropics/claude-code v2.1.341",
+          "detail": "## What's changed\n\n- Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token\n- Fixed sessions starting in auto mode when `\"defaultMode\": \"default\"` is at the top level of your managed or user settings; they now start in manual mode\n- Fixed plugins and skills from your claude.ai account not syncing when `DISABLE_TELEM",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
+        },
+        {
+          "t": 1796767551000,
+          "level": "notable",
+          "title": "anthropics/claude-code v2.1.340",
+          "detail": "## What's changed\n\n- Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization\n- Added Google sign-in in `/login` for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials\n- Added warnings when a plugin that your organization set up can't be installed, and when `clau",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340"
+        },
+        {
+          "t": 1796678626000,
+          "level": "notable",
+          "title": "anthropics/claude-code v2.1.339",
+          "detail": "## What's changed\n\n- Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry\n- Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy\n- Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` to t",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339"
+        },
+        {
+          "t": 1796412332000,
+          "level": "notable",
+          "title": "anthropics/claude-code v2.1.337",
+          "detail": "## What's changed\n\n- Added `overflowY=\"scroll\"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown\n- Added `/plugin install <git address>` in the terminal: type or paste a `git@`, `https://` or `owner/repo` address to install a plugin and use it right away\n- Added picture cards for mods: in the terminal, a `Button` can hol",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
+        },
+        {
+          "t": 1796328971000,
+          "level": "notable",
+          "title": "anthropics/claude-code v2.1.336",
+          "detail": "## What's changed\n\n- Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console\n- Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console\n- Adde",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336"
+        },
+        {
+          "t": 1796257056000,
+          "level": "notable",
+          "title": "anthropics/claude-code v2.1.335",
+          "detail": "## What's changed\n\n- Added `claude mcp add --web` to add a remote MCP server as a claude.ai connector from your terminal, on paid plans\n- Added Tab completion for `/model`, `/effort`, `/mcp`, `/advisor`, `/tui` and `/color` arguments; in these and the `/plugin` and `/config` menus, Enter runs what you typed unless you arrow to a row\n- Added click to view: in fullscreen outside VS Code, in a git re",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335"
+        },
+        {
+          "t": 1796163148000,
+          "level": "notable",
+          "title": "anthropics/claude-code v2.1.334",
+          "detail": "## What's changed\n\n- Added a search box to `/model` when the list has more than 25 models, matching names and model IDs; press ↓ for `s` and number keys (anthropics/claude-code#99239) (anthropics/claude-code#107237)\n- Windows: Added `/desktop` and `claude --desktop` on Arm computers\n- Added an Auto-compact window row to `/config` to see and change the size that `/autocompact` sets\n- Self-hosted ru",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334"
+        },
+        {
+          "t": 1796077849000,
+          "level": "notable",
+          "title": "anthropics/claude-code v2.1.333",
+          "detail": "## What's changed\n\n- Added REVIEW.md support to `/code-review`: local reviews now follow the root REVIEW.md on your repository's default branch\n- Added the ability for Claude to stop one running agent of a workflow while the others continue\n- Gateway: Added `error.details.error_code: spend_limit_reached` to the 429 for a user's reached spend limit\n- Added `CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVE",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
+        },
+        {
+          "t": 1795570334000,
+          "level": "notable",
+          "title": "anthropics/claude-code v2.1.332",
+          "detail": "## What's changed\n\n- Added skills from MCP servers (beta). They show as `server:skill` in the `/` menu; other skills keep their names\n- Added a `PreSkillShellCommand` hook event that can refuse a skill or command's inline shell commands as it loads; on 2.1.331 and older, a settings file naming it opens a dialog at start\n- Added \"Always deliver\" to the prompt for held messages from other sessions\n-",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332"
+        },
+        {
           "t": 1796847955000,
           "level": "notable",
           "title": "anthropics/claude-code v2.1.341",
@@ -652,76 +722,6 @@
           "title": "anthropics/claude-code v2.1.330",
           "detail": "## What's changed\n\n- Added sign-in to organizations managed in Anthropic's Enterprise Admin Console: after `claude auth login`, Claude Code applies the organization's settings and uses its cloud provider or gateway\n- Added easel, a built-in mod that draws charts when asked and under MCP metrics results, on Pro, Max and, where available, Team and Enterprise on macOS and Linux; turn automatic charts",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330"
-        },
-        {
-          "t": 1796678626000,
-          "level": "notable",
-          "title": "anthropics/claude-code v2.1.339",
-          "detail": "## What's changed\n\n- Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry\n- Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy\n- Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` to t",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339"
-        },
-        {
-          "t": 1796412332000,
-          "level": "notable",
-          "title": "anthropics/claude-code v2.1.337",
-          "detail": "## What's changed\n\n- Added `overflowY=\"scroll\"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown\n- Added `/plugin install <git address>` in the terminal: type or paste a `git@`, `https://` or `owner/repo` address to install a plugin and use it right away\n- Added picture cards for mods: in the terminal, a `Button` can hol",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
-        },
-        {
-          "t": 1796328971000,
-          "level": "notable",
-          "title": "anthropics/claude-code v2.1.336",
-          "detail": "## What's changed\n\n- Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console\n- Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console\n- Adde",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336"
-        },
-        {
-          "t": 1796257056000,
-          "level": "notable",
-          "title": "anthropics/claude-code v2.1.335",
-          "detail": "## What's changed\n\n- Added `claude mcp add --web` to add a remote MCP server as a claude.ai connector from your terminal, on paid plans\n- Added Tab completion for `/model`, `/effort`, `/mcp`, `/advisor`, `/tui` and `/color` arguments; in these and the `/plugin` and `/config` menus, Enter runs what you typed unless you arrow to a row\n- Added click to view: in fullscreen outside VS Code, in a git re",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335"
-        },
-        {
-          "t": 1796163148000,
-          "level": "notable",
-          "title": "anthropics/claude-code v2.1.334",
-          "detail": "## What's changed\n\n- Added a search box to `/model` when the list has more than 25 models, matching names and model IDs; press ↓ for `s` and number keys (anthropics/claude-code#99239) (anthropics/claude-code#107237)\n- Windows: Added `/desktop` and `claude --desktop` on Arm computers\n- Added an Auto-compact window row to `/config` to see and change the size that `/autocompact` sets\n- Self-hosted ru",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334"
-        },
-        {
-          "t": 1796077849000,
-          "level": "notable",
-          "title": "anthropics/claude-code v2.1.333",
-          "detail": "## What's changed\n\n- Added REVIEW.md support to `/code-review`: local reviews now follow the root REVIEW.md on your repository's default branch\n- Added the ability for Claude to stop one running agent of a workflow while the others continue\n- Gateway: Added `error.details.error_code: spend_limit_reached` to the 429 for a user's reached spend limit\n- Added `CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVE",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
-        },
-        {
-          "t": 1795570334000,
-          "level": "notable",
-          "title": "anthropics/claude-code v2.1.332",
-          "detail": "## What's changed\n\n- Added skills from MCP servers (beta). They show as `server:skill` in the `/` menu; other skills keep their names\n- Added a `PreSkillShellCommand` hook event that can refuse a skill or command's inline shell commands as it loads; on 2.1.331 and older, a settings file naming it opens a dialog at start\n- Added \"Always deliver\" to the prompt for held messages from other sessions\n-",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332"
-        },
-        {
-          "t": 1795469681000,
-          "level": "notable",
-          "title": "anthropics/claude-code v2.1.331",
-          "detail": "## What's changed\n\n- Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS\n- Added `oidc.groups_jsonpath` to the Claude apps gateway, to read groups from the matching entries of a list of objects with a small subset of JSONPath (RFC 9535)\n- Added an API connectivity section to `claude doctor` that reports whether",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331"
-        },
-        {
-          "t": 1795213976000,
-          "level": "notable",
-          "title": "anthropics/claude-code v2.1.330",
-          "detail": "## What's changed\n\n- Added sign-in to organizations managed in Anthropic's Enterprise Admin Console: after `claude auth login`, Claude Code applies the organization's settings and uses its cloud provider or gateway\n- Added easel, a built-in mod that draws charts when asked and under MCP metrics results, on Pro, Max and, where available, Team and Enterprise on macOS and Linux; turn automatic charts",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330"
-        },
-        {
-          "t": 1795126481000,
-          "level": "notable",
-          "title": "anthropics/claude-code v2.1.329",
-          "detail": "## What's changed\n\n- Added a trust dialog warning that says where a folder's hooks are declared\n- Added a warning in the conversation, in Claude Desktop and other non-interactive hosts, when hooks in managed settings fail to load\n- Added this session's scheduled tasks, `/loop` wakeups, the goal and this conversation's forks to `/tasks`; x stops one after asking\n- Added a \"Server message\" row to a ",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329"
         },
         {
           "t": 1796678626000,
@@ -868,8 +868,8 @@
       "memo": {}
     },
     "career": {
-      "lastRun": 1796896584124,
-      "lastOk": 1796896584124,
+      "lastRun": 1796960797205,
+      "lastOk": 1796960797205,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "2 active goals · 1/6 milestones · 2 drifting",
@@ -1446,9 +1446,83 @@
         {
           "t": 1796896584124,
           "v": 17
+        },
+        {
+          "t": 1796960797206,
+          "v": 17
         }
       ],
       "events": [
+        {
+          "t": 1796960797205,
+          "level": "notable",
+          "title": "Log 50 supervised procedures — 20 days left",
+          "detail": "Finish fellowship strong, due 2026-12-31.",
+          "url": ""
+        },
+        {
+          "t": 1796960797205,
+          "level": "notable",
+          "title": "Present at the departmental meeting is past its date",
+          "detail": "Finish fellowship strong — was due 2026-11-15.",
+          "url": ""
+        },
+        {
+          "t": 1796960797205,
+          "level": "notable",
+          "title": "Mid-year review with supervisor — 51 days left",
+          "detail": "Finish fellowship strong, due 2027-01-31.",
+          "url": ""
+        },
+        {
+          "t": 1796960797205,
+          "level": "notable",
+          "title": "Finish fellowship strong hasn't moved in 101 days",
+          "detail": "Last note was 2026-09-01. Either it's still a goal and it needs an hour this week, or it isn't and it should come off the list.",
+          "url": ""
+        },
+        {
+          "t": 1796960797205,
+          "level": "notable",
+          "title": "First-author paper submitted — 80 days left",
+          "detail": "Due 2027-03-01.",
+          "url": ""
+        },
+        {
+          "t": 1796960797205,
+          "level": "notable",
+          "title": "✓ Protocol approved",
+          "detail": "First-author paper submitted — finished 2026-08-20.",
+          "url": ""
+        },
+        {
+          "t": 1796960797205,
+          "level": "notable",
+          "title": "Data collection complete — 4 days left",
+          "detail": "First-author paper submitted, due 2026-12-15.",
+          "url": ""
+        },
+        {
+          "t": 1796960797205,
+          "level": "notable",
+          "title": "Draft to co-authors — 52 days left",
+          "detail": "First-author paper submitted, due 2027-02-01.",
+          "url": ""
+        },
+        {
+          "t": 1796960797205,
+          "level": "notable",
+          "title": "First-author paper submitted hasn't moved in 113 days",
+          "detail": "Last note was 2026-08-20. Either it's still a goal and it needs an hour this week, or it isn't and it should come off the list.",
+          "url": ""
+        },
+        {
+          "t": 1796960797205,
+          "level": "notable",
+          "title": "Time for a goals review",
+          "detail": "It's been 163 days since 2026-07-01. Re-read the list, cut what's dead, set the next milestones.",
+          "url": ""
+        },
         {
           "t": 1796896584124,
           "level": "notable",
@@ -1798,86 +1872,16 @@
           "title": "Time for a goals review",
           "detail": "It's been 159 days since 2026-07-01. Re-read the list, cut what's dead, set the next milestones.",
           "url": ""
-        },
-        {
-          "t": 1796549121459,
-          "level": "notable",
-          "title": "Log 50 supervised procedures — 25 days left",
-          "detail": "Finish fellowship strong, due 2026-12-31.",
-          "url": ""
-        },
-        {
-          "t": 1796549121459,
-          "level": "notable",
-          "title": "Present at the departmental meeting is past its date",
-          "detail": "Finish fellowship strong — was due 2026-11-15.",
-          "url": ""
-        },
-        {
-          "t": 1796549121459,
-          "level": "notable",
-          "title": "Mid-year review with supervisor — 56 days left",
-          "detail": "Finish fellowship strong, due 2027-01-31.",
-          "url": ""
-        },
-        {
-          "t": 1796549121459,
-          "level": "notable",
-          "title": "Finish fellowship strong hasn't moved in 96 days",
-          "detail": "Last note was 2026-09-01. Either it's still a goal and it needs an hour this week, or it isn't and it should come off the list.",
-          "url": ""
-        },
-        {
-          "t": 1796549121459,
-          "level": "notable",
-          "title": "First-author paper submitted — 85 days left",
-          "detail": "Due 2027-03-01.",
-          "url": ""
-        },
-        {
-          "t": 1796549121459,
-          "level": "notable",
-          "title": "✓ Protocol approved",
-          "detail": "First-author paper submitted — finished 2026-08-20.",
-          "url": ""
-        },
-        {
-          "t": 1796549121459,
-          "level": "notable",
-          "title": "Data collection complete — 9 days left",
-          "detail": "First-author paper submitted, due 2026-12-15.",
-          "url": ""
-        },
-        {
-          "t": 1796549121459,
-          "level": "notable",
-          "title": "Draft to co-authors — 57 days left",
-          "detail": "First-author paper submitted, due 2027-02-01.",
-          "url": ""
-        },
-        {
-          "t": 1796549121459,
-          "level": "notable",
-          "title": "First-author paper submitted hasn't moved in 108 days",
-          "detail": "Last note was 2026-08-20. Either it's still a goal and it needs an hour this week, or it isn't and it should come off the list.",
-          "url": ""
-        },
-        {
-          "t": 1796549121460,
-          "level": "notable",
-          "title": "Time for a goals review",
-          "detail": "It's been 158 days since 2026-07-01. Re-read the list, cut what's dead, set the next milestones.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
-        "checkedOn": "2026-12-10"
+        "checkedOn": "2026-12-11"
       }
     },
     "reading": {
-      "lastRun": 1796896584125,
-      "lastOk": 1796896584125,
+      "lastRun": 1796960797207,
+      "lastOk": 1796960797207,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "3 unread (~8 hours) · 0 finished · 0 in the last month",
@@ -2454,9 +2458,41 @@
         {
           "t": 1796896584125,
           "v": 3
+        },
+        {
+          "t": 1796960797207,
+          "v": 3
         }
       ],
       "events": [
+        {
+          "t": 1796960797206,
+          "level": "notable",
+          "title": "Read next — Current society guideline — read the update in full, not the summary",
+          "detail": "about 60 min · core · on the list 132 days",
+          "url": ""
+        },
+        {
+          "t": 1796960797206,
+          "level": "notable",
+          "title": "Read next — Survival analysis, properly this time",
+          "detail": "about 45 min · research methods · already started",
+          "url": ""
+        },
+        {
+          "t": 1796960797206,
+          "level": "notable",
+          "title": "Still unread after 132 days — Current society guideline — read the update in full, not the summary",
+          "detail": "It's allowed to come off the list. That's not the same as failing to read it.",
+          "url": ""
+        },
+        {
+          "t": 1796960797206,
+          "level": "notable",
+          "title": "Still unread after 224 days — A book that has nothing to do with work",
+          "detail": "It's allowed to come off the list. That's not the same as failing to read it.",
+          "url": ""
+        },
         {
           "t": 1796896584125,
           "level": "notable",
@@ -2848,34 +2884,6 @@
           "title": "Still unread after 213 days — A book that has nothing to do with work",
           "detail": "It's allowed to come off the list. That's not the same as failing to read it.",
           "url": ""
-        },
-        {
-          "t": 1795944028073,
-          "level": "notable",
-          "title": "Read next — Current society guideline — read the update in full, not the summary",
-          "detail": "about 60 min · core · on the list 120 days",
-          "url": ""
-        },
-        {
-          "t": 1795944028073,
-          "level": "notable",
-          "title": "Read next — Survival analysis, properly this time",
-          "detail": "about 45 min · research methods · already started",
-          "url": ""
-        },
-        {
-          "t": 1795944028073,
-          "level": "notable",
-          "title": "Still unread after 120 days — Current society guideline — read the update in full, not the summary",
-          "detail": "It's allowed to come off the list. That's not the same as failing to read it.",
-          "url": ""
-        },
-        {
-          "t": 1795944028073,
-          "level": "notable",
-          "title": "Still unread after 212 days — A book that has nothing to do with work",
-          "detail": "It's allowed to come off the list. That's not the same as failing to read it.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
@@ -2884,8 +2892,8 @@
       }
     },
     "training": {
-      "lastRun": 1796896584126,
-      "lastOk": 1796896584126,
+      "lastRun": 1796960797208,
+      "lastOk": 1796960797208,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "0/4 this week · 0 min",
@@ -3462,9 +3470,20 @@
         {
           "t": 1796896584126,
           "v": 0
+        },
+        {
+          "t": 1796960797208,
+          "v": 0
         }
       ],
       "events": [
+        {
+          "t": 1796960797208,
+          "level": "notable",
+          "title": "93 days since the last session",
+          "detail": "That was run on 2026-09-09. Rest is part of it — this is just the point you asked to be told.",
+          "url": ""
+        },
         {
           "t": 1796896584126,
           "level": "notable",
@@ -3877,13 +3896,6 @@
           "title": "52 days since the last session",
           "detail": "That was run on 2026-09-09. Rest is part of it — this is just the point you asked to be told.",
           "url": ""
-        },
-        {
-          "t": 1793414438766,
-          "level": "notable",
-          "title": "52 days since the last session",
-          "detail": "That was run on 2026-09-09. Rest is part of it — this is just the point you asked to be told.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
@@ -3892,11 +3904,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1796896584737,
-      "lastOk": 1796896584737,
+      "lastRun": 1796960797735,
+      "lastOk": 1796960797735,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,390 (-0.4%) · excludes S&P 500 ETF",
+      "lastLine": "$2,332 (-2.8%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -5122,9 +5134,27 @@
         {
           "t": 1796896584737,
           "v": 2389.55
+        },
+        {
+          "t": 1796960797735,
+          "v": 2332.1
         }
       ],
       "events": [
+        {
+          "t": 1796960797725,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1796960797725,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1796896584728,
           "level": "notable",
@@ -5530,31 +5560,25 @@
           "title": "Bitcoin is 90.0 points over target",
           "detail": "100.0% of the USD side, target 10%.",
           "url": ""
-        },
-        {
-          "t": 1795862871577,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
-        },
-        {
-          "t": 1795831716206,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 47791
+          "BTC": 46642
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1796960797735,
+      "ran": 6,
+      "skipped": 4,
+      "failed": 0,
+      "notified": 0,
+      "held": 30
+    },
     {
       "t": 1796896584737,
       "ran": 6,
@@ -7146,14 +7170,6 @@
       "failed": 0,
       "notified": 0,
       "held": 7
-    },
-    {
-      "t": 1792180960417,
-      "ran": 2,
-      "skipped": 8,
-      "failed": 0,
-      "notified": 0,
-      "held": 15
     }
   ]
 }

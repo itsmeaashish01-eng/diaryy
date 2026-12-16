@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Gaze Lab — eye movements, nerve palsies and localisation</title>
+  <meta name="description" content="Learn to examine eye movements, recognise III, IV and VI palsies and supranuclear lesions, and localise the lesion — with a live simulator of the eyes." />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#f7f5f0" />
+  <link rel="manifest" href="manifest.webmanifest" />
+
+  <!-- iOS ignores the manifest for these, so they're spelled out -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Gaze Lab" />
+  <link rel="apple-touch-icon" href="icons/icon-180.png" />
+  <link rel="icon" href="icons/icon-192.png" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <span class="logo"><span class="logo-eye" aria-hidden="true">◉</span> Gaze Lab</span>
+    <div class="topbar-right">
+      <button class="icon-btn" data-act="theme" title="Toggle dark mode" aria-label="Toggle dark mode"><span id="darkIcon">☾</span></button>
+      <a class="icon-btn" href="../index.html" title="Back to My Diary" aria-label="Back to My Diary">✦</a>
+    </div>
+  </header>
+
+  <main class="app-main" id="view"><!-- rendered by ui.js --></main>
+
+  <footer class="page-foot">
+    <p>A teaching aid. The simulator is a simplified model of the eye muscles: the patterns are
+      faithful, the exact sizes are illustrative. It does not replace examination, imaging or a
+      specialist. Nothing you do here leaves this device.</p>
+  </footer>
+
+  <nav class="tabbar" aria-label="Main">
+    <button class="tab is-on" data-view="examine"><span class="tab-ico" aria-hidden="true">◉</span>Examine</button>
+    <button class="tab" data-view="learn"><span class="tab-ico" aria-hidden="true">✚</span>Learn</button>
+    <button class="tab" data-view="technique"><span class="tab-ico" aria-hidden="true">☰</span>Technique</button>
+    <button class="tab" data-view="localize"><span class="tab-ico" aria-hidden="true">⌖</span>Localise</button>
+    <button class="tab" data-view="cases"><span class="tab-ico" aria-hidden="true">✎</span>Cases</button>
+  </nav>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Load order matters: each file hangs itself off window.GZ -->
+  <script src="js/util.js"></script>
+  <script src="js/anatomy.js"></script>
+  <script src="js/lesions.js"></script>
+  <script src="js/model.js"></script>
+  <script src="js/localize.js"></script>
+  <script src="js/cases.js"></script>
+  <script src="js/technique.js"></script>
+  <script src="js/face.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    // Offline once visited. A file:// page can't register a worker, and
+    // that's fine — it works without one, just not with the radio off.
+    if ("serviceWorker" in navigator && location.protocol !== "file:") {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register("sw.js").catch(function (e) {
+          console.warn("Gaze Lab: service worker not registered", e);
+        });
+      });
+    }
+  </script>
+</body>
+</html>

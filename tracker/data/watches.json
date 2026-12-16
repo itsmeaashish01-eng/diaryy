@@ -29,6 +29,21 @@
   "seeded": true,
   "alerts": [
     {
+      "id": "mxqfl94e-f98nur",
+      "watchId": "seed-btc",
+      "watchLabel": "Bitcoin",
+      "kind": "crypto",
+      "ruleType": "dropPct",
+      "ruleLabel": "Falls % below its recent average",
+      "severity": "good",
+      "message": "Down 8.5% vs its recent average — now $42,808",
+      "price": 42808,
+      "currency": "USD",
+      "t": 1797443733614,
+      "read": false,
+      "kindLabel": "Crypto"
+    },
+    {
       "id": "mxpr4y7g-1w1zjw",
       "watchId": "seed-btc",
       "watchLabel": "Bitcoin",
@@ -3865,15 +3880,19 @@
         {
           "t": 1797402662172,
           "p": 44463
+        },
+        {
+          "t": 1797443733597,
+          "p": 42808
         }
       ],
-      "lastCheck": 1797402662172,
+      "lastCheck": 1797443733597,
       "nextCheck": null,
       "errorCount": 0,
       "lastError": null,
       "lastAlertAt": {
         "risePct": 1790142975862,
-        "dropPct": 1797402662188
+        "dropPct": 1797443733614
       },
       "cooldownMin": 360,
       "notes": "Live source, no API key. Checked automatically every hour."
@@ -6671,9 +6690,16 @@
           "meta": {
             "simulated": true
           }
+        },
+        {
+          "t": 1797443733616,
+          "p": 260.87,
+          "meta": {
+            "simulated": true
+          }
         }
       ],
-      "lastCheck": 1797402662191,
+      "lastCheck": 1797443733616,
       "nextCheck": null,
       "errorCount": 0,
       "lastError": null,

@@ -2,14 +2,28 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1797526358663,
-      "lastOk": 1797526358663,
+      "lastRun": 1797542873119,
+      "lastOk": 1797542873119,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "1 of 20 items match /claude|anthropic|llm|agent/",
+      "lastLine": "2 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
       "events": [
+        {
+          "t": 1797527134000,
+          "level": "notable",
+          "title": "Claude Conjectures",
+          "detail": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 351 # Comments: 193",
+          "url": "https://www.anthropic.com/conjectures"
+        },
+        {
+          "t": 1797520085000,
+          "level": "notable",
+          "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+          "detail": "Hi HN,I'm Eshan, founder & CEO of Impulse AI. We've built an ML agent that does the entire ML lifecycle autonomously. It preps the data, trains multiple models and evaluates them, deploys the best model as an API endpoint, and retrains when data drifts. You can use Impulse by connecting to Claude, C",
+          "url": "https://www.impulselabs.ai/"
+        },
         {
           "t": 1797462145000,
           "level": "notable",
@@ -415,20 +429,6 @@
           "title": "Honeypots that hack the hacking agent back",
           "detail": "Article URL: https://github.com/NebuSec/ArtexPot Comments URL: https://news.ycombinator.com/item?id=50752625 Points: 89 # Comments: 25",
           "url": "https://github.com/NebuSec/ArtexPot"
-        },
-        {
-          "t": 1796319171000,
-          "level": "notable",
-          "title": "Prelude 9B open European model",
-          "detail": "Article URL: https://openeurollm.eu/blog/prelude-announcement Comments URL: https://news.ycombinator.com/item?id=50749376 Points: 885 # Comments: 226",
-          "url": "https://openeurollm.eu/blog/prelude-announcement"
-        },
-        {
-          "t": 1796270154000,
-          "level": "notable",
-          "title": "Agent harnesses need their eBPF",
-          "detail": "Article URL: https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/ Comments URL: https://news.ycombinator.com/item?id=50740535 Points: 239 # Comments: 64",
-          "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/"
         }
       ],
       "notifiedAt": {},
@@ -4012,11 +4012,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1797526359922,
-      "lastOk": 1797526359922,
+      "lastRun": 1797542873704,
+      "lastOk": 1797542873704,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,285 (-4.8%) · excludes S&P 500 ETF",
+      "lastLine": "$2,295 (-4.4%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -5294,9 +5294,27 @@
         {
           "t": 1797526359922,
           "v": 2284.85
+        },
+        {
+          "t": 1797542873705,
+          "v": 2295.1
         }
       ],
       "events": [
+        {
+          "t": 1797542873690,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1797542873690,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1797526359911,
           "level": "notable",
@@ -5702,31 +5720,25 @@
           "title": "Couldn't price S&P 500 ETF",
           "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
           "url": ""
-        },
-        {
-          "t": 1796408255182,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
-        },
-        {
-          "t": 1796408255182,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 45697
+          "BTC": 45902
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1797542873705,
+      "ran": 2,
+      "skipped": 8,
+      "failed": 0,
+      "notified": 0,
+      "held": 4
+    },
     {
       "t": 1797526359922,
       "ran": 3,
@@ -7315,14 +7327,6 @@
       "t": 1792352148691,
       "ran": 2,
       "skipped": 8,
-      "failed": 0,
-      "notified": 0,
-      "held": 3
-    },
-    {
-      "t": 1792344620268,
-      "ran": 1,
-      "skipped": 9,
       "failed": 0,
       "notified": 0,
       "held": 3

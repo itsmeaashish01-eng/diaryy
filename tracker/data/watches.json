@@ -29,6 +29,21 @@
   "seeded": true,
   "alerts": [
     {
+      "id": "mxutxnsb-301yik",
+      "watchId": "seed-demo",
+      "watchLabel": "Demo fare — checks with no network needed",
+      "kind": "flight",
+      "ruleType": "dropPct",
+      "ruleLabel": "Falls % below its recent average",
+      "severity": "good",
+      "message": "Down 8.9% vs its recent average — now $216.9",
+      "price": 216.9,
+      "currency": "USD",
+      "t": 1797709691819,
+      "read": false,
+      "kindLabel": "Flight"
+    },
+    {
       "id": "mxulitdm-l56r3o",
       "watchId": "seed-demo",
       "watchLabel": "Demo fare — checks with no network needed",
@@ -3981,9 +3996,13 @@
         {
           "t": 1797695562272,
           "p": 47343
+        },
+        {
+          "t": 1797709691798,
+          "p": 46989
         }
       ],
-      "lastCheck": 1797695562272,
+      "lastCheck": 1797709691798,
       "nextCheck": null,
       "errorCount": 0,
       "lastError": null,
@@ -6885,14 +6904,21 @@
           "meta": {
             "simulated": true
           }
+        },
+        {
+          "t": 1797709691818,
+          "p": 216.9,
+          "meta": {
+            "simulated": true
+          }
         }
       ],
-      "lastCheck": 1797695562297,
+      "lastCheck": 1797709691818,
       "nextCheck": null,
       "errorCount": 0,
       "lastError": null,
       "lastAlertAt": {
-        "dropPct": 1797695562298
+        "dropPct": 1797709691819
       },
       "cooldownMin": 180,
       "notes": "Simulated. Proves the hourly job runs end to end. Delete once your real watches are in."

@@ -2,14 +2,49 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1797705913374,
-      "lastOk": 1797705913374,
+      "lastRun": 1797719370447,
+      "lastOk": 1797719370447,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "5 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
       "events": [
+        {
+          "t": 1797704970000,
+          "level": "notable",
+          "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+          "detail": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific te",
+          "url": "https://news.ycombinator.com/item?id=50968353"
+        },
+        {
+          "t": 1797696891000,
+          "level": "notable",
+          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+          "detail": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1467 # Comments: 376",
+          "url": "https://github.com/the-shop/mitnc"
+        },
+        {
+          "t": 1797696512000,
+          "level": "notable",
+          "title": "Linux in the Land of LLMs [video]",
+          "detail": "Article URL: https://www.youtube.com/watch?v=YGoV73qx12c Comments URL: https://news.ycombinator.com/item?id=50966500 Points: 37 # Comments: 3",
+          "url": "https://www.youtube.com/watch?v=YGoV73qx12c"
+        },
+        {
+          "t": 1797689184000,
+          "level": "notable",
+          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "detail": "https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 1704 # Comments: 639",
+          "url": "https://twitter.com/mark_k/status/2134189805395120497"
+        },
+        {
+          "t": 1797644719000,
+          "level": "notable",
+          "title": "Expanding our safeguards on AI research",
+          "detail": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 737 # Comments: 754",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        },
         {
           "t": 1797699496000,
           "level": "notable",
@@ -394,49 +429,14 @@
           "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
           "detail": "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end Comments URL: https://news.ycombinator.com/item?id=50809071 Points: 463 # Comments: 346",
           "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
-        },
-        {
-          "t": 1796739902000,
-          "level": "notable",
-          "title": "Ask HN: I'm burned out",
-          "detail": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career.It feels that I can't ke",
-          "url": "https://news.ycombinator.com/item?id=50808749"
-        },
-        {
-          "t": 1796734056000,
-          "level": "notable",
-          "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
-          "detail": "I have multiple Gmail accounts and got tired of Spark upselling me AI features. So I decided to build my own email client.It runs locally, uses my Claude Code subscription and connects to Claude/Codex when I need them. It's free and open source.How I use it:1. All my Gmail accounts sit in one inbox2",
-          "url": "https://github.com/riseandignite/minimail"
-        },
-        {
-          "t": 1796613045000,
-          "level": "notable",
-          "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-          "detail": "Article URL: https://www.cnas.org/publications/reports/sovereign-agents Comments URL: https://news.ycombinator.com/item?id=50790538 Points: 86 # Comments: 70",
-          "url": "https://www.cnas.org/publications/reports/sovereign-agents"
-        },
-        {
-          "t": 1796597589000,
-          "level": "notable",
-          "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-          "detail": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 370 # Comments: 100",
-          "url": "https://twitter.com/game00dev/status/2129709935953076495"
-        },
-        {
-          "t": 1796587337000,
-          "level": "notable",
-          "title": "Learnings from running an LLM honeypot network",
-          "detail": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 101 # Comments: 19",
-          "url": "https://vectoral.com/blog/llm-honeypot-network"
         }
       ],
       "notifiedAt": {},
       "memo": {}
     },
     "claude-code-releases": {
-      "lastRun": 1797690829868,
-      "lastOk": 1797690829868,
+      "lastRun": 1797719370842,
+      "lastOk": 1797719370842,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "latest is anthropics/claude-code v2.1.353",
@@ -654,6 +654,13 @@
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
         },
         {
+          "t": 1797626095000,
+          "level": "notable",
+          "title": "anthropics/claude-code v2.1.353",
+          "detail": "## What's changed\n\n- Skills from MCP servers are now generally available\n- Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn\n- Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt\n- Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; cl",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
+        },
+        {
           "t": 1797532515000,
           "level": "notable",
           "title": "anthropics/claude-code v2.1.352",
@@ -715,13 +722,6 @@
           "title": "anthropics/claude-code v2.1.341",
           "detail": "## What's changed\n\n- Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token\n- Fixed sessions starting in auto mode when `\"defaultMode\": \"default\"` is at the top level of your managed or user settings; they now start in manual mode\n- Fixed plugins and skills from your claude.ai account not syncing when `DISABLE_TELEM",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
-        },
-        {
-          "t": 1796767551000,
-          "level": "notable",
-          "title": "anthropics/claude-code v2.1.340",
-          "detail": "## What's changed\n\n- Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization\n- Added Google sign-in in `/login` for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials\n- Added warnings when a plugin that your organization set up can't be installed, and when `clau",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340"
         },
         {
           "t": 1797532515000,
@@ -5808,6 +5808,14 @@
   },
   "runs": [
     {
+      "t": 1797719370847,
+      "ran": 2,
+      "skipped": 8,
+      "failed": 0,
+      "notified": 0,
+      "held": 15
+    },
+    {
       "t": 1797705914131,
       "ran": 2,
       "skipped": 8,
@@ -7398,14 +7406,6 @@
       "failed": 0,
       "notified": 0,
       "held": 4
-    },
-    {
-      "t": 1792497686329,
-      "ran": 3,
-      "skipped": 7,
-      "failed": 0,
-      "notified": 0,
-      "held": 13
     }
   ]
 }

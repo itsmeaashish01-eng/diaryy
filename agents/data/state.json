@@ -2,14 +2,56 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1797719370447,
-      "lastOk": 1797719370447,
+      "lastRun": 1797729770495,
+      "lastOk": 1797729770495,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "5 of 20 items match /claude|anthropic|llm|agent/",
+      "lastLine": "6 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
       "events": [
+        {
+          "t": 1797720427000,
+          "level": "notable",
+          "title": "Don't pay Claude API rates",
+          "detail": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 336 # Comments: 172",
+          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+        },
+        {
+          "t": 1797719277000,
+          "level": "notable",
+          "title": "SSHush – a policy-aware SSH agent",
+          "detail": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 21 # Comments: 8",
+          "url": "https://sshu.sh/"
+        },
+        {
+          "t": 1797704970000,
+          "level": "notable",
+          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+          "detail": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific te",
+          "url": "https://news.ycombinator.com/item?id=50968353"
+        },
+        {
+          "t": 1797696891000,
+          "level": "notable",
+          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+          "detail": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1658 # Comments: 404",
+          "url": "https://github.com/the-shop/mitnc"
+        },
+        {
+          "t": 1797696512000,
+          "level": "notable",
+          "title": "Linux in the Land of LLMs [video]",
+          "detail": "Article URL: https://www.youtube.com/watch?v=YGoV73qx12c Comments URL: https://news.ycombinator.com/item?id=50966500 Points: 57 # Comments: 5",
+          "url": "https://www.youtube.com/watch?v=YGoV73qx12c"
+        },
+        {
+          "t": 1797689184000,
+          "level": "notable",
+          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "detail": "https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 1977 # Comments: 700",
+          "url": "https://twitter.com/mark_k/status/2134189805395120497"
+        },
         {
           "t": 1797704970000,
           "level": "notable",
@@ -387,48 +429,6 @@
           "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
           "detail": "Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis Comments URL: https://news.ycombinator.com/item?id=50811208 Points: 140 # Comments: 92",
           "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
-        },
-        {
-          "t": 1796741333000,
-          "level": "notable",
-          "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-          "detail": "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end Comments URL: https://news.ycombinator.com/item?id=50809071 Points: 782 # Comments: 537",
-          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
-        },
-        {
-          "t": 1796739902000,
-          "level": "notable",
-          "title": "Ask HN: I'm burned out",
-          "detail": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career.It feels that I can't ke",
-          "url": "https://news.ycombinator.com/item?id=50808749"
-        },
-        {
-          "t": 1796730209000,
-          "level": "notable",
-          "title": "Local LLM development is here?",
-          "detail": "Article URL: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/ Comments URL: https://news.ycombinator.com/item?id=50806994 Points: 314 # Comments: 309",
-          "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
-        },
-        {
-          "t": 1796752255000,
-          "level": "notable",
-          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-          "detail": "Article URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/ Comments URL: https://news.ycombinator.com/item?id=50811663 Points: 86 # Comments: 53",
-          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
-        },
-        {
-          "t": 1796750379000,
-          "level": "notable",
-          "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
-          "detail": "Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis Comments URL: https://news.ycombinator.com/item?id=50811208 Points: 31 # Comments: 15",
-          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
-        },
-        {
-          "t": 1796741333000,
-          "level": "notable",
-          "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-          "detail": "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end Comments URL: https://news.ycombinator.com/item?id=50809071 Points: 463 # Comments: 346",
-          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
         }
       ],
       "notifiedAt": {},
@@ -4060,11 +4060,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1797705914131,
-      "lastOk": 1797705914131,
+      "lastRun": 1797729771251,
+      "lastOk": 1797729771251,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,339 (-2.5%) · excludes S&P 500 ETF",
+      "lastLine": "$2,348 (-2.2%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -5374,9 +5374,27 @@
         {
           "t": 1797705914131,
           "v": 2339.05
+        },
+        {
+          "t": 1797729771251,
+          "v": 2347.7
         }
       ],
       "events": [
+        {
+          "t": 1797729771237,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1797729771237,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1797705914120,
           "level": "notable",
@@ -5782,31 +5800,25 @@
           "title": "Couldn't price S&P 500 ETF",
           "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
           "url": ""
-        },
-        {
-          "t": 1796603662254,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
-        },
-        {
-          "t": 1796603662254,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 46781
+          "BTC": 46954
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1797729771252,
+      "ran": 2,
+      "skipped": 8,
+      "failed": 0,
+      "notified": 0,
+      "held": 8
+    },
     {
       "t": 1797719370847,
       "ran": 2,
@@ -7398,14 +7410,6 @@
       "failed": 0,
       "notified": 0,
       "held": 23
-    },
-    {
-      "t": 1792517309907,
-      "ran": 2,
-      "skipped": 8,
-      "failed": 0,
-      "notified": 0,
-      "held": 4
     }
   ]
 }

@@ -2,14 +2,28 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1797774188778,
-      "lastOk": 1797774188778,
+      "lastRun": 1797792354123,
+      "lastOk": 1797792354123,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "5 of 20 items match /claude|anthropic|llm|agent/",
+      "lastLine": "2 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
       "events": [
+        {
+          "t": 1797770243000,
+          "level": "notable",
+          "title": "Block Anthropic traffic from your websites",
+          "detail": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1097 # Comments: 453",
+          "url": "https://github.com/LEXUGE/robotic"
+        },
+        {
+          "t": 1797704970000,
+          "level": "notable",
+          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+          "detail": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific te",
+          "url": "https://news.ycombinator.com/item?id=50968353"
+        },
         {
           "t": 1797770243000,
           "level": "notable",
@@ -415,20 +429,6 @@
           "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
           "detail": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 422 # Comments: 189",
           "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
-        },
-        {
-          "t": 1797009176000,
-          "level": "notable",
-          "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "detail": "Article URL: https://arxiv.org/abs/2509.24372 Comments URL: https://news.ycombinator.com/item?id=50855968 Points: 210 # Comments: 40",
-          "url": "https://arxiv.org/abs/2509.24372"
-        },
-        {
-          "t": 1797009176000,
-          "level": "notable",
-          "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "detail": "Article URL: https://arxiv.org/abs/2509.24372 Comments URL: https://news.ycombinator.com/item?id=50855968 Points: 123 # Comments: 27",
-          "url": "https://arxiv.org/abs/2509.24372"
         }
       ],
       "notifiedAt": {},
@@ -4072,11 +4072,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1797774189615,
-      "lastOk": 1797774189615,
+      "lastRun": 1797792354980,
+      "lastOk": 1797792354980,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,362 (-1.6%) · excludes S&P 500 ETF",
+      "lastLine": "$2,337 (-2.6%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -5398,9 +5398,27 @@
         {
           "t": 1797774189615,
           "v": 2362.1
+        },
+        {
+          "t": 1797792354980,
+          "v": 2336.55
         }
       ],
       "events": [
+        {
+          "t": 1797792354966,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1797792354966,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1797774189604,
           "level": "notable",
@@ -5806,31 +5824,25 @@
           "title": "Couldn't price S&P 500 ETF",
           "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
           "url": ""
-        },
-        {
-          "t": 1796718657462,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
-        },
-        {
-          "t": 1796718657463,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 47242
+          "BTC": 46731
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1797792354981,
+      "ran": 2,
+      "skipped": 8,
+      "failed": 0,
+      "notified": 0,
+      "held": 4
+    },
     {
       "t": 1797774189616,
       "ran": 3,
@@ -7422,14 +7434,6 @@
       "failed": 0,
       "notified": 0,
       "held": 14
-    },
-    {
-      "t": 1792559622441,
-      "ran": 3,
-      "skipped": 7,
-      "failed": 0,
-      "notified": 0,
-      "held": 13
     }
   ]
 }

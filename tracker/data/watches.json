@@ -4023,9 +4023,13 @@
         {
           "t": 1797731540166,
           "p": 46932
+        },
+        {
+          "t": 1797753618020,
+          "p": 46544
         }
       ],
-      "lastCheck": 1797731540166,
+      "lastCheck": 1797753618020,
       "nextCheck": null,
       "errorCount": 0,
       "lastError": null,
@@ -6948,9 +6952,16 @@
           "meta": {
             "simulated": true
           }
+        },
+        {
+          "t": 1797753618037,
+          "p": 248.81,
+          "meta": {
+            "simulated": true
+          }
         }
       ],
-      "lastCheck": 1797731540179,
+      "lastCheck": 1797753618037,
       "nextCheck": null,
       "errorCount": 0,
       "lastError": null,

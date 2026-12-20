@@ -2,14 +2,49 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1797750058111,
-      "lastOk": 1797750058111,
+      "lastRun": 1797774188778,
+      "lastOk": 1797774188778,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "6 of 20 items match /claude|anthropic|llm|agent/",
+      "lastLine": "5 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
       "events": [
+        {
+          "t": 1797770243000,
+          "level": "notable",
+          "title": "Block Anthropic traffic from your websites",
+          "detail": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 199 # Comments: 100",
+          "url": "https://github.com/LEXUGE/robotic"
+        },
+        {
+          "t": 1797720427000,
+          "level": "notable",
+          "title": "Don't pay Claude API rates",
+          "detail": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 837 # Comments: 391",
+          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+        },
+        {
+          "t": 1797704970000,
+          "level": "notable",
+          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+          "detail": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific te",
+          "url": "https://news.ycombinator.com/item?id=50968353"
+        },
+        {
+          "t": 1797696891000,
+          "level": "notable",
+          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+          "detail": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1981 # Comments: 466",
+          "url": "https://github.com/the-shop/mitnc"
+        },
+        {
+          "t": 1797689184000,
+          "level": "notable",
+          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "detail": "See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2588 # Comments: 875",
+          "url": "https://twitter.com/mark_k/status/2134189805395120497"
+        },
         {
           "t": 1797744162000,
           "level": "notable",
@@ -394,49 +429,14 @@
           "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
           "detail": "Article URL: https://arxiv.org/abs/2509.24372 Comments URL: https://news.ycombinator.com/item?id=50855968 Points: 123 # Comments: 27",
           "url": "https://arxiv.org/abs/2509.24372"
-        },
-        {
-          "t": 1796954315000,
-          "level": "notable",
-          "title": "An Anthropic AI tried to hide its thinking in a made-up language",
-          "detail": "Article URL: https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained Comments URL: https://news.ycombinator.com/item?id=50847550 Points: 27 # Comments: 26",
-          "url": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained"
-        },
-        {
-          "t": 1796953326000,
-          "level": "notable",
-          "title": "Pretraining Data Can Play a Large Role in Misalignment",
-          "detail": "Article URL: https://alignment.anthropic.com/2026/pretraining-misalignment/ Comments URL: https://news.ycombinator.com/item?id=50847451 Points: 47 # Comments: 28",
-          "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
-        },
-        {
-          "t": 1796937365000,
-          "level": "notable",
-          "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
-          "detail": "Article URL: https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure Comments URL: https://news.ycombinator.com/item?id=50844617 Points: 0 # Comments: 0",
-          "url": "https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure"
-        },
-        {
-          "t": 1796841830000,
-          "level": "notable",
-          "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-          "detail": "https://torrentfreak.com/images/concord-anthropic-tac.pdf Comments URL: https://news.ycombinator.com/item?id=50826766 Points: 964 # Comments: 529",
-          "url": "https://twitter.com/i/trending/2130681329087906197"
-        },
-        {
-          "t": 1796841830000,
-          "level": "notable",
-          "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
-          "detail": "Article URL: https://twitter.com/i/trending/2130681329087906197 Comments URL: https://news.ycombinator.com/item?id=50826766 Points: 180 # Comments: 76",
-          "url": "https://twitter.com/i/trending/2130681329087906197"
         }
       ],
       "notifiedAt": {},
       "memo": {}
     },
     "claude-code-releases": {
-      "lastRun": 1797750058450,
-      "lastOk": 1797750058450,
+      "lastRun": 1797774189142,
+      "lastOk": 1797774189142,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "latest is anthropics/claude-code v2.1.353",
@@ -794,6 +794,13 @@
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
         },
         {
+          "t": 1797626095000,
+          "level": "notable",
+          "title": "anthropics/claude-code v2.1.353",
+          "detail": "## What's changed\n\n- Skills from MCP servers are now generally available\n- Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn\n- Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt\n- Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; cl",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
+        },
+        {
           "t": 1797532515000,
           "level": "notable",
           "title": "anthropics/claude-code v2.1.352",
@@ -855,13 +862,6 @@
           "title": "anthropics/claude-code v2.1.341",
           "detail": "## What's changed\n\n- Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token\n- Fixed sessions starting in auto mode when `\"defaultMode\": \"default\"` is at the top level of your managed or user settings; they now start in manual mode\n- Fixed plugins and skills from your claude.ai account not syncing when `DISABLE_TELEM",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
-        },
-        {
-          "t": 1796767551000,
-          "level": "notable",
-          "title": "anthropics/claude-code v2.1.340",
-          "detail": "## What's changed\n\n- Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization\n- Added Google sign-in in `/login` for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials\n- Added warnings when a plugin that your organization set up can't be installed, and when `clau",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340"
         }
       ],
       "notifiedAt": {},
@@ -4072,11 +4072,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1797750058908,
-      "lastOk": 1797750058908,
+      "lastRun": 1797774189615,
+      "lastOk": 1797774189615,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,325 (-3.1%) · excludes S&P 500 ETF",
+      "lastLine": "$2,362 (-1.6%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -5394,9 +5394,27 @@
         {
           "t": 1797750058908,
           "v": 2325.2
+        },
+        {
+          "t": 1797774189615,
+          "v": 2362.1
         }
       ],
       "events": [
+        {
+          "t": 1797774189604,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1797774189605,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1797750058899,
           "level": "notable",
@@ -5802,31 +5820,25 @@
           "title": "Couldn't price S&P 500 ETF",
           "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
           "url": ""
-        },
-        {
-          "t": 1796685164234,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
-        },
-        {
-          "t": 1796685164234,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 46504
+          "BTC": 47242
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1797774189616,
+      "ran": 3,
+      "skipped": 7,
+      "failed": 0,
+      "notified": 0,
+      "held": 17
+    },
     {
       "t": 1797750058908,
       "ran": 6,
@@ -7418,14 +7430,6 @@
       "failed": 0,
       "notified": 0,
       "held": 13
-    },
-    {
-      "t": 1792541111091,
-      "ran": 2,
-      "skipped": 8,
-      "failed": 0,
-      "notified": 0,
-      "held": 4
     }
   ]
 }

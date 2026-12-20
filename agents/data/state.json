@@ -2,14 +2,56 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1797729770495,
-      "lastOk": 1797729770495,
+      "lastRun": 1797750058111,
+      "lastOk": 1797750058111,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "6 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
       "events": [
+        {
+          "t": 1797744162000,
+          "level": "notable",
+          "title": "What If Friday Night Was Anthropic's Move 37?",
+          "detail": "Article URL: https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy Comments URL: https://news.ycombinator.com/item?id=50973739 Points: 5 # Comments: 0",
+          "url": "https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy"
+        },
+        {
+          "t": 1797720427000,
+          "level": "notable",
+          "title": "Don't pay Claude API rates",
+          "detail": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 658 # Comments: 299",
+          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+        },
+        {
+          "t": 1797719277000,
+          "level": "notable",
+          "title": "SSHush – a policy-aware SSH agent",
+          "detail": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 60 # Comments: 19",
+          "url": "https://sshu.sh/"
+        },
+        {
+          "t": 1797704970000,
+          "level": "notable",
+          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+          "detail": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific te",
+          "url": "https://news.ycombinator.com/item?id=50968353"
+        },
+        {
+          "t": 1797696891000,
+          "level": "notable",
+          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+          "detail": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1826 # Comments: 434",
+          "url": "https://github.com/the-shop/mitnc"
+        },
+        {
+          "t": 1797689184000,
+          "level": "notable",
+          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "detail": "See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2280 # Comments: 773",
+          "url": "https://twitter.com/mark_k/status/2134189805395120497"
+        },
         {
           "t": 1797720427000,
           "level": "notable",
@@ -387,56 +429,14 @@
           "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
           "detail": "Article URL: https://twitter.com/i/trending/2130681329087906197 Comments URL: https://news.ycombinator.com/item?id=50826766 Points: 180 # Comments: 76",
           "url": "https://twitter.com/i/trending/2130681329087906197"
-        },
-        {
-          "t": 1796840652000,
-          "level": "notable",
-          "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-          "detail": "Article URL: https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges Comments URL: https://news.ycombinator.com/item?id=50826435 Points: 172 # Comments: 57",
-          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
-        },
-        {
-          "t": 1796835981000,
-          "level": "notable",
-          "title": "Anthropic tries to block Claude from being used to crack security systems",
-          "detail": "Article URL: https://www.bbc.com/news/articles/cmg46px4gee7o Comments URL: https://news.ycombinator.com/item?id=50825328 Points: 183 # Comments: 167",
-          "url": "https://www.bbc.com/news/articles/cmg46px4gee7o"
-        },
-        {
-          "t": 1796822482000,
-          "level": "notable",
-          "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
-          "detail": "Hi HN,My name is John, and I made a new geometry kernel specifically for architectural designers. I built it on my own over the last year, with a lot of help from coding agents. It is 100% TypeScript and runs fully in the browser (or Node). No native code, no wasm. I'm releasing it open source under",
-          "url": "https://commonplace-technologies.github.io/kernel/testbed/"
-        },
-        {
-          "t": 1796759850000,
-          "level": "notable",
-          "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-          "detail": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 289 # Comments: 106",
-          "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
-        },
-        {
-          "t": 1796752255000,
-          "level": "notable",
-          "title": "Copilot Fusion",
-          "detail": "Article URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/ Comments URL: https://news.ycombinator.com/item?id=50811663 Points: 184 # Comments: 113",
-          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
-        },
-        {
-          "t": 1796750379000,
-          "level": "notable",
-          "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
-          "detail": "Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis Comments URL: https://news.ycombinator.com/item?id=50811208 Points: 140 # Comments: 92",
-          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
         }
       ],
       "notifiedAt": {},
       "memo": {}
     },
     "claude-code-releases": {
-      "lastRun": 1797719370842,
-      "lastOk": 1797719370842,
+      "lastRun": 1797750058450,
+      "lastOk": 1797750058450,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "latest is anthropics/claude-code v2.1.353",
@@ -724,6 +724,13 @@
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
         },
         {
+          "t": 1797626095000,
+          "level": "notable",
+          "title": "anthropics/claude-code v2.1.353",
+          "detail": "## What's changed\n\n- Skills from MCP servers are now generally available\n- Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn\n- Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt\n- Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; cl",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
+        },
+        {
           "t": 1797532515000,
           "level": "notable",
           "title": "anthropics/claude-code v2.1.352",
@@ -785,13 +792,6 @@
           "title": "anthropics/claude-code v2.1.341",
           "detail": "## What's changed\n\n- Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token\n- Fixed sessions starting in auto mode when `\"defaultMode\": \"default\"` is at the top level of your managed or user settings; they now start in manual mode\n- Fixed plugins and skills from your claude.ai account not syncing when `DISABLE_TELEM",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
-        },
-        {
-          "t": 1796767551000,
-          "level": "notable",
-          "title": "anthropics/claude-code v2.1.340",
-          "detail": "## What's changed\n\n- Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization\n- Added Google sign-in in `/login` for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials\n- Added warnings when a plugin that your organization set up can't be installed, and when `clau",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340"
         },
         {
           "t": 1797532515000,
@@ -868,8 +868,8 @@
       "memo": {}
     },
     "career": {
-      "lastRun": 1797690829870,
-      "lastOk": 1797690829870,
+      "lastRun": 1797750058451,
+      "lastOk": 1797750058451,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "2 active goals · 1/6 milestones · 2 drifting",
@@ -1502,9 +1502,83 @@
         {
           "t": 1797690829870,
           "v": 17
+        },
+        {
+          "t": 1797750058452,
+          "v": 17
         }
       ],
       "events": [
+        {
+          "t": 1797750058451,
+          "level": "notable",
+          "title": "Log 50 supervised procedures — 11 days left",
+          "detail": "Finish fellowship strong, due 2026-12-31.",
+          "url": ""
+        },
+        {
+          "t": 1797750058451,
+          "level": "notable",
+          "title": "Present at the departmental meeting is past its date",
+          "detail": "Finish fellowship strong — was due 2026-11-15.",
+          "url": ""
+        },
+        {
+          "t": 1797750058451,
+          "level": "notable",
+          "title": "Mid-year review with supervisor — 42 days left",
+          "detail": "Finish fellowship strong, due 2027-01-31.",
+          "url": ""
+        },
+        {
+          "t": 1797750058451,
+          "level": "notable",
+          "title": "Finish fellowship strong hasn't moved in 110 days",
+          "detail": "Last note was 2026-09-01. Either it's still a goal and it needs an hour this week, or it isn't and it should come off the list.",
+          "url": ""
+        },
+        {
+          "t": 1797750058451,
+          "level": "notable",
+          "title": "First-author paper submitted — 71 days left",
+          "detail": "Due 2027-03-01.",
+          "url": ""
+        },
+        {
+          "t": 1797750058451,
+          "level": "notable",
+          "title": "✓ Protocol approved",
+          "detail": "First-author paper submitted — finished 2026-08-20.",
+          "url": ""
+        },
+        {
+          "t": 1797750058451,
+          "level": "notable",
+          "title": "Data collection complete is past its date",
+          "detail": "First-author paper submitted — was due 2026-12-15.",
+          "url": ""
+        },
+        {
+          "t": 1797750058451,
+          "level": "notable",
+          "title": "Draft to co-authors — 43 days left",
+          "detail": "First-author paper submitted, due 2027-02-01.",
+          "url": ""
+        },
+        {
+          "t": 1797750058451,
+          "level": "notable",
+          "title": "First-author paper submitted hasn't moved in 122 days",
+          "detail": "Last note was 2026-08-20. Either it's still a goal and it needs an hour this week, or it isn't and it should come off the list.",
+          "url": ""
+        },
+        {
+          "t": 1797750058451,
+          "level": "notable",
+          "title": "Time for a goals review",
+          "detail": "It's been 172 days since 2026-07-01. Re-read the list, cut what's dead, set the next milestones.",
+          "url": ""
+        },
         {
           "t": 1797690829870,
           "level": "notable",
@@ -1854,86 +1928,16 @@
           "title": "Time for a goals review",
           "detail": "It's been 169 days since 2026-07-01. Re-read the list, cut what's dead, set the next milestones.",
           "url": ""
-        },
-        {
-          "t": 1797458046444,
-          "level": "notable",
-          "title": "Log 50 supervised procedures — 15 days left",
-          "detail": "Finish fellowship strong, due 2026-12-31.",
-          "url": ""
-        },
-        {
-          "t": 1797458046444,
-          "level": "notable",
-          "title": "Present at the departmental meeting is past its date",
-          "detail": "Finish fellowship strong — was due 2026-11-15.",
-          "url": ""
-        },
-        {
-          "t": 1797458046444,
-          "level": "notable",
-          "title": "Mid-year review with supervisor — 46 days left",
-          "detail": "Finish fellowship strong, due 2027-01-31.",
-          "url": ""
-        },
-        {
-          "t": 1797458046444,
-          "level": "notable",
-          "title": "Finish fellowship strong hasn't moved in 106 days",
-          "detail": "Last note was 2026-09-01. Either it's still a goal and it needs an hour this week, or it isn't and it should come off the list.",
-          "url": ""
-        },
-        {
-          "t": 1797458046444,
-          "level": "notable",
-          "title": "First-author paper submitted — 75 days left",
-          "detail": "Due 2027-03-01.",
-          "url": ""
-        },
-        {
-          "t": 1797458046444,
-          "level": "notable",
-          "title": "✓ Protocol approved",
-          "detail": "First-author paper submitted — finished 2026-08-20.",
-          "url": ""
-        },
-        {
-          "t": 1797458046444,
-          "level": "notable",
-          "title": "Data collection complete is past its date",
-          "detail": "First-author paper submitted — was due 2026-12-15.",
-          "url": ""
-        },
-        {
-          "t": 1797458046444,
-          "level": "notable",
-          "title": "Draft to co-authors — 47 days left",
-          "detail": "First-author paper submitted, due 2027-02-01.",
-          "url": ""
-        },
-        {
-          "t": 1797458046444,
-          "level": "notable",
-          "title": "First-author paper submitted hasn't moved in 118 days",
-          "detail": "Last note was 2026-08-20. Either it's still a goal and it needs an hour this week, or it isn't and it should come off the list.",
-          "url": ""
-        },
-        {
-          "t": 1797458046444,
-          "level": "notable",
-          "title": "Time for a goals review",
-          "detail": "It's been 168 days since 2026-07-01. Re-read the list, cut what's dead, set the next milestones.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
-        "checkedOn": "2026-12-19"
+        "checkedOn": "2026-12-20"
       }
     },
     "reading": {
-      "lastRun": 1797690829871,
-      "lastOk": 1797690829871,
+      "lastRun": 1797750058452,
+      "lastOk": 1797750058452,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "3 unread (~8 hours) · 0 finished · 0 in the last month",
@@ -2566,9 +2570,41 @@
         {
           "t": 1797690829871,
           "v": 3
+        },
+        {
+          "t": 1797750058452,
+          "v": 3
         }
       ],
       "events": [
+        {
+          "t": 1797750058452,
+          "level": "notable",
+          "title": "Read next — Current society guideline — read the update in full, not the summary",
+          "detail": "about 60 min · core · on the list 141 days",
+          "url": ""
+        },
+        {
+          "t": 1797750058452,
+          "level": "notable",
+          "title": "Read next — Survival analysis, properly this time",
+          "detail": "about 45 min · research methods · already started",
+          "url": ""
+        },
+        {
+          "t": 1797750058452,
+          "level": "notable",
+          "title": "Still unread after 141 days — Current society guideline — read the update in full, not the summary",
+          "detail": "It's allowed to come off the list. That's not the same as failing to read it.",
+          "url": ""
+        },
+        {
+          "t": 1797750058452,
+          "level": "notable",
+          "title": "Still unread after 233 days — A book that has nothing to do with work",
+          "detail": "It's allowed to come off the list. That's not the same as failing to read it.",
+          "url": ""
+        },
         {
           "t": 1797690829871,
           "level": "notable",
@@ -2960,34 +2996,6 @@
           "title": "Still unread after 224 days — A book that has nothing to do with work",
           "detail": "It's allowed to come off the list. That's not the same as failing to read it.",
           "url": ""
-        },
-        {
-          "t": 1796896584125,
-          "level": "notable",
-          "title": "Read next — Current society guideline — read the update in full, not the summary",
-          "detail": "about 60 min · core · on the list 131 days",
-          "url": ""
-        },
-        {
-          "t": 1796896584125,
-          "level": "notable",
-          "title": "Read next — Survival analysis, properly this time",
-          "detail": "about 45 min · research methods · already started",
-          "url": ""
-        },
-        {
-          "t": 1796896584125,
-          "level": "notable",
-          "title": "Still unread after 131 days — Current society guideline — read the update in full, not the summary",
-          "detail": "It's allowed to come off the list. That's not the same as failing to read it.",
-          "url": ""
-        },
-        {
-          "t": 1796896584125,
-          "level": "notable",
-          "title": "Still unread after 223 days — A book that has nothing to do with work",
-          "detail": "It's allowed to come off the list. That's not the same as failing to read it.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
@@ -2996,8 +3004,8 @@
       }
     },
     "training": {
-      "lastRun": 1797690829871,
-      "lastOk": 1797690829871,
+      "lastRun": 1797750058453,
+      "lastOk": 1797750058453,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "0/4 this week · 0 min",
@@ -3630,9 +3638,20 @@
         {
           "t": 1797690829872,
           "v": 0
+        },
+        {
+          "t": 1797750058453,
+          "v": 0
         }
       ],
       "events": [
+        {
+          "t": 1797750058453,
+          "level": "notable",
+          "title": "102 days since the last session",
+          "detail": "That was run on 2026-09-09. Rest is part of it — this is just the point you asked to be told.",
+          "url": ""
+        },
         {
           "t": 1797690829871,
           "level": "notable",
@@ -4045,13 +4064,6 @@
           "title": "61 days since the last session",
           "detail": "That was run on 2026-09-09. Rest is part of it — this is just the point you asked to be told.",
           "url": ""
-        },
-        {
-          "t": 1794157984641,
-          "level": "notable",
-          "title": "60 days since the last session",
-          "detail": "That was run on 2026-09-09. Rest is part of it — this is just the point you asked to be told.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
@@ -4060,11 +4072,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1797729771251,
-      "lastOk": 1797729771251,
+      "lastRun": 1797750058908,
+      "lastOk": 1797750058908,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,348 (-2.2%) · excludes S&P 500 ETF",
+      "lastLine": "$2,325 (-3.1%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -5378,9 +5390,27 @@
         {
           "t": 1797729771251,
           "v": 2347.7
+        },
+        {
+          "t": 1797750058908,
+          "v": 2325.2
         }
       ],
       "events": [
+        {
+          "t": 1797750058899,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1797750058899,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1797729771237,
           "level": "notable",
@@ -5786,31 +5816,25 @@
           "title": "Couldn't price S&P 500 ETF",
           "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
           "url": ""
-        },
-        {
-          "t": 1796633559657,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
-        },
-        {
-          "t": 1796633559657,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 46954
+          "BTC": 46504
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1797750058908,
+      "ran": 6,
+      "skipped": 4,
+      "failed": 0,
+      "notified": 0,
+      "held": 33
+    },
     {
       "t": 1797729771252,
       "ran": 2,
@@ -7402,14 +7426,6 @@
       "failed": 0,
       "notified": 0,
       "held": 4
-    },
-    {
-      "t": 1792529347915,
-      "ran": 5,
-      "skipped": 5,
-      "failed": 0,
-      "notified": 0,
-      "held": 23
     }
   ]
 }

@@ -2,14 +2,42 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1797881053730,
-      "lastOk": 1797881053730,
+      "lastRun": 1797904084664,
+      "lastOk": 1797904084664,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "4 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
       "events": [
+        {
+          "t": 1797898179000,
+          "level": "notable",
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "detail": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 48 # Comments: 5",
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+        },
+        {
+          "t": 1797896060000,
+          "level": "notable",
+          "title": "Opus 5.6 can't write a tokenizer",
+          "detail": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 693 # Comments: 231",
+          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
+        },
+        {
+          "t": 1797882757000,
+          "level": "notable",
+          "title": "Upload your agent logs to accelerate open-source LLM research",
+          "detail": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 425 # Comments: 46",
+          "url": "https://commontraces.org/"
+        },
+        {
+          "t": 1797881762000,
+          "level": "notable",
+          "title": "Opus 5.6 and Sonnet 5.6",
+          "detail": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb... Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 971 # Comments: 1143",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
         {
           "t": 1797878423000,
           "level": "notable",
@@ -401,48 +429,27 @@
           "title": "Three bugs in Anthropic's verified Rattle parser",
           "detail": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 267 # Comments: 65",
           "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
-        },
-        {
-          "t": 1797610501000,
-          "level": "notable",
-          "title": "Anthropic's Rattle Language",
-          "detail": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 584 # Comments: 363",
-          "url": "https://github.com/anthropics/rattle"
-        },
-        {
-          "t": 1797610501000,
-          "level": "notable",
-          "title": "Anthropic's Rattle Language",
-          "detail": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 309 # Comments: 233",
-          "url": "https://github.com/anthropics/rattle"
-        },
-        {
-          "t": 1797553579000,
-          "level": "notable",
-          "title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
-          "detail": "Article URL: https://github.com/12123124/0prompt Comments URL: https://news.ycombinator.com/item?id=50945211 Points: 4 # Comments: 1",
-          "url": "https://github.com/12123124/0prompt"
-        },
-        {
-          "t": 1797527134000,
-          "level": "notable",
-          "title": "Claude Conjectures",
-          "detail": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 467 # Comments: 272",
-          "url": "https://www.anthropic.com/conjectures"
         }
       ],
       "notifiedAt": {},
       "memo": {}
     },
     "claude-code-releases": {
-      "lastRun": 1797881054289,
-      "lastOk": 1797881054289,
+      "lastRun": 1797904085071,
+      "lastOk": 1797904085071,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "latest is anthropics/claude-code v2.1.353",
+      "lastLine": "latest is anthropics/claude-code v2.1.354",
       "seen": [],
       "metrics": [],
       "events": [
+        {
+          "t": 1797881706000,
+          "level": "notable",
+          "title": "anthropics/claude-code v2.1.354",
+          "detail": "## What's changed\n\n- Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok\n- Added Claude Sonnet 5.6 (`claude-sonnet-5-6`), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok\n- Changed Opus 5.5 and Sonnet 5.5 picks saved to your account to move to 5.6 (on Enterprise, once an admin allows i",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354"
+        },
         {
           "t": 1797626095000,
           "level": "notable",
@@ -505,13 +512,6 @@
           "title": "anthropics/claude-code v2.1.345",
           "detail": "## What's changed\n\n- Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again\n- Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code\n- Added a notice for subscribers that fast mode draws from usage credits: ",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
-        },
-        {
-          "t": 1796847955000,
-          "level": "notable",
-          "title": "anthropics/claude-code v2.1.341",
-          "detail": "## What's changed\n\n- Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token\n- Fixed sessions starting in auto mode when `\"defaultMode\": \"default\"` is at the top level of your managed or user settings; they now start in manual mode\n- Fixed plugins and skills from your claude.ai account not syncing when `DISABLE_TELEM",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
         },
         {
           "t": 1797626095000,
@@ -4096,11 +4096,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1797881064873,
-      "lastOk": 1797881064873,
+      "lastRun": 1797904095603,
+      "lastOk": 1797904095603,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,239 (-6.7%) · excludes S&P 500 ETF",
+      "lastLine": "$2,240 (-6.7%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -5438,9 +5438,27 @@
         {
           "t": 1797881064874,
           "v": 2239.15
+        },
+        {
+          "t": 1797904095603,
+          "v": 2240.3
         }
       ],
       "events": [
+        {
+          "t": 1797904095593,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1797904095593,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "fetch failed\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1797881064865,
           "level": "notable",
@@ -5846,31 +5864,25 @@
           "title": "Bitcoin is 90.0 points over target",
           "detail": "100.0% of the USD side, target 10%.",
           "url": ""
-        },
-        {
-          "t": 1796896584728,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
-        },
-        {
-          "t": 1796852166725,
-          "level": "notable",
-          "title": "Bitcoin up 5.5%",
-          "detail": "$47,500 → $50,135 since the last check.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 44783
+          "BTC": 44806
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1797904095603,
+      "ran": 3,
+      "skipped": 7,
+      "failed": 0,
+      "notified": 0,
+      "held": 16
+    },
     {
       "t": 1797881064874,
       "ran": 6,
@@ -7462,14 +7474,6 @@
       "failed": 0,
       "notified": 0,
       "held": 16
-    },
-    {
-      "t": 1792633563655,
-      "ran": 1,
-      "skipped": 9,
-      "failed": 0,
-      "notified": 0,
-      "held": 3
     }
   ]
 }

@@ -2,14 +2,28 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1797978161167,
-      "lastOk": 1797978161167,
+      "lastRun": 1797994251576,
+      "lastOk": 1797994251576,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "3 of 20 items match /claude|anthropic|llm|agent/",
+      "lastLine": "2 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
       "events": [
+        {
+          "t": 1797985683000,
+          "level": "notable",
+          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+          "detail": "On December 8, the page said:> What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.https://web.archive.org/web/20261208220914/https://www.cloud...By December 15 (the next archive.org snapshot), that sent",
+          "url": "https://news.ycombinator.com/item?id=51016411"
+        },
+        {
+          "t": 1797969389000,
+          "level": "notable",
+          "title": "Anthropic's Crypto-Notes",
+          "detail": "Article URL: https://github.com/anthropics/crypto-notes Comments URL: https://news.ycombinator.com/item?id=51012335 Points: 164 # Comments: 63",
+          "url": "https://github.com/anthropics/crypto-notes"
+        },
         {
           "t": 1797969389000,
           "level": "notable",
@@ -415,32 +429,18 @@
           "title": "Google releases an open-source tool that reduces coding agent token usage",
           "detail": "Article URL: https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner Comments URL: https://news.ycombinator.com/item?id=50967147 Points: 40 # Comments: 13",
           "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
-        },
-        {
-          "t": 1797696891000,
-          "level": "notable",
-          "title": "Mitnc – MIT for everyone except Anthropic license",
-          "detail": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 654 # Comments: 201",
-          "url": "https://github.com/the-shop/mitnc"
-        },
-        {
-          "t": 1797689184000,
-          "level": "notable",
-          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-          "detail": "Article URL: https://twitter.com/mark_k/status/2134189805395120497 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 1004 # Comments: 395",
-          "url": "https://twitter.com/mark_k/status/2134189805395120497"
         }
       ],
       "notifiedAt": {},
       "memo": {}
     },
     "claude-code-releases": {
-      "lastRun": 1797959355704,
+      "lastRun": 1797994251579,
       "lastOk": 1797931656382,
-      "errorCount": 1,
+      "errorCount": 2,
       "lastError": {
         "message": "\"api.github.com\" resolves to a private address — refusing",
-        "t": 1797959355704
+        "t": 1797994251579
       },
       "lastLine": "latest is anthropics/claude-code v2.1.355",
       "seen": [],
@@ -4123,11 +4123,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1797978161856,
-      "lastOk": 1797978161856,
+      "lastRun": 1797994252123,
+      "lastOk": 1797994252123,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,444 (+1.9%) · excludes S&P 500 ETF",
+      "lastLine": "$2,356 (-1.9%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -5481,9 +5481,27 @@
         {
           "t": 1797978161856,
           "v": 2444.4
+        },
+        {
+          "t": 1797994252123,
+          "v": 2355.6
         }
       ],
       "events": [
+        {
+          "t": 1797994252109,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1797994252109,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1797978161856,
           "level": "notable",
@@ -5889,31 +5907,25 @@
           "title": "Couldn't price S&P 500 ETF",
           "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
           "url": ""
-        },
-        {
-          "t": 1797131583488,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
-        },
-        {
-          "t": 1797131583488,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 48888
+          "BTC": 47112
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1797994252123,
+      "ran": 2,
+      "skipped": 7,
+      "failed": 1,
+      "notified": 0,
+      "held": 4
+    },
     {
       "t": 1797978161856,
       "ran": 5,
@@ -7505,14 +7517,6 @@
       "failed": 0,
       "notified": 0,
       "held": 4
-    },
-    {
-      "t": 1792708886831,
-      "ran": 2,
-      "skipped": 8,
-      "failed": 0,
-      "notified": 0,
-      "held": 11
     }
   ]
 }

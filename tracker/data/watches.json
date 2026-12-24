@@ -29,6 +29,21 @@
   "seeded": true,
   "alerts": [
     {
+      "id": "my1tn0du-ovnv61",
+      "watchId": "seed-btc",
+      "watchLabel": "Bitcoin",
+      "kind": "crypto",
+      "ruleType": "risePct",
+      "ruleLabel": "Rises % above its recent average",
+      "severity": "warning",
+      "message": "Up 7.1% vs its recent average — now $49,753",
+      "price": 49753,
+      "currency": "USD",
+      "t": 1798132458161,
+      "read": false,
+      "kindLabel": "Crypto"
+    },
+    {
       "id": "my0y676o-nrie6x",
       "watchId": "seed-demo",
       "watchLabel": "Demo fare — checks with no network needed",
@@ -4181,14 +4196,18 @@
         {
           "t": 1798107147910,
           "p": 48186
+        },
+        {
+          "t": 1798132458146,
+          "p": 49753
         }
       ],
-      "lastCheck": 1798107147910,
+      "lastCheck": 1798132458146,
       "nextCheck": null,
       "errorCount": 0,
       "lastError": null,
       "lastAlertAt": {
-        "risePct": 1790142975862,
+        "risePct": 1798132458161,
         "dropPct": 1797465553487
       },
       "cooldownMin": 360,
@@ -7225,9 +7244,16 @@
           "meta": {
             "simulated": true
           }
+        },
+        {
+          "t": 1798132458164,
+          "p": 240.24,
+          "meta": {
+            "simulated": true
+          }
         }
       ],
-      "lastCheck": 1798107147925,
+      "lastCheck": 1798132458164,
       "nextCheck": null,
       "errorCount": 0,
       "lastError": null,

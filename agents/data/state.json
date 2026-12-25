@@ -2,14 +2,21 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1798181568539,
-      "lastOk": 1798181568539,
+      "lastRun": 1798211173444,
+      "lastOk": 1798211173444,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "0 of 20 items match /claude|anthropic|llm|agent/",
+      "lastLine": "1 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
       "events": [
+        {
+          "t": 1798207349000,
+          "level": "notable",
+          "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+          "detail": "Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload.Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent age. Probably a long way from SwiftUI feature parity. Comments UR",
+          "url": "https://github.com/cl3m/swift-native"
+        },
         {
           "t": 1798078428000,
           "level": "notable",
@@ -422,21 +429,14 @@
           "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
           "detail": "See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2280 # Comments: 773",
           "url": "https://twitter.com/mark_k/status/2134189805395120497"
-        },
-        {
-          "t": 1797720427000,
-          "level": "notable",
-          "title": "Don't pay Claude API rates",
-          "detail": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 336 # Comments: 172",
-          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
         }
       ],
       "notifiedAt": {},
       "memo": {}
     },
     "claude-code-releases": {
-      "lastRun": 1798181568862,
-      "lastOk": 1798181568862,
+      "lastRun": 1798211173933,
+      "lastOk": 1798211173933,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "latest is anthropics/claude-code v2.1.358",
@@ -654,6 +654,13 @@
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349"
         },
         {
+          "t": 1798084501000,
+          "level": "notable",
+          "title": "anthropics/claude-code v2.1.358",
+          "detail": "## What's changed\n\n- Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing\n",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
+        },
+        {
           "t": 1797995104000,
           "level": "notable",
           "title": "anthropics/claude-code v2.1.357",
@@ -715,13 +722,6 @@
           "title": "anthropics/claude-code v2.1.349",
           "detail": "## What's changed\n\n- Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues\n- Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in `/plugin`\n- Added a sig",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349"
-        },
-        {
-          "t": 1797365222000,
-          "level": "notable",
-          "title": "anthropics/claude-code v2.1.348",
-          "detail": "## What's changed\n\n- Added `attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file path for each image\n- Added keys to select text and open links in fullscreen mode: `Shift+Left` at an empty prompt shows a cursor to select from, and `Ctrl+]` opens the link under it\n- Added `CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP`: with it set, `claude -p` ",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348"
         },
         {
           "t": 1797995104000,
@@ -4168,11 +4168,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1798181569546,
-      "lastOk": 1798181569546,
+      "lastRun": 1798211174544,
+      "lastOk": 1798211174544,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,484 (+3.5%) · excludes S&P 500 ETF",
+      "lastLine": "$2,474 (+3.1%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -5562,9 +5562,27 @@
         {
           "t": 1798181569546,
           "v": 2484
+        },
+        {
+          "t": 1798211174545,
+          "v": 2474.4
         }
       ],
       "events": [
+        {
+          "t": 1798211174533,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1798211174534,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1798181569535,
           "level": "notable",
@@ -5970,31 +5988,25 @@
           "title": "Bitcoin is 90.0 points over target",
           "detail": "100.0% of the USD side, target 10%.",
           "url": ""
-        },
-        {
-          "t": 1797526359911,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
-        },
-        {
-          "t": 1797503252536,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 49680
+          "BTC": 49488
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1798211174545,
+      "ran": 3,
+      "skipped": 7,
+      "failed": 0,
+      "notified": 0,
+      "held": 13
+    },
     {
       "t": 1798181569546,
       "ran": 6,
@@ -7586,14 +7598,6 @@
       "failed": 0,
       "notified": 0,
       "held": 12
-    },
-    {
-      "t": 1792853337380,
-      "ran": 1,
-      "skipped": 9,
-      "failed": 0,
-      "notified": 0,
-      "held": 0
     }
   ]
 }

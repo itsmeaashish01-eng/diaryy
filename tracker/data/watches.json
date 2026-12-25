@@ -29,6 +29,36 @@
   "seeded": true,
   "alerts": [
     {
+      "id": "my2dilig-uz3t15",
+      "watchId": "seed-demo",
+      "watchLabel": "Demo fare — checks with no network needed",
+      "kind": "flight",
+      "ruleType": "dropPct",
+      "ruleLabel": "Falls % below its recent average",
+      "severity": "good",
+      "message": "Down 12.9% vs its recent average — now $196.73",
+      "price": 196.73,
+      "currency": "USD",
+      "t": 1798165844584,
+      "read": false,
+      "kindLabel": "Flight"
+    },
+    {
+      "id": "my2dilic-noir4x",
+      "watchId": "seed-btc",
+      "watchLabel": "Bitcoin",
+      "kind": "crypto",
+      "ruleType": "risePct",
+      "ruleLabel": "Rises % above its recent average",
+      "severity": "warning",
+      "message": "Up 5.9% vs its recent average — now $49,446",
+      "price": 49446,
+      "currency": "USD",
+      "t": 1798165844579,
+      "read": false,
+      "kindLabel": "Crypto"
+    },
+    {
       "id": "my1tn0du-ovnv61",
       "watchId": "seed-btc",
       "watchLabel": "Bitcoin",
@@ -4204,14 +4234,18 @@
         {
           "t": 1798149501507,
           "p": 48540
+        },
+        {
+          "t": 1798165844564,
+          "p": 49446
         }
       ],
-      "lastCheck": 1798149501507,
+      "lastCheck": 1798165844564,
       "nextCheck": null,
       "errorCount": 0,
       "lastError": null,
       "lastAlertAt": {
-        "risePct": 1798132458161,
+        "risePct": 1798165844579,
         "dropPct": 1797465553487
       },
       "cooldownMin": 360,
@@ -7262,14 +7296,21 @@
           "meta": {
             "simulated": true
           }
+        },
+        {
+          "t": 1798165844582,
+          "p": 196.73,
+          "meta": {
+            "simulated": true
+          }
         }
       ],
-      "lastCheck": 1798149501518,
+      "lastCheck": 1798165844582,
       "nextCheck": null,
       "errorCount": 0,
       "lastError": null,
       "lastAlertAt": {
-        "dropPct": 1798079605728
+        "dropPct": 1798165844584
       },
       "cooldownMin": 180,
       "notes": "Simulated. Proves the hourly job runs end to end. Delete once your real watches are in."

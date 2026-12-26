@@ -2,14 +2,35 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1798275497820,
-      "lastOk": 1798275497820,
+      "lastRun": 1798300269317,
+      "lastOk": 1798300269317,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "3 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
       "events": [
+        {
+          "t": 1798299182000,
+          "level": "notable",
+          "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+          "detail": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 8 # Comments: 0",
+          "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
+        },
+        {
+          "t": 1798298423000,
+          "level": "notable",
+          "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
+          "detail": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 24 # Comments: 3",
+          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna"
+        },
+        {
+          "t": 1798266069000,
+          "level": "notable",
+          "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+          "detail": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 127 # Comments: 140",
+          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"
+        },
         {
           "t": 1798266069000,
           "level": "notable",
@@ -408,35 +429,14 @@
           "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
           "detail": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific te",
           "url": "https://news.ycombinator.com/item?id=50968353"
-        },
-        {
-          "t": 1797770243000,
-          "level": "notable",
-          "title": "Block Anthropic traffic from your websites",
-          "detail": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 199 # Comments: 100",
-          "url": "https://github.com/LEXUGE/robotic"
-        },
-        {
-          "t": 1797720427000,
-          "level": "notable",
-          "title": "Don't pay Claude API rates",
-          "detail": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 837 # Comments: 391",
-          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
-        },
-        {
-          "t": 1797704970000,
-          "level": "notable",
-          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-          "detail": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific te",
-          "url": "https://news.ycombinator.com/item?id=50968353"
         }
       ],
       "notifiedAt": {},
       "memo": {}
     },
     "claude-code-releases": {
-      "lastRun": 1798275498221,
-      "lastOk": 1798275498221,
+      "lastRun": 1798300269711,
+      "lastOk": 1798300269711,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "latest is anthropics/claude-code v2.1.358",
@@ -4192,11 +4192,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1798275498910,
-      "lastOk": 1798275498910,
+      "lastRun": 1798300270345,
+      "lastOk": 1798300270345,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,457 (+2.4%) · excludes S&P 500 ETF",
+      "lastLine": "$2,467 (+2.8%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -5602,9 +5602,27 @@
         {
           "t": 1798275498910,
           "v": 2457.05
+        },
+        {
+          "t": 1798300270345,
+          "v": 2467.05
         }
       ],
       "events": [
+        {
+          "t": 1798300270331,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1798300270332,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1798275498896,
           "level": "notable",
@@ -6010,31 +6028,25 @@
           "title": "Bitcoin is 90.0 points over target",
           "detail": "100.0% of the USD side, target 10%.",
           "url": ""
-        },
-        {
-          "t": 1797621174399,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
-        },
-        {
-          "t": 1797603552605,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 49141
+          "BTC": 49341
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1798300270345,
+      "ran": 3,
+      "skipped": 7,
+      "failed": 0,
+      "notified": 0,
+      "held": 15
+    },
     {
       "t": 1798275498910,
       "ran": 6,
@@ -7626,14 +7638,6 @@
       "failed": 0,
       "notified": 0,
       "held": 2
-    },
-    {
-      "t": 1792905086796,
-      "ran": 3,
-      "skipped": 7,
-      "failed": 0,
-      "notified": 0,
-      "held": 12
     }
   ]
 }

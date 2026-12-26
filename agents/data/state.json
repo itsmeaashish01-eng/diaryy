@@ -2,14 +2,35 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1798231718793,
-      "lastOk": 1798231718793,
+      "lastRun": 1798249114239,
+      "lastOk": 1798249114239,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "2 of 20 items match /claude|anthropic|llm|agent/",
+      "lastLine": "3 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
       "events": [
+        {
+          "t": 1798244710000,
+          "level": "notable",
+          "title": "Bash is the only tool a coding agent needs",
+          "detail": "Article URL: https://ytimesy.com/blog/bash-only Comments URL: https://news.ycombinator.com/item?id=51055600 Points: 26 # Comments: 20",
+          "url": "https://ytimesy.com/blog/bash-only"
+        },
+        {
+          "t": 1798240627000,
+          "level": "notable",
+          "title": "Evil Attractor States in LLMs",
+          "detail": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 36 # Comments: 9",
+          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
+        },
+        {
+          "t": 1798228711000,
+          "level": "notable",
+          "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "detail": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 199 # Comments: 119",
+          "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758"
+        },
         {
           "t": 1798228711000,
           "level": "notable",
@@ -408,35 +429,14 @@
           "title": "What If Friday Night Was Anthropic's Move 37?",
           "detail": "Article URL: https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy Comments URL: https://news.ycombinator.com/item?id=50973739 Points: 5 # Comments: 0",
           "url": "https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy"
-        },
-        {
-          "t": 1797720427000,
-          "level": "notable",
-          "title": "Don't pay Claude API rates",
-          "detail": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 658 # Comments: 299",
-          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
-        },
-        {
-          "t": 1797719277000,
-          "level": "notable",
-          "title": "SSHush – a policy-aware SSH agent",
-          "detail": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 60 # Comments: 19",
-          "url": "https://sshu.sh/"
-        },
-        {
-          "t": 1797704970000,
-          "level": "notable",
-          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-          "detail": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific te",
-          "url": "https://news.ycombinator.com/item?id=50968353"
         }
       ],
       "notifiedAt": {},
       "memo": {}
     },
     "claude-code-releases": {
-      "lastRun": 1798211173933,
-      "lastOk": 1798211173933,
+      "lastRun": 1798249114555,
+      "lastOk": 1798249114555,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "latest is anthropics/claude-code v2.1.358",
@@ -724,6 +724,13 @@
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349"
         },
         {
+          "t": 1798084501000,
+          "level": "notable",
+          "title": "anthropics/claude-code v2.1.358",
+          "detail": "## What's changed\n\n- Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing\n",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
+        },
+        {
           "t": 1797995104000,
           "level": "notable",
           "title": "anthropics/claude-code v2.1.357",
@@ -785,13 +792,6 @@
           "title": "anthropics/claude-code v2.1.349",
           "detail": "## What's changed\n\n- Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues\n- Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in `/plugin`\n- Added a sig",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349"
-        },
-        {
-          "t": 1797365222000,
-          "level": "notable",
-          "title": "anthropics/claude-code v2.1.348",
-          "detail": "## What's changed\n\n- Added `attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file path for each image\n- Added keys to select text and open links in fullscreen mode: `Shift+Left` at an empty prompt shows a cursor to select from, and `Ctrl+]` opens the link under it\n- Added `CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP`: with it set, `claude -p` ",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348"
         },
         {
           "t": 1797995104000,
@@ -4180,11 +4180,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1798231719392,
-      "lastOk": 1798231719392,
+      "lastRun": 1798249115073,
+      "lastOk": 1798249115073,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,469 (+2.9%) · excludes S&P 500 ETF",
+      "lastLine": "$2,502 (+4.2%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -5582,9 +5582,27 @@
         {
           "t": 1798231719392,
           "v": 2468.9
+        },
+        {
+          "t": 1798249115073,
+          "v": 2501.55
         }
       ],
       "events": [
+        {
+          "t": 1798249115060,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1798249115061,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1798231719381,
           "level": "notable",
@@ -5990,31 +6008,25 @@
           "title": "Bitcoin is 90.0 points over target",
           "detail": "100.0% of the USD side, target 10%.",
           "url": ""
-        },
-        {
-          "t": 1797577629288,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "fetch failed\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
-        },
-        {
-          "t": 1797542873690,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 49378
+          "BTC": 50031
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1798249115073,
+      "ran": 3,
+      "skipped": 7,
+      "failed": 0,
+      "notified": 0,
+      "held": 15
+    },
     {
       "t": 1798231719392,
       "ran": 5,
@@ -7606,14 +7618,6 @@
       "failed": 0,
       "notified": 0,
       "held": 14
-    },
-    {
-      "t": 1792876056730,
-      "ran": 1,
-      "skipped": 9,
-      "failed": 0,
-      "notified": 0,
-      "held": 0
     }
   ]
 }

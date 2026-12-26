@@ -2,14 +2,28 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1798300269317,
-      "lastOk": 1798300269317,
+      "lastRun": 1798316400548,
+      "lastOk": 1798316400548,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "3 of 20 items match /claude|anthropic|llm|agent/",
+      "lastLine": "2 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
       "events": [
+        {
+          "t": 1798299182000,
+          "level": "notable",
+          "title": "If using Opus 5.6, check your projects and skills with a different provider",
+          "detail": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 376 # Comments: 165",
+          "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
+        },
+        {
+          "t": 1798266069000,
+          "level": "notable",
+          "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+          "detail": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 140 # Comments: 164",
+          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"
+        },
         {
           "t": 1798299182000,
           "level": "notable",
@@ -407,20 +421,6 @@
           "level": "notable",
           "title": "Block Anthropic traffic from your websites",
           "detail": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1308 # Comments: 563",
-          "url": "https://github.com/LEXUGE/robotic"
-        },
-        {
-          "t": 1797704970000,
-          "level": "notable",
-          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-          "detail": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific te",
-          "url": "https://news.ycombinator.com/item?id=50968353"
-        },
-        {
-          "t": 1797770243000,
-          "level": "notable",
-          "title": "Block Anthropic traffic from your websites",
-          "detail": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1097 # Comments: 453",
           "url": "https://github.com/LEXUGE/robotic"
         },
         {
@@ -4192,11 +4192,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1798300270345,
-      "lastOk": 1798300270345,
+      "lastRun": 1798316401209,
+      "lastOk": 1798316401209,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,467 (+2.8%) · excludes S&P 500 ETF",
+      "lastLine": "$2,468 (+2.8%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -5606,9 +5606,27 @@
         {
           "t": 1798300270345,
           "v": 2467.05
+        },
+        {
+          "t": 1798316401209,
+          "v": 2467.75
         }
       ],
       "events": [
+        {
+          "t": 1798316401200,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1798316401200,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1798300270331,
           "level": "notable",
@@ -6014,31 +6032,25 @@
           "title": "Bitcoin is 90.0 points over target",
           "detail": "100.0% of the USD side, target 10%.",
           "url": ""
-        },
-        {
-          "t": 1797647605035,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
-        },
-        {
-          "t": 1797621174399,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 49341
+          "BTC": 49355
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1798316401209,
+      "ran": 2,
+      "skipped": 8,
+      "failed": 0,
+      "notified": 0,
+      "held": 4
+    },
     {
       "t": 1798300270345,
       "ran": 3,
@@ -7630,14 +7642,6 @@
       "failed": 0,
       "notified": 0,
       "held": 23
-    },
-    {
-      "t": 1792922697020,
-      "ran": 2,
-      "skipped": 8,
-      "failed": 0,
-      "notified": 0,
-      "held": 2
     }
   ]
 }

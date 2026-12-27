@@ -2,8 +2,8 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1798379579957,
-      "lastOk": 1798379579957,
+      "lastRun": 1798398255711,
+      "lastOk": 1798398255711,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "0 of 20 items match /claude|anthropic|llm|agent/",
@@ -4216,11 +4216,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1798379581108,
-      "lastOk": 1798379581108,
+      "lastRun": 1798398256462,
+      "lastOk": 1798398256462,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,472 (+3.0%) · excludes S&P 500 ETF",
+      "lastLine": "$2,509 (+4.5%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -5642,9 +5642,27 @@
         {
           "t": 1798379581108,
           "v": 2472.25
+        },
+        {
+          "t": 1798398256462,
+          "v": 2508.8
         }
       ],
       "events": [
+        {
+          "t": 1798398256453,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1798398256453,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1798379581098,
           "level": "notable",
@@ -6050,31 +6068,25 @@
           "title": "Bitcoin is 90.0 points over target",
           "detail": "100.0% of the USD side, target 10%.",
           "url": ""
-        },
-        {
-          "t": 1797705914120,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
-        },
-        {
-          "t": 1797690840393,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 49445
+          "BTC": 50176
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1798398256463,
+      "ran": 2,
+      "skipped": 8,
+      "failed": 0,
+      "notified": 0,
+      "held": 2
+    },
     {
       "t": 1798379581108,
       "ran": 6,
@@ -7666,14 +7678,6 @@
       "failed": 0,
       "notified": 0,
       "held": 4
-    },
-    {
-      "t": 1792971015430,
-      "ran": 1,
-      "skipped": 9,
-      "failed": 0,
-      "notified": 0,
-      "held": 2
     }
   ]
 }

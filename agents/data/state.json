@@ -2,11 +2,11 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1798329454518,
-      "lastOk": 1798329454518,
+      "lastRun": 1798352682549,
+      "lastOk": 1798352682549,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "1 of 20 items match /claude|anthropic|llm|agent/",
+      "lastLine": "0 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
       "events": [
@@ -435,8 +435,8 @@
       "memo": {}
     },
     "claude-code-releases": {
-      "lastRun": 1798329454891,
-      "lastOk": 1798329454891,
+      "lastRun": 1798352682922,
+      "lastOk": 1798352682922,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "latest is anthropics/claude-code v2.1.358",
@@ -4204,11 +4204,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1798316401209,
-      "lastOk": 1798316401209,
+      "lastRun": 1798352683740,
+      "lastOk": 1798352683740,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,468 (+2.8%) · excludes S&P 500 ETF",
+      "lastLine": "$2,461 (+2.5%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -5622,9 +5622,27 @@
         {
           "t": 1798316401209,
           "v": 2467.75
+        },
+        {
+          "t": 1798352683740,
+          "v": 2460.65
         }
       ],
       "events": [
+        {
+          "t": 1798352683726,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1798352683726,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1798316401200,
           "level": "notable",
@@ -6030,31 +6048,25 @@
           "title": "Bitcoin is 90.0 points over target",
           "detail": "100.0% of the USD side, target 10%.",
           "url": ""
-        },
-        {
-          "t": 1797668978322,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
-        },
-        {
-          "t": 1797647605035,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 49355
+          "BTC": 49213
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1798352683740,
+      "ran": 3,
+      "skipped": 7,
+      "failed": 0,
+      "notified": 0,
+      "held": 12
+    },
     {
       "t": 1798329454900,
       "ran": 5,
@@ -7646,14 +7658,6 @@
       "failed": 0,
       "notified": 0,
       "held": 13
-    },
-    {
-      "t": 1792950487764,
-      "ran": 1,
-      "skipped": 9,
-      "failed": 0,
-      "notified": 0,
-      "held": 1
     }
   ]
 }

@@ -2,14 +2,21 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1798427532481,
-      "lastOk": 1798427532481,
+      "lastRun": 1798460320113,
+      "lastOk": 1798460320113,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "2 of 20 items match /claude|anthropic|llm|agent/",
+      "lastLine": "1 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
       "events": [
+        {
+          "t": 1798425135000,
+          "level": "notable",
+          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "detail": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 1651 # Comments: 461",
+          "url": "https://twitter.com/addyosmani/status/2137276318526148657"
+        },
         {
           "t": 1798425429000,
           "level": "notable",
@@ -422,21 +429,14 @@
           "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
           "detail": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 50 # Comments: 10",
           "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails"
-        },
-        {
-          "t": 1797810636000,
-          "level": "notable",
-          "title": "Goodbye, Anthropic",
-          "detail": "Article URL: https://verne.sh/goodbye-anthropic/ Comments URL: https://news.ycombinator.com/item?id=50983207 Points: 94 # Comments: 43",
-          "url": "https://verne.sh/goodbye-anthropic/"
         }
       ],
       "notifiedAt": {},
       "memo": {}
     },
     "claude-code-releases": {
-      "lastRun": 1798413095106,
-      "lastOk": 1798413095106,
+      "lastRun": 1798460320734,
+      "lastOk": 1798460320734,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "latest is anthropics/claude-code v2.1.358",
@@ -4228,11 +4228,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1798427533208,
-      "lastOk": 1798427533208,
+      "lastRun": 1798460321468,
+      "lastOk": 1798460321468,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,424 (+1.0%) · excludes S&P 500 ETF",
+      "lastLine": "$2,407 (+0.3%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -5666,9 +5666,27 @@
         {
           "t": 1798427533208,
           "v": 2424.2
+        },
+        {
+          "t": 1798460321468,
+          "v": 2407.35
         }
       ],
       "events": [
+        {
+          "t": 1798460321454,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1798460321454,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1798427533194,
           "level": "notable",
@@ -6074,31 +6092,25 @@
           "title": "Bitcoin is 90.0 points over target",
           "detail": "100.0% of the USD side, target 10%.",
           "url": ""
-        },
-        {
-          "t": 1797774189605,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
-        },
-        {
-          "t": 1797750058899,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 48484
+          "BTC": 48147
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1798460321468,
+      "ran": 3,
+      "skipped": 7,
+      "failed": 0,
+      "notified": 0,
+      "held": 13
+    },
     {
       "t": 1798427533208,
       "ran": 5,
@@ -7690,14 +7702,6 @@
       "failed": 0,
       "notified": 0,
       "held": 16
-    },
-    {
-      "t": 1793025059277,
-      "ran": 3,
-      "skipped": 7,
-      "failed": 0,
-      "notified": 0,
-      "held": 15
     }
   ]
 }

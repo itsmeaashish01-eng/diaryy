@@ -2,14 +2,35 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1798498489108,
-      "lastOk": 1798498489108,
+      "lastRun": 1798519971174,
+      "lastOk": 1798519971174,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "4 of 20 items match /claude|anthropic|llm|agent/",
+      "lastLine": "3 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
       "events": [
+        {
+          "t": 1798507133000,
+          "level": "notable",
+          "title": "Removing a fraud prevention test from Claude",
+          "detail": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 167 # Comments: 130",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        },
+        {
+          "t": 1798490216000,
+          "level": "notable",
+          "title": "Check if Claude Desktop's hidden device check ran on your computer",
+          "detail": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 797 # Comments: 286",
+          "url": "https://github.com/LayoutXML/Umber-Finch-check"
+        },
+        {
+          "t": 1798490167000,
+          "level": "notable",
+          "title": "Time to DeClaude",
+          "detail": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 1430 # Comments: 317",
+          "url": "https://de-claude.net/"
+        },
         {
           "t": 1798490397000,
           "level": "notable",
@@ -408,27 +429,6 @@
           "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
           "detail": "Article URL: https://words.filippo.io/yubikey-agent-pqc/ Comments URL: https://news.ycombinator.com/item?id=50984249 Points: 69 # Comments: 4",
           "url": "https://words.filippo.io/yubikey-agent-pqc/"
-        },
-        {
-          "t": 1797814208000,
-          "level": "notable",
-          "title": "Anthropic's developer backlash has officially broken a GitHub record",
-          "detail": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?id=50983734 Points: 499 # Comments: 222",
-          "url": "https://twitter.com/hanoverr56/status/2134663585133412667"
-        },
-        {
-          "t": 1797810636000,
-          "level": "notable",
-          "title": "Goodbye, Anthropic",
-          "detail": "Article URL: https://verne.sh/goodbye-anthropic/ Comments URL: https://news.ycombinator.com/item?id=50983207 Points: 1321 # Comments: 641",
-          "url": "https://verne.sh/goodbye-anthropic/"
-        },
-        {
-          "t": 1797770243000,
-          "level": "notable",
-          "title": "Block Anthropic traffic from your websites",
-          "detail": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1547 # Comments: 623",
-          "url": "https://github.com/LEXUGE/robotic"
         }
       ],
       "notifiedAt": {},
@@ -4243,11 +4243,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1798498489614,
-      "lastOk": 1798498489614,
+      "lastRun": 1798519971686,
+      "lastOk": 1798519971686,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,434 (+1.4%) · excludes S&P 500 ETF",
+      "lastLine": "$2,460 (+2.5%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -5689,9 +5689,27 @@
         {
           "t": 1798498489614,
           "v": 2434.45
+        },
+        {
+          "t": 1798519971686,
+          "v": 2459.8
         }
       ],
       "events": [
+        {
+          "t": 1798519971672,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1798519971672,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1798498489600,
           "level": "notable",
@@ -6097,31 +6115,25 @@
           "title": "Bitcoin is 90.0 points over target",
           "detail": "100.0% of the USD side, target 10%.",
           "url": ""
-        },
-        {
-          "t": 1797820435366,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
-        },
-        {
-          "t": 1797792354966,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 48689
+          "BTC": 49196
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1798519971687,
+      "ran": 2,
+      "skipped": 8,
+      "failed": 0,
+      "notified": 0,
+      "held": 5
+    },
     {
       "t": 1798498489615,
       "ran": 5,
@@ -7713,14 +7725,6 @@
       "failed": 0,
       "notified": 0,
       "held": 4
-    },
-    {
-      "t": 1793059364695,
-      "ran": 2,
-      "skipped": 8,
-      "failed": 0,
-      "notified": 0,
-      "held": 12
     }
   ]
 }

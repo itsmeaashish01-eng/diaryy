@@ -2,14 +2,28 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1798552404949,
-      "lastOk": 1798552404949,
+      "lastRun": 1798579745158,
+      "lastOk": 1798579745158,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "4 of 20 items match /claude|anthropic|llm|agent/",
+      "lastLine": "2 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
       "events": [
+        {
+          "t": 1798577218000,
+          "level": "notable",
+          "title": "Trust in Claude Is Eroding",
+          "detail": "Article URL: https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding Comments URL: https://news.ycombinator.com/item?id=51109718 Points: 39 # Comments: 4",
+          "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding"
+        },
+        {
+          "t": 1798569308000,
+          "level": "notable",
+          "title": "Why Anthropic is a bad company",
+          "detail": "Article URL: https://osano.ai/words/anthropic-is-evil Comments URL: https://news.ycombinator.com/item?id=51107845 Points: 446 # Comments: 192",
+          "url": "https://osano.ai/words/anthropic-is-evil"
+        },
         {
           "t": 1798542773000,
           "level": "notable",
@@ -415,28 +429,14 @@
           "title": "Upload your agent logs to accelerate open-source LLM research",
           "detail": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 425 # Comments: 46",
           "url": "https://commontraces.org/"
-        },
-        {
-          "t": 1797881762000,
-          "level": "notable",
-          "title": "Opus 5.6 and Sonnet 5.6",
-          "detail": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb... Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 971 # Comments: 1143",
-          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-        },
-        {
-          "t": 1797878423000,
-          "level": "notable",
-          "title": "Claude sabotaged latest Strata 0.2.35 release",
-          "detail": "Article URL: https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235 Comments URL: https://news.ycombinator.com/item?id=50994725 Points: 95 # Comments: 15",
-          "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235"
         }
       ],
       "notifiedAt": {},
       "memo": {}
     },
     "claude-code-releases": {
-      "lastRun": 1798552405316,
-      "lastOk": 1798552405316,
+      "lastRun": 1798579745538,
+      "lastOk": 1798579745538,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "latest is anthropics/claude-code v2.1.358",
@@ -4252,11 +4252,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1798552405882,
-      "lastOk": 1798552405882,
+      "lastRun": 1798579746270,
+      "lastOk": 1798579746270,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,412 (+0.5%) · excludes S&P 500 ETF",
+      "lastLine": "$2,399 (-0.0%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -5706,9 +5706,27 @@
         {
           "t": 1798552405882,
           "v": 2411.85
+        },
+        {
+          "t": 1798579746270,
+          "v": 2399.4
         }
       ],
       "events": [
+        {
+          "t": 1798579746260,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1798579746260,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1798552405868,
           "level": "notable",
@@ -6114,31 +6132,25 @@
           "title": "Bitcoin is 90.0 points over target",
           "detail": "100.0% of the USD side, target 10%.",
           "url": ""
-        },
-        {
-          "t": 1797881064865,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "fetch failed\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
-        },
-        {
-          "t": 1797845705043,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 48237
+          "BTC": 47988
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1798579746270,
+      "ran": 3,
+      "skipped": 7,
+      "failed": 0,
+      "notified": 0,
+      "held": 14
+    },
     {
       "t": 1798552405883,
       "ran": 6,
@@ -7730,14 +7742,6 @@
       "failed": 0,
       "notified": 0,
       "held": 6
-    },
-    {
-      "t": 1793098357994,
-      "ran": 6,
-      "skipped": 4,
-      "failed": 0,
-      "notified": 0,
-      "held": 24
     }
   ]
 }

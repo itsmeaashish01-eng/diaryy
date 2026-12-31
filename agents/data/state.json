@@ -2,14 +2,28 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1798731621095,
-      "lastOk": 1798731621095,
+      "lastRun": 1798754818727,
+      "lastOk": 1798754818727,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "1 of 20 items match /claude|anthropic|llm|agent/",
+      "lastLine": "2 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
       "events": [
+        {
+          "t": 1798751555000,
+          "level": "notable",
+          "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+          "detail": "Article URL: https://twitter.com/thdxr/status/2138493207973376212 Comments URL: https://news.ycombinator.com/item?id=51138850 Points: 37 # Comments: 14",
+          "url": "https://twitter.com/thdxr/status/2138493207973376212"
+        },
+        {
+          "t": 1798734144000,
+          "level": "notable",
+          "title": "Claude Sift Beacon Evidence",
+          "detail": "https://x.com/DavidRBellamy/status/2138458339247833340Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain:https://www.tomshardware.com/tech-industry/cyber-security/cl... Comments URL: https://news.ycombinator.com/item?id=51134890 Points: 460 # Comments: ",
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+        },
         {
           "t": 1798707046000,
           "level": "notable",
@@ -415,28 +429,14 @@
           "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
           "detail": "Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27 Comments URL: https://news.ycombinator.com/item?id=51002442 Points: 492 # Comments: 139",
           "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
-        },
-        {
-          "t": 1797910765000,
-          "level": "notable",
-          "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-          "detail": "Article URL: https://github.com/day50-dev/unrefuse Comments URL: https://news.ycombinator.com/item?id=51001491 Points: 70 # Comments: 7",
-          "url": "https://github.com/day50-dev/unrefuse"
-        },
-        {
-          "t": 1797906342000,
-          "level": "notable",
-          "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-          "detail": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914\"Opus 5.6's safeguards stopped the response above\" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 388 # Comments: 62",
-          "url": "https://news.ycombinator.com/item?id=51000903"
         }
       ],
       "notifiedAt": {},
       "memo": {}
     },
     "claude-code-releases": {
-      "lastRun": 1798731621563,
-      "lastOk": 1798731621563,
+      "lastRun": 1798754819077,
+      "lastOk": 1798754819077,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "latest is anthropics/claude-code v2.1.358",
@@ -4288,11 +4288,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1798731622185,
-      "lastOk": 1798731622185,
+      "lastRun": 1798754819813,
+      "lastOk": 1798754819813,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,507 (+4.5%) · excludes S&P 500 ETF",
+      "lastLine": "$2,470 (+2.9%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -5766,9 +5766,27 @@
         {
           "t": 1798731622185,
           "v": 2507.35
+        },
+        {
+          "t": 1798754819813,
+          "v": 2469.55
         }
       ],
       "events": [
+        {
+          "t": 1798754819803,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1798754819803,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1798731622174,
           "level": "notable",
@@ -6174,31 +6192,25 @@
           "title": "Couldn't price S&P 500 ETF",
           "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
           "url": ""
-        },
-        {
-          "t": 1797994252109,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
-        },
-        {
-          "t": 1797994252109,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 50147
+          "BTC": 49391
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1798754819813,
+      "ran": 3,
+      "skipped": 7,
+      "failed": 0,
+      "notified": 0,
+      "held": 14
+    },
     {
       "t": 1798731622185,
       "ran": 6,
@@ -7790,14 +7802,6 @@
       "failed": 0,
       "notified": 0,
       "held": 14
-    },
-    {
-      "t": 1793216915655,
-      "ran": 2,
-      "skipped": 8,
-      "failed": 0,
-      "notified": 0,
-      "held": 4
     }
   ]
 }

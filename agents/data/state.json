@@ -2,14 +2,42 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1798671437587,
-      "lastOk": 1798671437587,
+      "lastRun": 1798701084132,
+      "lastOk": 1798701084132,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "3 of 20 items match /claude|anthropic|llm|agent/",
+      "lastLine": "4 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
       "events": [
+        {
+          "t": 1798690923000,
+          "level": "notable",
+          "title": "Request Your Claude Data",
+          "detail": "Article URL: https://declauding.org/ Comments URL: https://news.ycombinator.com/item?id=51128612 Points: 222 # Comments: 24",
+          "url": "https://declauding.org/"
+        },
+        {
+          "t": 1798679672000,
+          "level": "notable",
+          "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+          "detail": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/ Comments URL: https://news.ycombinator.com/item?id=51127182 Points: 427 # Comments: 103",
+          "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"
+        },
+        {
+          "t": 1798648709000,
+          "level": "notable",
+          "title": "How LLMs work, an intuitive and visual guide",
+          "detail": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 921 # Comments: 194",
+          "url": "https://www.jonathanlhuang.com/llms/"
+        },
+        {
+          "t": 1798648475000,
+          "level": "notable",
+          "title": "Shrooms.md – recreational drugs for your agent",
+          "detail": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 491 # Comments: 150",
+          "url": "https://github.com/xraymemory/shrooms.md"
+        },
         {
           "t": 1798654174000,
           "level": "notable",
@@ -401,42 +429,14 @@
           "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
           "detail": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 628 # Comments: 256",
           "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
-        },
-        {
-          "t": 1797898179000,
-          "level": "notable",
-          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-          "detail": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 423 # Comments: 70",
-          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
-        },
-        {
-          "t": 1797896060000,
-          "level": "notable",
-          "title": "\"I can't give you that tokenizer\"",
-          "detail": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 1980 # Comments: 571",
-          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
-        },
-        {
-          "t": 1797882757000,
-          "level": "notable",
-          "title": "Upload your agent logs to accelerate open-source LLM research",
-          "detail": "See also https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 724 # Comments: 247",
-          "url": "https://commontraces.org/"
-        },
-        {
-          "t": 1797881762000,
-          "level": "notable",
-          "title": "Opus 5.6 and Sonnet 5.6",
-          "detail": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb... Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 1171 # Comments: 1271",
-          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
         }
       ],
       "notifiedAt": {},
       "memo": {}
     },
     "claude-code-releases": {
-      "lastRun": 1798671437945,
-      "lastOk": 1798671437945,
+      "lastRun": 1798701084475,
+      "lastOk": 1798701084475,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "latest is anthropics/claude-code v2.1.358",
@@ -4276,11 +4276,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1798671438489,
-      "lastOk": 1798671438489,
+      "lastRun": 1798701085059,
+      "lastOk": 1798701085059,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,480 (+3.3%) · excludes S&P 500 ETF",
+      "lastLine": "$2,542 (+5.9%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -5746,9 +5746,27 @@
         {
           "t": 1798671438489,
           "v": 2480.05
+        },
+        {
+          "t": 1798701085059,
+          "v": 2541.6
         }
       ],
       "events": [
+        {
+          "t": 1798701085048,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1798701085049,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1798671438479,
           "level": "notable",
@@ -6154,31 +6172,25 @@
           "title": "Bitcoin is 90.0 points over target",
           "detail": "100.0% of the USD side, target 10%.",
           "url": ""
-        },
-        {
-          "t": 1797978161856,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
-        },
-        {
-          "t": 1797959356559,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 49601
+          "BTC": 50832
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1798701085059,
+      "ran": 3,
+      "skipped": 7,
+      "failed": 0,
+      "notified": 0,
+      "held": 16
+    },
     {
       "t": 1798671438489,
       "ran": 6,
@@ -7770,14 +7782,6 @@
       "failed": 0,
       "notified": 0,
       "held": 26
-    },
-    {
-      "t": 1793171917179,
-      "ran": 3,
-      "skipped": 7,
-      "failed": 0,
-      "notified": 0,
-      "held": 14
     }
   ]
 }

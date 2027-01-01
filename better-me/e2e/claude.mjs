@@ -49,10 +49,11 @@ const fake = () => {
 };
 
 const browser = await chromium.launch(), problems = [], { defaultBrowserType, ...iphone } = devices['iPhone 15 Pro'];
-async function device(opts, storage) {
+async function device(opts, storage, before) {
   const c = await browser.newContext({ ...iphone, timezoneId: 'America/New_York', ...opts });
   await c.exposeFunction('__rpc', (...a) => rpc(null, ...a)); await c.exposeFunction('__save', (_, n, d) => { saved.push([n, d]); });
   await c.addInitScript(fake);
+  await before?.(c);
   const p = await c.newPage(); p.setDefaultTimeout(9000);
   p.on('pageerror', (e) => problems.push('error: ' + e.message)); p.on('console', (m) => { if (m.type() === 'error' && !/favicon|404/.test(m.text())) problems.push(m.text()); });
   await p.goto('http://localhost:8894/' + (storage ? '?storage' : ''));
@@ -129,6 +130,29 @@ try {
   const before = records();
   await a.getByLabel('Backup file').setInputFiles({ name: 'b.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(big)) });
   t.ok('a large backup restores and uploads in full', await until(() => records() === before + 520, 40000), [before, records(), await a.getByRole('alert').allTextContents(), (await a.locator('body').innerText()).slice(-300)]);
+  // Installed on a computer: the app's own window, where it can notify.
+  const shown = [], asked = [];
+  const mine = await device({ viewport: { width: 1080, height: 820 }, isMobile: false, hasTouch: false }, true, async (c) => {
+    await c.clock.install({ time: new Date('2027-01-04T06:57:00-05:00') });
+    await c.exposeFunction('__show', (x) => { shown.push(x); }); await c.exposeFunction('__ask', (x) => { asked.push(x); });
+    await c.addInitScript(() => {
+      const was = window.claude.use, st = { notifications: 'prompt', 'menu-bar': 'prompt' };
+      const d = { install: { state: async () => 'installed' }, window: { setOptions: async () => ({ applied: 'now' }), show: async () => {} }, app: { dock: { setIcon: async (i) => { await window.__ask('icon ' + i.slice(0, 22)); } } },
+        permissions: { state: async (n) => st[n], request: async (l) => { l.forEach((n) => (st[n] = 'granted')); return st; }, manage: async () => {} },
+        notification: { show: async ({ body }) => { if (st.notifications !== 'granted') throw new Error('EPERM'); await window.__show(body); } }, tray: { set: async (o) => { await window.__ask('tray ' + o.icon.slice(0, 22)); return true; }, remove: async () => {} } };
+      window.claude = { use: async (n) => (n === 'desktop' ? d : was(n)) };
+    });
+  });
+  await press(mine.f, 'Open my journal'); await mine.f.getByLabel('Password', { exact: true }).fill(PW); await press(mine.f, 'Open'); await mine.f.getByRole('navigation').waitFor();
+  await go(mine, '/reminders'); await mine.f.getByRole('switch', { name: 'Notifications on this computer' }).click();
+  t.ok('the computer app can turn notifications on', await until(() => /Reminders are on/.test(shown[0] ?? '')), shown);
+  t.ok('it has an icon, and stays in the menu bar', await until(() => asked.some((x) => x === 'icon data:image/png;base64,') && asked.some((x) => x.startsWith('tray data:image/png'))), asked);
+  await mine.p.screenshot({ path: shots + 'claude-desktop.png' });
+  for (let i = 0; i < 12; i++) { await mine.p.clock.runFor(30_000); await mine.p.waitForTimeout(60); }
+  t.ok('the 7:00 reminder arrives once', shown.filter((x) => /make today meaningful/.test(x)).length === 1 && shown.length === 2, shown);
+  await go(mine, '/habits'); await mine.p.waitForTimeout(200);
+  await mine.p.clock.fastForward('05:05:00'); for (let i = 0; i < 4; i++) { await mine.p.clock.runFor(30_000); await mine.p.waitForTimeout(60); }
+  t.ok('so does noon', shown.filter((x) => /eaten/.test(x)).length === 1, shown);
   const fresh = await device({}, false); await press(fresh.f, 'Open my journal'); await press(fresh.f, 'Forgot password');
   await fresh.f.getByLabel('Recovery code', { exact: true }).fill(code.toLowerCase()); await fresh.f.getByLabel('New password', { exact: true }).fill('another quiet walk'); await press(fresh.f, 'Set new password');
   await fresh.f.getByText(GOAL).first().waitFor(); t.ok('the recovery code opens it with a new password', true);

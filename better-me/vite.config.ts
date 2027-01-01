@@ -44,7 +44,7 @@ function onePage(): Plugin {
   const about = 'A private daily companion for 2027, with morning and evening check-ins, habits, a reading timer, a journal, a full-year planner and calendar, and weekly, monthly and yearly reviews. Entries are encrypted in the page with the reader’s own password. Calm navy, cream and sage design for phone and computer. Also: habit tracker, diary, reflection app.';
   return {
     name: 'one-page', enforce: 'post',
-    transformIndexHtml: { order: 'pre', handler: (html) => html.replace(/\s*<link [^>]*>/g, '').replace('<!--splash-->', '').replace('</title>', `</title>\n    <meta name="claude:search" content="${about}" />`) },
+    transformIndexHtml: { order: 'pre', handler: (html) => html.replace(/\s*<link [^>]*>/g, '').replace('<!--splash-->', '').replace('</title>', `</title>\n    <meta name="claude:search" content="${about}" />\n    <script type="application/json" id="claude-artifacts-manifest">{"permissions": ["notifications", "menu-bar"]}</script>`) },
     generateBundle(_, bundle) {
       const html = bundle['index.html'] as any, js = Object.values(bundle).filter((f) => f.type === 'chunk'), css = Object.values(bundle).filter((f) => f.fileName.endsWith('.css')) as any[];
       if (js.length !== 1) throw new Error('expected a single script');

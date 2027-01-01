@@ -14,12 +14,15 @@ which Claude can host privately as an artifact. No Cloudflare account is needed.
 `src/lib/claude.ts` answers the API's requests from the page's own database, with
 the same encryption, so Claude stores the journal but can't read it.
 
-It can't send notifications, lock with Face ID or open offline. Its Reminders
-screen saves the reminders as a calendar file instead. To move between editions,
+On a computer it can be installed as an app from the Claude desktop app, and
+then sends its own notifications while it runs (`src/lib/desktop.ts`).
+
+Elsewhere it can't send notifications, and nowhere can it lock with Face ID or
+open offline. Its Reminders screen saves the reminders as a calendar file instead. To move between editions,
 use Profile → Full backup (JSON) in one and Restore in the other.
 
 The page needs these capabilities declared: `db`, `user`, `downloads`,
-`dictation`, and `ui` with `claims: "all"`.
+`dictation`, `desktop`, and `ui` with `claims: "all"`.
 
 ## Put it online
 

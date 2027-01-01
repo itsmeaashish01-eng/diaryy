@@ -1,6 +1,7 @@
 // The frame: tabs, routes, lock, theme. Screens live in screens/.
 
 import { lazy, Suspense, useEffect, useLayoutEffect, useState, useSyncExternalStore } from 'react';
+import { startDesktop } from './lib/desktop.ts';
 import { settings } from './lib/domain.ts';
 import { lockOn, markActive, shouldLock } from './lib/lock.ts';
 import { getMeta, storageFailing, useStore } from './lib/store.ts';
@@ -44,7 +45,7 @@ export function App() {
   const [, beat] = useState(0);
   const ready = getMeta('ready') && (account() || localOnly());
 
-  useEffect(() => { if (ready) startSync(); }, [!!ready]); // eslint-disable-line
+  useEffect(() => { if (ready) { startSync(); void startDesktop(); } }, [!!ready]); // eslint-disable-line
   useEffect(() => {
     // Keeps the greeting, the sun and the date honest while the app stays open.
     const t = setInterval(() => beat((n) => n + 1), 30_000);

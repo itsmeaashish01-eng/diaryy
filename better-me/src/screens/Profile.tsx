@@ -6,6 +6,7 @@ import { DEFAULT_REMINDERS, planDay, type Reminder } from '../../shared/reminder
 import { wallClock, toHHMM } from '../../shared/time.ts';
 import { deviceTz, doneReminders, reminders, settings, today, zone, type Settings } from '../lib/domain.ts';
 import { CLAUDE } from '../lib/claude.ts';
+import { deskReminders, useDesktop } from '../lib/desktop.ts';
 import { backup, habitsCsv, journalCsv, remindersIcs, restoreBackup, save } from '../lib/files.ts';
 import { enableLock, lockAvailable, lockOn } from '../lib/lock.ts';
 import { reminderPayload } from '../lib/reminderPayload.ts';
@@ -24,6 +25,7 @@ export function Profile() {
   const [canLock, setCanLock] = useState(false), file = useRef<HTMLInputElement>(null);
   const { busy, error, run } = useAsync();
   useEffect(() => { if (!CLAUDE) void lockAvailable().then(setCanLock); }, []);
+  const desk = useDesktop();
   const at = getMeta<number>('syncedAt'), day = today();
   const status = !acc ? 'On this device only' : sy.status === 'syncing' ? 'Syncing…' : sy.status === 'offline' ? 'Offline. Changes are saved here and will sync later.' : sy.status === 'signin' ? 'Signed out' : sy.status === 'error' ? 'Couldn’t sync. Will try again.' : at ? `Synced at ${new Date(at).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}` : 'Not synced yet';
   const pdf = () => run(async () => { await save(`better-me-journal-${day}.pdf`, 'application/pdf', await (await import('../lib/pdf.ts')).journalPdf()); });
@@ -36,6 +38,7 @@ export function Profile() {
         <Line title="Planner" onClick={() => go('/planner')} />
       </Card>
       {(!acc || sy.status === 'signin') && <Card title={acc ? 'Sign in again' : 'Add an account'}><p className="mb-3 text-soft">{acc ? 'Your journal is still here. Signing in resumes syncing.' : 'This turns on reminders, backup and your Mac. Everything already here comes along, encrypted first.'}</p><button className="btn main w-full" onClick={() => setSheet('signin')}>{acc ? 'Sign in' : 'Create or sign in'}</button></Card>}
+      {(desk.place === 'available' || desk.place === 'installed') && <Card title="On this computer"><p className="mb-3 text-soft">As an app, Better Me has its own window and icon, and can send your reminders.</p><button className="btn main w-full" onClick={() => void desk.install().then((r) => { if (r === 'failed' || r === 'unavailable') toast('That didn’t work. Use “Install as app” in this page’s menu.'); else if (r === 'installed') toast('Installing. Find Better Me among your apps.'); }, () => toast('That didn’t work. Use “Install as app” in this page’s menu.'))}>{desk.place === 'installed' ? 'Open the app' : 'Install as an app'}</button></Card>}
       <Card title="Reminders"><Line title="Times and quiet hours" sub={`${reminders().filter((r) => r.enabled).length} on`} onClick={() => go('/reminders')} /></Card>
       <Card title="Appearance"><Chips wrap label="Appearance" value={s.theme} onPick={(theme) => set({ theme })} options={[['system', 'Match device'], ['light', 'Light'], ['dark', 'Dark']]} /></Card>
       <Card title="My day">
@@ -105,11 +108,17 @@ function NoteTokenSheet({ onClose }: { onClose: () => void }) {
 export function ReminderSettings() {
   useStore();
   const s = settings(), list = reminders(), acc = account(), on = !!getMeta('push') && 'Notification' in window && Notification.permission === 'granted';
+  const desk = useDesktop();
   const [open, setOpen] = useState<string | null>(null), { busy, error, run } = useAsync();
   const d = today(), plan = planDay(reminderPayload(), d), done = new Set(doneReminders(d));
   return (
     <div>
       <Head title="Reminders" back />
+      {desk.place === 'app' && <Card title="On this computer">
+        <Line title="Notifications" sub="While Better Me is running. Anything you finish first is skipped."><Switch label="Notifications on this computer" on={desk.on} set={(v) => run(() => deskReminders(v))} /></Line>
+        <p className="mt-2 text-sm text-soft">If you close the window, the sunrise in your menu bar keeps reminders coming. If you quit the app, they stop.</p>
+        <Problem>{error}</Problem>
+      </Card>}
       {CLAUDE && <Card title="Alerts on your phone">
         <p className="mb-3 text-soft">A page inside Claude can’t send notifications. Your phone’s calendar can. This saves the reminders below as one calendar file that repeats through 2027. Open it and choose Add All, ideally into a new calendar.</p>
         <button className="btn main w-full" disabled={busy} onClick={() => run(() => save('better-me-reminders.ics', 'text/calendar', remindersIcs()))}>Save for my calendar</button>
@@ -126,7 +135,7 @@ export function ReminderSettings() {
         {list.map((r) => <div key={r.id} className="flex items-center gap-3 border-b border-line last:border-0"><button className="min-h-16 flex-1 py-2 text-left" onClick={() => setOpen(r.id)}><span className="num">{clock(r.time)}{r.days && r.days.length < 7 ? <span className="text-soft"> · {r.days.map((x) => ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][x]).join(', ')}</span> : null}</span><span className="block text-sm text-soft">{r.body || r.title}</span></button><Switch label={`${clock(r.time)} reminder`} on={r.enabled} set={(enabled) => void put('reminder:' + r.id, { enabled })} /></div>)}
         <button className="btn mt-3 w-full" onClick={() => setOpen(add('reminder:', { time: '15:00', title: 'A reminder', body: '', enabled: true }).slice(9))}><Icon name="plus" size={19} />Add a reminder</button>
       </Card>
-      {!CLAUDE && <><Card title="Today’s plan">{plan.length ? plan.map((p) => <Line key={p.key} title={p.body}><span className="num shrink-0 text-soft">{done.has(p.id) ? 'Already done' : clock(toHHMM(wallClock(p.at, zone()).min))}</span></Line>) : <p className="text-soft">Nothing will be sent today.</p>}<p className="mt-3 text-sm text-soft">Adjusted for the kind of day you’ve chosen. Anything you finish first is skipped.</p></Card>
+      {(!CLAUDE || desk.place === 'app') && <><Card title="Today’s plan">{plan.length ? plan.map((p) => <Line key={p.key} title={p.body}><span className="num shrink-0 text-soft">{done.has(p.id) ? 'Already done' : clock(toHHMM(wallClock(p.at, zone()).min))}</span></Line>) : <p className="text-soft">Nothing will be sent today.</p>}<p className="mt-3 text-sm text-soft">Adjusted for the kind of day you’ve chosen. Anything you finish first is skipped.</p></Card>
       <Card title="Quiet hours">
         <Line title="Keep quiet overnight" sub="Moves with an overnight shift"><Switch label="Quiet hours" on={s.quietOn} set={(quietOn) => set({ quietOn })} /></Line>
         {s.quietOn && <div className="mt-2 grid grid-cols-2 gap-3"><label>From<input type="time" className="field mt-1" value={s.quietFrom} onChange={(e) => e.target.value && set({ quietFrom: e.target.value })} /></label><label>Until<input type="time" className="field mt-1" value={s.quietTo} onChange={(e) => e.target.value && set({ quietTo: e.target.value })} /></label></div>}

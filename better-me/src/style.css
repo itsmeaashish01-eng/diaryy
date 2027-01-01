@@ -1,0 +1,92 @@
+@import 'tailwindcss';
+
+/* Midnight navy, warm cream, sage, a little gold. Headings use New York, the
+   serif already on iPhone and Mac; text uses San Francisco. Nothing is
+   downloaded, so type looks native and works offline. */
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif;
+  --font-serif: ui-serif, 'New York', 'Iowan Old Style', Georgia, 'Times New Roman', serif;
+  --color-bg: var(--bg); --color-card: var(--card); --color-well: var(--well); --color-line: var(--line);
+  --color-ink: var(--ink); --color-soft: var(--soft); --color-sage: var(--sage); --color-sagetext: var(--sagetext);
+  --color-gold: var(--gold); --color-goldtext: var(--goldtext); --color-navy: var(--navy); --color-cream: #f7f1e5;
+}
+:root {
+  color-scheme: light;
+  --bg: #f5efe3; --card: #fdf9f1; --well: #ece4d4; --line: #dfd5c1;
+  --ink: #16233c; --soft: #59627a; --sage: #6c8f76; --sagetext: #3f624b;
+  --gold: #c39a4e; --goldtext: #7d5c1c; --navy: #14223c;
+  --h1: #cddacb; --h2: #a3bfa6; --h3: #6c8f76; --h4: #3f624b;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0b1424; --card: #131f35; --well: #1c2a44; --line: #2a3a57;
+  --ink: #f2eadb; --soft: #a5aec0; --sage: #86ab90; --sagetext: #a9c9b0;
+  --gold: #d2ab62; --goldtext: #dfbf82; --navy: #1a2a48;
+  --h1: #2c4440; --h2: #47695a; --h3: #6c9479; --h4: #a9c9b0;
+}
+
+html { background: var(--bg); -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink); font: 400 17px/1.5 var(--font-sans);
+  -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent; overscroll-behavior-y: none;
+}
+button { cursor: pointer; touch-action: manipulation; }
+h1, h2, h3, .serif { font-family: var(--font-serif); font-weight: 500; letter-spacing: -0.012em; text-wrap: balance; }
+h1 { font-size: 33px; line-height: 1.14; }
+h2 { font-size: 23px; line-height: 1.25; }
+h3 { font-size: 19px; line-height: 1.3; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+/* 16px or more, or iOS zooms the page when a field is tapped. */
+.field {
+  display: block; width: 100%; box-sizing: border-box; background: var(--well); color: var(--ink); border: 1px solid transparent;
+  border-radius: 14px; padding: 12px 14px; font: inherit; line-height: 1.45; resize: none; appearance: none; min-height: 48px;
+}
+.field::placeholder { color: var(--soft); opacity: 1; }
+.field:focus { outline: none; border-color: var(--sage); }
+.field.big { font-family: var(--font-serif); font-size: 21px; }
+input[type='date'].field, input[type='time'].field { min-width: 0; }
+
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 18px; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 20px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--card); color: var(--ink); font: 500 16px/1.2 var(--font-sans); transition: transform .12s, opacity .2s;
+}
+.btn:active { transform: scale(.975); }
+.btn:disabled { opacity: .45; }
+.btn.main { background: var(--navy); color: #f7f1e5; border-color: transparent; }
+:root[data-theme='dark'] .btn.main { background: var(--gold); color: #0b1424; }
+.btn.gold { background: #d8b36a; color: #14223c; border-color: transparent; }
+.btn.ghost { background: none; border-color: transparent; color: var(--soft); }
+.btn.small { min-height: 40px; padding: 0 14px; font-size: 15px; }
+.link { background: none; border: 0; padding: 10px 0; min-height: 44px; font: 500 16px/1.3 var(--font-sans); color: var(--sagetext); }
+.chip {
+  min-height: 44px; padding: 0 15px; border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--ink);
+  font: 400 15px/1.2 var(--font-sans); white-space: nowrap; transition: background .2s, color .2s;
+}
+.chip[aria-pressed='true'], .chip[aria-selected='true'], .chip[aria-checked='true'] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.num { font-variant-numeric: tabular-nums; }
+.scroll-x { overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.scroll-x::-webkit-scrollbar { display: none; }
+
+.tick { flex: none; width: 27px; height: 27px; border-radius: 50%; border: 1.5px solid var(--soft); display: grid; place-items: center; transition: background .25s, border-color .25s; }
+.tick svg { stroke-dasharray: 20; stroke-dashoffset: 20; transition: stroke-dashoffset .3s .08s; }
+[aria-checked='true'] > .tick { background: var(--sage); border-color: var(--sage); }
+[aria-checked='true'] > .tick svg { stroke-dashoffset: 0; }
+[aria-checked='mixed'] > .tick { border-color: var(--sage); background: linear-gradient(90deg, var(--sage) 50%, transparent 50%); }
+
+.switch { flex: none; width: 51px; height: 31px; border-radius: 99px; background: var(--line); border: 0; position: relative; transition: background .2s; }
+.switch::before { content: ''; position: absolute; inset: -8px; }
+.switch::after { content: ''; position: absolute; top: 2px; left: 2px; width: 27px; height: 27px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px #0003; transition: transform .2s; }
+.switch[aria-checked='true'] { background: var(--sage); }
+.switch[aria-checked='true']::after { transform: translateX(20px); }
+
+@keyframes rise { from { opacity: 0; transform: translateY(10px); } }
+@keyframes sheet { from { transform: translateY(100%); } }
+@keyframes fade { from { opacity: 0; } }
+.rise { animation: rise .45s cubic-bezier(.2, .7, .2, 1) both; }
+.sheet { animation: sheet .32s cubic-bezier(.2, .8, .2, 1); }
+.fade { animation: fade .25s; }
+@keyframes glow { 0%, 100% { opacity: .0; } 40% { opacity: .55; } }
+.glow { animation: glow 1.8s ease-out; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

@@ -1,0 +1,78 @@
+# Better Me is the one app here with a build step, so it gets its own
+# workflow rather than slowing down checks.yml for everything else.
+#
+# Every change to better-me/ is type-checked, tested and built. On main it is
+# then deployed to Cloudflare, once two repository secrets exist (Settings →
+# Secrets and variables → Actions): CLOUDFLARE_API_TOKEN and
+# CLOUDFLARE_ACCOUNT_ID. Without them the deploy step says so and passes.
+# better-me/README.md has the steps.
+
+name: Better Me
+
+on:
+  push:
+    branches: ["**"]
+    paths: ["better-me/**", ".github/workflows/better-me.yml"]
+  pull_request:
+    paths: ["better-me/**", ".github/workflows/better-me.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: better-me
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: better-me/package-lock.json
+      - run: npm ci
+      - run: npm run build
+      - run: npm test
+      # The real Worker and database, with a pretend push service.
+      - run: npm run e2e -- server
+
+  deploy:
+    needs: test
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    # Two deploys at once could race on creating the database.
+    concurrency:
+      group: better-me-deploy
+      cancel-in-progress: false
+    defaults:
+      run:
+        working-directory: better-me
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - id: ready
+        working-directory: .
+        run: |
+          if [ -n "$CLOUDFLARE_API_TOKEN" ] && [ -n "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "yes=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::Not deployed: add the CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID secrets first. See better-me/README.md."
+          fi
+      - if: steps.ready.outputs.yes
+        uses: actions/checkout@v4
+      - if: steps.ready.outputs.yes
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: better-me/package-lock.json
+      - if: steps.ready.outputs.yes
+        run: npm ci
+      - if: steps.ready.outputs.yes
+        run: npm run deploy

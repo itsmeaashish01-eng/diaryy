@@ -6,9 +6,10 @@ Project rules live here, in one place, so both agents follow the same ones.
 
 ## What this is
 
-A personal diary and four companion apps, all static pages. No build
-step, no server, and no `package.json` at the root: open an `index.html`
-and it runs.
+A personal diary and its companion apps. All but one are static pages: no
+build step, no server, and no `package.json` at the root; open an
+`index.html` and it runs. The exception is `better-me/`, which is a built
+React app with a server.
 
 | Path | What it is |
 |---|---|
@@ -17,7 +18,8 @@ and it runs.
 | `agents/` | Small watchers that GitHub Actions runs hourly. See `agents/README.md` |
 | `guide/` | RoamGuide, a travel planner that installs as a web app. See `guide/README.md` |
 | `evidence/` | Evidence Desk: capture a clinical answer or paper, get a summary, decision tree and graded reading list. See `evidence/README.md` |
-| `guide/ios-app/` | The Capacitor wrapper for the App Store, and the only place with npm dependencies |
+| `better-me/` | Better Me: daily reflection, habits, planner and push reminders. React, TypeScript and a Cloudflare Worker. See `better-me/README.md` |
+| `guide/ios-app/` | The Capacitor wrapper for the App Store. With `better-me/`, the only places with npm dependencies |
 
 Read the README of the app you're changing before you change it. They
 explain decisions that look like mistakes from the outside.
@@ -35,6 +37,13 @@ node agents/runner.mjs --validate
 for f in agents/runner.mjs agents/selftest.mjs agents/core/*.mjs agents/types/*.mjs agents/app.js script.js guide/selftest.mjs guide/js/*.js evidence/selftest.mjs evidence/js/*.js; do node --check "$f"; done
 ```
 
+If you changed `better-me/`, run its checks too. They need Node 22 and
+`npm ci`, and CI runs them from `.github/workflows/better-me.yml`:
+
+```bash
+cd better-me && npm run build && npm test && npm run e2e -- server
+```
+
 The diary and `tracker/` have no test suite. Check a change there by
 opening the page.
 
@@ -43,7 +52,9 @@ opening the page.
 - **No dependencies, no build.** Plain browser JavaScript and Node ES
   modules. Call APIs with `fetch` rather than an SDK; `agents/core/brain.mjs`
   calls the Claude API over raw HTTP for this reason. Don't add a
-  `package.json` outside `guide/ios-app/`.
+  `package.json` outside `guide/ios-app/` and `better-me/`. The owner asked
+  for React, TypeScript and Tailwind in `better-me/`; that doesn't extend to
+  the other apps.
 - **Browser scripts hang off a global**: `window.PT` in `tracker/`,
   `window.RG` in `guide/`, `window.EV` in `evidence/`. The `<script>` order in each `index.html` matters.
 - **Each file opens with a header comment** saying what it is, and comments
@@ -66,6 +77,9 @@ opening the page.
 - **Don't weaken the agents' safety guards.** Agent definitions must not be
   able to run programs or fetch from loopback or private addresses. See
   "Safety" in `agents/README.md`.
+- **Keep the `better-me/` journal unreadable to the server.** Entries are
+  encrypted on the device. Don't send them to an AI service, add analytics,
+  or log them.
 - **No secrets in files.** Keys such as `ANTHROPIC_API_KEY` and `NTFY_TOPIC`
   are GitHub Actions secrets.
 

@@ -2,14 +2,21 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1798803915906,
-      "lastOk": 1798803915906,
+      "lastRun": 1798834986134,
+      "lastOk": 1798834986134,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "3 of 20 items match /claude|anthropic|llm|agent/",
+      "lastLine": "1 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
       "events": [
+        {
+          "t": 1798821510000,
+          "level": "notable",
+          "title": "Newer Claude seems more willing to implement user tracking",
+          "detail": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 145 # Comments: 43",
+          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+        },
         {
           "t": 1798756382000,
           "level": "notable",
@@ -422,21 +429,14 @@
           "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
           "detail": "Article URL: https://metr.org/blog/2026-12-22-anthropic-control-assessment/ Comments URL: https://news.ycombinator.com/item?id=51019266 Points: 144 # Comments: 103",
           "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
-        },
-        {
-          "t": 1797985683000,
-          "level": "notable",
-          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-          "detail": "On December 8, the page said:> What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.https://web.archive.org/web/20261208220914/https://www.cloud...By December 15 (the next archive.org snapshot), that sent",
-          "url": "https://news.ycombinator.com/item?id=51016411"
         }
       ],
       "notifiedAt": {},
       "memo": {}
     },
     "claude-code-releases": {
-      "lastRun": 1798803916332,
-      "lastOk": 1798803916332,
+      "lastRun": 1798834986490,
+      "lastOk": 1798834986490,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "latest is anthropics/claude-code v2.1.358",
@@ -4300,11 +4300,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1798803917104,
-      "lastOk": 1798803917104,
+      "lastRun": 1798834987145,
+      "lastOk": 1798834987145,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,474 (+3.1%) · excludes S&P 500 ETF",
+      "lastLine": "$2,450 (+2.1%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -5790,9 +5790,27 @@
         {
           "t": 1798803917104,
           "v": 2474.3
+        },
+        {
+          "t": 1798834987145,
+          "v": 2450.4
         }
       ],
       "events": [
+        {
+          "t": 1798834987135,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1798834987136,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1798803917095,
           "level": "notable",
@@ -6198,31 +6216,25 @@
           "title": "Couldn't price S&P 500 ETF",
           "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
           "url": ""
-        },
-        {
-          "t": 1798068442111,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
-        },
-        {
-          "t": 1798068442111,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 49486
+          "BTC": 49008
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1798834987146,
+      "ran": 3,
+      "skipped": 7,
+      "failed": 0,
+      "notified": 0,
+      "held": 13
+    },
     {
       "t": 1798803917105,
       "ran": 6,
@@ -7814,14 +7826,6 @@
       "failed": 0,
       "notified": 0,
       "held": 26
-    },
-    {
-      "t": 1793281111602,
-      "ran": 3,
-      "skipped": 7,
-      "failed": 0,
-      "notified": 0,
-      "held": 13
     }
   ]
 }

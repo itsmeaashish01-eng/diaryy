@@ -2,14 +2,49 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1798754818727,
-      "lastOk": 1798754818727,
+      "lastRun": 1798772902010,
+      "lastOk": 1798772902010,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "2 of 20 items match /claude|anthropic|llm|agent/",
+      "lastLine": "5 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
       "events": [
+        {
+          "t": 1798770439000,
+          "level": "notable",
+          "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+          "detail": "Article URL: https://pathguided.com/reports/workhorses Comments URL: https://news.ycombinator.com/item?id=51141956 Points: 7 # Comments: 0",
+          "url": "https://pathguided.com/reports/workhorses"
+        },
+        {
+          "t": 1798770331000,
+          "level": "notable",
+          "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+          "detail": "Article URL: https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider Comments URL: https://news.ycombinator.com/item?id=51141937 Points: 7 # Comments: 1",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+        },
+        {
+          "t": 1798766685000,
+          "level": "notable",
+          "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+          "detail": "Article URL: https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling Comments URL: https://news.ycombinator.com/item?id=51141363 Points: 9 # Comments: 0",
+          "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling"
+        },
+        {
+          "t": 1798756382000,
+          "level": "notable",
+          "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+          "detail": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / ",
+          "url": "https://news.ycombinator.com/item?id=51139671"
+        },
+        {
+          "t": 1798754700000,
+          "level": "notable",
+          "title": "Ask HN: Good Alternatives to Claude?",
+          "detail": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, wi",
+          "url": "https://news.ycombinator.com/item?id=51139409"
+        },
         {
           "t": 1798751555000,
           "level": "notable",
@@ -394,41 +429,6 @@
           "title": "Anthropic's Crypto-Notes",
           "detail": "Article URL: https://github.com/anthropics/crypto-notes Comments URL: https://news.ycombinator.com/item?id=51012335 Points: 83 # Comments: 37",
           "url": "https://github.com/anthropics/crypto-notes"
-        },
-        {
-          "t": 1797962400000,
-          "level": "notable",
-          "title": "Anthropic is speedrunning the \"trust\" problem",
-          "detail": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI and split by the founders.“Claude” has become both a household and professional term, and for most of the modern era with their custom harnes",
-          "url": "https://news.ycombinator.com/item?id=51010557"
-        },
-        {
-          "t": 1797960092000,
-          "level": "notable",
-          "title": "Claude Opus 5.6 requires data retention by default",
-          "detail": "Article URL: https://claude.com/changelog/claude-opus-5-6-data-retention Comments URL: https://news.ycombinator.com/item?id=51009951 Points: 576 # Comments: 252",
-          "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
-        },
-        {
-          "t": 1797924878000,
-          "level": "notable",
-          "title": "I'm canceling my Anthropic Max subscription",
-          "detail": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 195 # Comments: 21",
-          "url": "https://news.ycombinator.com/item?id=51002983"
-        },
-        {
-          "t": 1797924088000,
-          "level": "notable",
-          "title": "Ask HN: Where did you move to from Claude Code",
-          "detail": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.With the recent guardrails changes, I no longer trust the model to write secure code.Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use?Thank",
-          "url": "https://news.ycombinator.com/item?id=51002896"
-        },
-        {
-          "t": 1797919514000,
-          "level": "notable",
-          "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-          "detail": "Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27 Comments URL: https://news.ycombinator.com/item?id=51002442 Points: 492 # Comments: 139",
-          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
         }
       ],
       "notifiedAt": {},
@@ -4288,11 +4288,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1798754819813,
-      "lastOk": 1798754819813,
+      "lastRun": 1798772902741,
+      "lastOk": 1798772902741,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,470 (+2.9%) · excludes S&P 500 ETF",
+      "lastLine": "$2,466 (+2.8%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -5770,9 +5770,27 @@
         {
           "t": 1798754819813,
           "v": 2469.55
+        },
+        {
+          "t": 1798772902742,
+          "v": 2466.3
         }
       ],
       "events": [
+        {
+          "t": 1798772902728,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1798772902728,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1798754819803,
           "level": "notable",
@@ -6178,31 +6196,25 @@
           "title": "Couldn't price S&P 500 ETF",
           "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
           "url": ""
-        },
-        {
-          "t": 1798022839213,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
-        },
-        {
-          "t": 1798022839213,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 49391
+          "BTC": 49326
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1798772902742,
+      "ran": 2,
+      "skipped": 8,
+      "failed": 0,
+      "notified": 0,
+      "held": 7
+    },
     {
       "t": 1798754819813,
       "ran": 3,
@@ -7794,14 +7806,6 @@
       "failed": 0,
       "notified": 0,
       "held": 26
-    },
-    {
-      "t": 1793233190411,
-      "ran": 3,
-      "skipped": 7,
-      "failed": 0,
-      "notified": 0,
-      "held": 14
     }
   ]
 }

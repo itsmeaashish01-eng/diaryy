@@ -4,13 +4,14 @@
 // what protects the data on disk.
 
 import { b64u, unb64u } from './crypto.ts';
+import { ls } from './ls.ts';
 import { getMeta, setMeta } from './store.ts';
 
 const LAST = 'bm-active';
 export const GRACE_MS = 2 * 60_000;
 export const lockOn = () => !!getMeta('lock');
-export const markActive = () => localStorage.setItem(LAST, String(Date.now()));
-export const shouldLock = () => lockOn() && Date.now() - Number(localStorage.getItem(LAST) ?? 0) > GRACE_MS;
+export const markActive = () => ls.set(LAST, String(Date.now()));
+export const shouldLock = () => lockOn() && Date.now() - Number(ls.get(LAST) ?? 0) > GRACE_MS;
 
 export async function lockAvailable() {
   return !!window.PublicKeyCredential && (await PublicKeyCredential.isUserVerifyingPlatformAuthenticatorAvailable().catch(() => false));

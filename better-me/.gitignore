@@ -4,3 +4,4 @@ dist/
 .dev.vars
 e2e/shots/
 wrangler.deploy.jsonc
+dist-claude/

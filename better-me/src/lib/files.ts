@@ -1,13 +1,22 @@
 // Getting your data out, and back in. All of it happens on the device.
 
-import { addDays, range } from '../../shared/time.ts';
+import { addDays, range, weekday } from '../../shared/time.ts';
 import { ALL_EVENING, DAY_TYPES, type DayType } from './content.ts';
-import { day, dayType, END, habits, habitValue, mood, overnight, readMinutes, START, today } from './domain.ts';
+import { day, dayType, END, habits, habitValue, mood, overnight, readMinutes, reminders, START, today } from './domain.ts';
 import { reviewAnswers } from './stats.ts';
+import { CLAUDE, capability } from './claude.ts';
 import { absorb, allDocs, field, rows, type Fields } from './store.ts';
 
 /** The share sheet on a phone, a download elsewhere. */
 export async function save(name: string, type: string, data: string | Blob): Promise<boolean> {
+  if (CLAUDE) {
+    const d = await capability('downloads');
+    if (!d) throw new Error('Saving files isn’t available here. Open this page in the Claude app or at claude.ai.');
+    try { await d.save({ filename: name, data }); return true; } catch (e) {
+      if ((e as { code?: string }).code === 'declined') return false;
+      throw new Error('The file couldn’t be saved. Try again in a moment, or from a computer.');
+    }
+  }
   const file = new File([data], name, { type });
   if (matchMedia('(pointer: coarse)').matches && navigator.canShare?.({ files: [file] })) {
     try { await navigator.share({ files: [file] }); return true; } catch (e) { if ((e as Error).name === 'AbortError') return false; }
@@ -51,6 +60,24 @@ export const journalCsv = () => csv([['Date', 'Kind', 'Prompt', 'Entry'],
   ...rows('pod:').map((r) => [r.date, 'Podcast', [r.show, r.episode].filter(Boolean).join(': '), r.learned]),
   ...rows('note:').map((r) => [r.date, r.kind, r.title, r.text]),
   ...rows('week:').flatMap((r) => reviewAnswers(r.id.slice(5)).map((x) => [r.id.slice(5), 'Weekly review', x.q, x.a]))]);
+
+/**
+ * The daily reminders as repeating calendar alerts, for the edition inside
+ * Claude, which can't send notifications. The phone's own calendar can, and
+ * snoozes them too. It can't know what you've already finished.
+ */
+export function remindersIcs() {
+  const d8 = (d: string) => d.replace(/-/g, ''), stamp = new Date().toISOString().replace(/[-:]|\.\d+/g, '');
+  const esc = (t: string) => t.replace(/([\\;,])/g, '\\$1').replace(/\r?\n/g, ' ');
+  const start = today() > START ? today() : START, out = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Better Me//EN', 'CALSCALE:GREGORIAN'];
+  for (const r of reminders().filter((x) => x.enabled)) {
+    const first = range(start, addDays(start, 6)).find((d) => !r.days || r.days.includes(weekday(d)))!;
+    out.push('BEGIN:VEVENT', `UID:reminder-${r.id}@better-me`, `DTSTAMP:${stamp}`, `DTSTART:${d8(first)}T${r.time.replace(':', '')}00`, 'DURATION:PT5M',
+      `RRULE:FREQ=${r.days && r.days.length < 7 ? 'WEEKLY;BYDAY=' + r.days.map((x) => ['SU', 'MO', 'TU', 'WE', 'TH', 'FR', 'SA'][x]).join(',') : 'DAILY'};UNTIL=${d8(END)}T235959`,
+      `SUMMARY:${esc(r.body || r.title)}`, 'TRANSP:TRANSPARENT', 'BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${esc(r.body || r.title)}`, 'TRIGGER:PT0S', 'END:VALARM', 'END:VEVENT');
+  }
+  return [...out, 'END:VCALENDAR'].join('\r\n') + '\r\n';
+}
 
 /** The planner as a standard calendar file: call, leave and events. */
 export function icsFile() {

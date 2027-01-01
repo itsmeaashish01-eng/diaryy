@@ -9,6 +9,7 @@
   "scripts": {
     "check": "tsc --noEmit -p . && tsc --noEmit -p worker",
     "build": "npm run check && vite build",
+    "build:claude": "npm run check && vite build --mode claude",
     "dev": "npm run build && npm run db:local && wrangler dev --test-scheduled --port 8787",
     "db:local": "wrangler d1 migrations apply better-me --local",
     "test": "vitest run",

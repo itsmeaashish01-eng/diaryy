@@ -7,6 +7,20 @@ It installs from Safari to the Home Screen and also works on a Mac.
 React, TypeScript and Tailwind, with one Cloudflare Worker serving the app,
 the API, the database and the every-minute reminder job.
 
+## The edition inside Claude
+
+`npm run build:claude` makes the whole app into one page, `dist-claude/index.html`,
+which Claude can host privately as an artifact. No Cloudflare account is needed.
+`src/lib/claude.ts` answers the API's requests from the page's own database, with
+the same encryption, so Claude stores the journal but can't read it.
+
+It can't send notifications, lock with Face ID or open offline. Its Reminders
+screen saves the reminders as a calendar file instead. To move between editions,
+use Profile → Full backup (JSON) in one and Restore in the other.
+
+The page needs these capabilities declared: `db`, `user`, `downloads`,
+`dictation`, and `ui` with `claims: "all"`.
+
 ## Put it online
 
 You need a free [Cloudflare](https://dash.cloudflare.com/sign-up) account.
@@ -111,7 +125,8 @@ npm run e2e -- server          # the real Worker and database
 NODE_PATH=$(npm root -g) npm run e2e   # everything; needs Playwright + Chromium
 ```
 
-`npm run e2e` uses whatever is in `dist/`, so run `npm run build` first.
+`npm run e2e` uses whatever is in `dist/`, so run `npm run build` and
+`npm run build:claude` first.
 
 | Path | What it is |
 |---|---|

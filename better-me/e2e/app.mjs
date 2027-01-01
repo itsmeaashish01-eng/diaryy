@@ -171,8 +171,7 @@ try {
   t.ok('JSON, CSV and PDF all export', JSON.parse(backup).records.length > 5 && csvj.includes(SECRET) && csvh.includes('Floss') && pdf.subarray(0, 5).toString() === '%PDF-' && pdf.length > 20_000, [backup.length, csvj.length, csvh.length, pdf.length]);
 
   console.log('leaving and coming back');
-  p.on('dialog', (d) => d.accept());
-  await synced(p); await p.getByRole('button', { name: 'Sign out', exact: true }).click(); await p.getByText('A year of becoming').waitFor();
+  await synced(p); await p.getByRole('button', { name: 'Sign out', exact: true }).click(); await p.getByRole('dialog').getByRole('button', { name: 'Sign out', exact: true }).click(); await p.getByText('A year of becoming').waitFor();
   const left = await p.evaluate(() => new Promise((ok) => { const r = indexedDB.open('better-me'); r.onsuccess = () => { const q = r.result.transaction('docs').objectStore('docs').count(); q.onsuccess = () => ok(q.result); }; }));
   t.eq('signing out clears the device', left, 0);
   await p.getByRole('button', { name: 'Sign in' }).click(); await p.getByRole('button', { name: 'Forgot password' }).click();

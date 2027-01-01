@@ -5,7 +5,7 @@ import { settings } from './lib/domain.ts';
 import { lockOn, markActive, shouldLock } from './lib/lock.ts';
 import { getMeta, storageFailing, useStore } from './lib/store.ts';
 import { account, localOnly, startSync, syncState, watchSync } from './lib/sync.ts';
-import { go, Icon, Toasts, useRoute } from './ui/kit.tsx';
+import { Asks, go, Icon, Toasts, useRoute } from './ui/kit.tsx';
 import { Habits } from './screens/Habits.tsx';
 import { Evening, Morning, Weekly } from './screens/Flows.tsx';
 import { Journal, JournalDay } from './screens/Journal.tsx';
@@ -54,9 +54,9 @@ export function App() {
     return () => { clearInterval(t); clearInterval(alive); document.removeEventListener('visibilitychange', vis); };
   }, [locked]);
 
-  if (locked && lockOn()) return <LockScreen onOpen={() => setLocked(false)} />;
-  if (!ready) return <><Welcome /><Toasts /></>;
-  return <><Shell /><Toasts /></>;
+  if (locked && lockOn()) return <><LockScreen onOpen={() => setLocked(false)} /><Asks /><Toasts /></>;
+  if (!ready) return <><Welcome /><Asks /><Toasts /></>;
+  return <><Shell /><Asks /><Toasts /></>;
 }
 
 function Shell() {

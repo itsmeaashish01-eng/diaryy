@@ -1,6 +1,7 @@
 // Talks to the server: account, encrypted sync, push registration.
 // Nothing in the app waits for this file; offline, it simply tries later.
 
+import { CLAUDE, claudeApi } from './claude.ts';
 import { createDataKey, fromPassword, fromRecovery, newRecoveryCode, newSalt, openJson, opaqueId, rewrap, sealJson, unwrap, type DataKeys } from './crypto.ts';
 import { absorb, acknowledge, allDocs, getMeta, resetRevs, setMeta, whenDirty, wipe } from './store.ts';
 import { reminderPayload } from './reminderPayload.ts';
@@ -8,6 +9,9 @@ import { reminderPayload } from './reminderPayload.ts';
 export class ApiError extends Error { constructor(public status: number, m: string) { super(m); } }
 
 export async function api<T = any>(path: string, body?: unknown, method = body === undefined ? 'GET' : 'POST'): Promise<T> {
+  if (CLAUDE) {
+    try { return await claudeApi(path, body, method); } catch (e) { throw typeof (e as any)?.status === 'number' ? new ApiError((e as any).status, (e as Error).message) : e; }
+  }
   let res: Response;
   try {
     res = await fetch('/api' + path, {

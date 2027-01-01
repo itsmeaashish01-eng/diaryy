@@ -14,7 +14,8 @@ const fmt = (d: string, o: Intl.DateTimeFormatOptions = { weekday: 'long', month
 const NAVY = '#14223c', CREAM = '#f7f1e5', GOLD = '#b88f45', SAGE = '#6c8f76', SOFT = '#5d6579', WELL = '#ece4d4';
 const W = 148, H = 210, M = 18; // A5: the size of a journal
 
-const b64 = async (url: string) => { const r = await fetch(url); if (!r.ok) throw new Error('A font couldn’t be loaded. Try again in a moment.'); const b = new Uint8Array(await r.arrayBuffer()); let s = ''; for (let i = 0; i < b.length; i += 8192) s += String.fromCharCode(...b.subarray(i, i + 8192)); return btoa(s); };
+// Inside Claude the fonts are part of the page, and fetch() can't read data: addresses there.
+const b64 = async (url: string) => { if (url.startsWith('data:')) return url.slice(url.indexOf(',') + 1); const r = await fetch(url); if (!r.ok) throw new Error('A font couldn’t be loaded. Try again in a moment.'); const b = new Uint8Array(await r.arrayBuffer()); let s = ''; for (let i = 0; i < b.length; i += 8192) s += String.fromCharCode(...b.subarray(i, i + 8192)); return btoa(s); };
 
 class Book {
   y = M; missing = false;

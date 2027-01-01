@@ -6,6 +6,8 @@
 // Mac both survive.
 
 import { useSyncExternalStore } from 'react';
+import { CLAUDE } from './claude.ts';
+import { ls } from './ls.ts';
 
 export type Value = string | number | boolean | null | Value[] | { [k: string]: Value };
 export type Fields = Record<string, [Value, number]>;
@@ -30,7 +32,13 @@ export async function openStore() {
     r.onupgradeneeded = () => { r.result.createObjectStore('docs', { keyPath: 'id' }); r.result.createObjectStore('meta'); };
     r.onsuccess = () => ok(r.result);
     r.onerror = () => no(r.error);
+  }).catch((e) => {
+    // A frame inside Claude may be refused storage. The copy that lasts is
+    // the synced one there, so carry on in memory. Anywhere else, stop.
+    if (!CLAUDE) throw e;
+    return null;
   });
+  if (!db) return;
   await reload();
   await replay();
   channel?.addEventListener('message', () => { void reload(); });
@@ -55,14 +63,12 @@ const changed = () => { version++; listeners.forEach((l) => l()); };
 // exactly when the last sentence gets saved. So each change is also noted in
 // localStorage, which is immediate, until the real write is confirmed.
 const NOTE = 'bm-unsaved:';
-const local = typeof localStorage === 'undefined' ? null : localStorage;
-const note = (d: Doc) => { try { local?.setItem(NOTE + d.id, JSON.stringify(d.f)); } catch { /* full: the main write still runs */ } };
-const unnote = (d: Doc) => { if (docs.get(d.id)?.f === d.f) local?.removeItem(NOTE + d.id); };
+const note = (d: Doc) => { try { ls.set(NOTE + d.id, JSON.stringify(d.f)); } catch { /* full: the main write still runs */ } };
+const unnote = (d: Doc) => { if (docs.get(d.id)?.f === d.f) ls.remove(NOTE + d.id); };
 async function replay() {
-  if (!local) return;
-  for (const k of Object.keys(local).filter((x) => x.startsWith(NOTE))) {
-    try { await absorb([{ id: k.slice(NOTE.length), f: JSON.parse(local.getItem(k)!), rev: 0 }]); } catch { continue; }
-    local.removeItem(k);
+  for (const k of ls.keys().filter((x) => x.startsWith(NOTE))) {
+    try { await absorb([{ id: k.slice(NOTE.length), f: JSON.parse(ls.get(k)!), rev: 0 }]); } catch { continue; }
+    ls.remove(k);
   }
 }
 
@@ -70,6 +76,7 @@ let failing = false;
 export const storageFailing = () => failing;
 
 function persist(list: Doc[]) {
+  if (!db) return Promise.resolve();
   return new Promise<void>((ok, no) => {
     const tx = db!.transaction('docs', 'readwrite');
     for (const d of list) tx.objectStore('docs').put(d);
@@ -81,6 +88,7 @@ function persist(list: Doc[]) {
 export const getMeta = <T>(k: string): T | undefined => meta.get(k);
 export async function setMeta(k: string, v: unknown) {
   if (v === undefined) meta.delete(k); else meta.set(k, v);
+  if (!db) { changed(); return; }
   const s = db!.transaction('meta', 'readwrite').objectStore('meta');
   if (v === undefined) await wrap(s.delete(k)); else await wrap(s.put(v, k));
   changed();
@@ -169,6 +177,7 @@ export async function absorb(list: { id: string; f: Fields; rev: number }[]) {
     out.push(d);
   }
   if (out.length) { changed(); await persist(out); }
+  if (out.some((d) => d.dirty)) onDirty(); // from a backup, or merged: others need it
 }
 
 /** The server has this exact version. Edits made meanwhile stay queued. */
@@ -188,7 +197,8 @@ export async function resetRevs(ids?: string[]) {
 
 export async function wipe() {
   docs.clear(); meta.clear();
-  if (local) for (const k of Object.keys(local).filter((x) => x.startsWith('bm-'))) local.removeItem(k);
+  for (const k of ls.keys().filter((x) => x.startsWith('bm-'))) ls.remove(k);
+  if (!db) { changed(); return; }
   const tx = db!.transaction(['docs', 'meta'], 'readwrite');
   tx.objectStore('docs').clear(); tx.objectStore('meta').clear();
   await new Promise<void>((ok) => { tx.oncomplete = () => ok(); });

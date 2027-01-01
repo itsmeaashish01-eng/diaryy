@@ -39,9 +39,31 @@ function serviceWorker(): Plugin {
   };
 }
 
-export default defineConfig({
-  plugins: [react(), tailwind(), splash(), serviceWorker()],
+/** The edition for Claude is one self-contained page: its frame has no install, no service worker and no files of ours. */
+function onePage(): Plugin {
+  const about = 'A private daily companion for 2027, with morning and evening check-ins, habits, a reading timer, a journal, a full-year planner and calendar, and weekly, monthly and yearly reviews. Entries are encrypted in the page with the reader’s own password. Calm navy, cream and sage design for phone and computer. Also: habit tracker, diary, reflection app.';
+  return {
+    name: 'one-page', enforce: 'post',
+    transformIndexHtml: { order: 'pre', handler: (html) => html.replace(/\s*<link [^>]*>/g, '').replace('<!--splash-->', '').replace('</title>', `</title>\n    <meta name="claude:search" content="${about}" />`) },
+    generateBundle(_, bundle) {
+      const html = bundle['index.html'] as any, js = Object.values(bundle).filter((f) => f.type === 'chunk'), css = Object.values(bundle).filter((f) => f.fileName.endsWith('.css')) as any[];
+      if (js.length !== 1) throw new Error('expected a single script');
+      // Vite fills in its preload marks after this runs; with one file there is nothing to preload.
+      // Functions as replacements, because the code itself contains "$&".
+      html.source = String(html.source).replace(/\s*<(script|link)[^>]*(assets\/)[^>]*>(<\/script>)?/g, '')
+        .replace('</head>', () => `<style>${css.map((c) => c.source).join('')}</style>\n  </head>`)
+        .replace('</body>', () => `<script type="module">${(js[0] as any).code.replace(/__VITE_PRELOAD__\w*/g, 'void 0').replace(/<\/script/gi, '<\\/script').replace(/<!--/g, '<\\!--')}</script>\n  </body>`);
+      for (const f of Object.keys(bundle)) if (f !== 'index.html') delete bundle[f];
+    },
+  };
+}
+
+export default defineConfig(({ mode }) => ({
+  plugins: [react(), tailwind(), ...(mode === 'claude' ? [onePage()] : [splash(), serviceWorker()])],
+  ...(mode === 'claude' ? { publicDir: false as const } : {}),
   // jsPDF's HTML and SVG renderers are never used here, and weigh 400 kB.
   resolve: { alias: Object.fromEntries(['html2canvas', 'dompurify', 'canvg'].map((m) => [m, new URL('./src/lib/empty.ts', import.meta.url).pathname])) },
-  build: { target: 'es2022', assetsInlineLimit: 0, chunkSizeWarningLimit: 700 },
-});
+  build: mode === 'claude'
+    ? { target: 'es2022', outDir: 'dist-claude', assetsInlineLimit: 10_000_000, chunkSizeWarningLimit: 4000, rolldownOptions: { output: { codeSplitting: false } } }
+    : { target: 'es2022', assetsInlineLimit: 0, chunkSizeWarningLimit: 700 },
+}));

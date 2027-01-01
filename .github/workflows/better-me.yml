@@ -36,6 +36,7 @@ jobs:
           cache-dependency-path: better-me/package-lock.json
       - run: npm ci
       - run: npm run build
+      - run: npx vite build --mode claude
       - run: npm test
       # The real Worker and database, with a pretend push service.
       - run: npm run e2e -- server

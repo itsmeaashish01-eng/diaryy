@@ -1,6 +1,7 @@
 // The small pieces every screen is made from.
 
 import { useCallback, useEffect, useId, useRef, useState, type ReactNode } from 'react';
+import { CLAUDE, capability } from '../lib/claude.ts';
 import { patientHint } from '../lib/domain.ts';
 import { field, put, useStore } from '../lib/store.ts';
 
@@ -96,7 +97,29 @@ export function Text({ id, k, label, placeholder, rows = 1, big, voice = true, i
   );
 }
 
-function useDictation(onText: (t: string) => void) {
+let claudeMic: any = null;
+if (CLAUDE) void capability('dictation').then((d) => { claudeMic = d; });
+
+/** Claude's own dictation, where its page offers one. Phones have the keyboard's microphone. */
+function useClaudeDictation(onText: (t: string) => void) {
+  const [on, setOn] = useState(false), [error, setError] = useState('');
+  const cb = useRef(onText), off = useRef<(() => void)[]>([]);
+  cb.current = onText;
+  const end = () => { off.current.forEach((f) => f?.()); off.current = []; setOn(false); };
+  useEffect(() => () => { if (off.current.length) { off.current.forEach((f) => f?.()); void claudeMic?.stop?.(); } }, []);
+  const toggle = () => {
+    if (on) { void Promise.resolve(claudeMic.stop()).finally(end); return; }
+    setError('');
+    const started = claudeMic.start(); // first, straight from the tap
+    off.current = [claudeMic.onFinal((e: any) => cb.current(String(e.text).trim())), claudeMic.onState((e: any) => { if (e.state === 'idle' && e.reason) end(); })];
+    setOn(true);
+    Promise.resolve(started).catch(() => { end(); setError('Dictation isn’t available here. The microphone on your keyboard works everywhere.'); });
+  };
+  return { ok: !!claudeMic, on, toggle, error };
+}
+const useDictation = CLAUDE ? useClaudeDictation : useBrowserDictation;
+
+function useBrowserDictation(onText: (t: string) => void) {
   const SR = (window as any).SpeechRecognition ?? (window as any).webkitSpeechRecognition;
   const [on, setOn] = useState(false), [error, setError] = useState('');
   const rec = useRef<any>(null), cb = useRef(onText);
@@ -187,6 +210,17 @@ export function Toasts() {
         {t.text}{t.undo && <button className="min-h-11 font-semibold underline underline-offset-4" onClick={() => { t.undo!(); set(null); }}>Undo</button>}</div>}
     </div>
   );
+}
+
+// A question with two answers. Browsers' own confirm() is blocked inside Claude.
+type Asked = { text: string; yes: string; answer: (v: boolean) => void };
+let showAsk: (a: Asked | null) => void = () => {};
+export const ask = (text: string, yes: string) => new Promise<boolean>((answer) => showAsk({ text, yes, answer }));
+export function Asks() {
+  const [a, set] = useState<Asked | null>(null);
+  showAsk = set;
+  const end = (v: boolean) => { a!.answer(v); set(null); };
+  return a && <Sheet title="Are you sure?" onClose={() => end(false)}><p className="mb-5">{a.text}</p><div className="grid gap-2"><button className="btn main" onClick={() => end(true)}>{a.yes}</button><button className="btn" onClick={() => end(false)}>Cancel</button></div></Sheet>;
 }
 
 export function useAsync() {

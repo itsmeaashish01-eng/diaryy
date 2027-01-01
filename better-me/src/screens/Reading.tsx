@@ -1,5 +1,6 @@
 // The reading timer, and the log of what was read and heard.
 
+import { ls } from '../lib/ls.ts';
 import { useEffect, useState, type ReactNode } from 'react';
 import { daysLeft, hours, summarize } from '../lib/stats.ts';
 import { dayOfYear, END, pods, readMinutes, reads, readTarget, settings, START, today } from '../lib/domain.ts';
@@ -11,8 +12,8 @@ import { Card, Chips, Empty, flushAll, Head, Icon, Line, Sheet, short, Switch, T
 // phone is locked or the app is closed.
 interface Timer { started: number | null; banked: number; date: string }
 const KEY = 'bm-timer';
-const load = (): Timer | null => { try { return JSON.parse(localStorage.getItem(KEY) ?? 'null'); } catch { return null; } };
-const store = (t: Timer | null) => (t ? localStorage.setItem(KEY, JSON.stringify(t)) : localStorage.removeItem(KEY));
+const load = (): Timer | null => { try { return JSON.parse(ls.get(KEY) ?? 'null'); } catch { return null; } };
+const store = (t: Timer | null) => (t ? ls.set(KEY, JSON.stringify(t)) : ls.remove(KEY));
 const elapsed = (t: Timer | null) => (t ? t.banked + (t.started ? Date.now() - t.started : 0) : 0);
 
 const KINDS: [string, string][] = [['book', 'Book'], ['article', 'Article or guideline'], ['topic', 'Topic']];

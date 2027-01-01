@@ -3,10 +3,11 @@
 import { useEffect, useState, type FormEvent } from 'react';
 import { DEFAULT_HABITS } from '../lib/content.ts';
 import { habits, settings } from '../lib/domain.ts';
+import { CLAUDE } from '../lib/claude.ts';
 import { unlock } from '../lib/lock.ts';
 import { put, setMeta } from '../lib/store.ts';
 import { account, api, checkPassword, enablePush, isIOS, isStandalone, login, logout, recover, register } from '../lib/sync.ts';
-import { Check, Icon, Problem, useAsync } from '../ui/kit.tsx';
+import { ask, Check, Icon, Problem, useAsync } from '../ui/kit.tsx';
 
 export const Horizon = ({ className = '' }: { className?: string }) => (
   <svg viewBox="0 0 120 70" className={className} aria-hidden fill="none" strokeLinecap="round">
@@ -32,19 +33,19 @@ export function Welcome() {
             <h1 className="text-[40px]">A year of becoming, one day at a time.</h1>
             <p className="mt-4 text-soft">Two minutes in the morning, two at night. Your journal is encrypted on this device before it’s stored anywhere else.</p>
             <div className="mt-8 grid gap-3">
-              {srv?.signupOpen !== false && <button className="btn main" onClick={() => setStep('create')}>Create my account</button>}
-              <button className={`btn ${srv?.signupOpen === false ? 'main' : ''}`} onClick={() => setStep('signin')}>Sign in</button>
-              <button className="link" onClick={async () => { await setMeta('localOnly', true); setStep('habits'); }}>Use without an account</button>
+              {srv?.signupOpen !== false && <button className="btn main" onClick={() => setStep('create')}>{CLAUDE ? 'Begin my journal' : 'Create my account'}</button>}
+              <button className={`btn ${srv?.signupOpen === false ? 'main' : ''}`} onClick={() => setStep('signin')}>{CLAUDE ? 'Open my journal' : 'Sign in'}</button>
+              {!CLAUDE && <button className="link" onClick={async () => { await setMeta('localOnly', true); setStep('habits'); }}>Use without an account</button>}
             </div>
-            <p className="mt-1 text-sm text-soft">Without an account, everything stays on this one device, and there are no reminders or syncing. You can add one later.</p>
+            <p className="mt-1 text-sm text-soft">{CLAUDE ? 'It’s kept in your private space in Claude, locked with a password only you know. Claude can’t read it.' : 'Without an account, everything stays on this one device, and there are no reminders or syncing. You can add one later.'}</p>
           </>
         )}
         {(step === 'create' || step === 'signin' || step === 'recover') && (
           <AccountForm mode={step} needsCode={!!srv?.needsCode} onMode={setStep} onBack={() => setStep('hello')}
-            onMade={(m) => { setMade(m); setStep('code'); }} onIn={() => setStep('push')} />
+            onMade={(m) => { setMade(m); setStep('code'); }} onIn={() => (CLAUDE ? done() : setStep('push'))} />
         )}
         {step === 'code' && made && <SaveCode made={made} onDone={() => setStep('habits')} />}
-        {step === 'habits' && <PickCore onDone={() => (account() ? setStep('push') : done())} />}
+        {step === 'habits' && <PickCore onDone={() => (account() && !CLAUDE ? setStep('push') : done())} />}
         {step === 'push' && <AskPush onDone={done} />}
       </div>
     </main>
@@ -56,7 +57,7 @@ export function AccountForm({ mode, needsCode, onMode, onBack, onMade, onIn }: {
   onMade: (m: { recovery: string; finish: () => Promise<void> }) => void; onIn: () => void;
 }) {
   const { busy, error, run, setError } = useAsync();
-  const [email, setEmail] = useState(account()?.email ?? ''), [pw, setPw] = useState(''), [code, setCode] = useState(''), [name, setName] = useState(settings().name);
+  const [email, setEmail] = useState(CLAUDE ? 'claude' : account()?.email ?? ''), [pw, setPw] = useState(''), [code, setCode] = useState(''), [name, setName] = useState(settings().name);
   const submit = (e: FormEvent) => {
     e.preventDefault();
     if (mode !== 'signin' && pw.length < 10) { setError('Use at least ten characters. A short sentence is easy to remember and hard to guess.'); return; }
@@ -67,21 +68,21 @@ export function AccountForm({ mode, needsCode, onMode, onBack, onMade, onIn }: {
   };
   return (
     <form onSubmit={submit}>
-      <h1>{mode === 'create' ? 'Create your account' : mode === 'signin' ? 'Welcome back' : 'Use your recovery code'}</h1>
+      <h1>{mode === 'create' ? (CLAUDE ? 'Choose a password' : 'Create your account') : mode === 'signin' ? 'Welcome back' : 'Use your recovery code'}</h1>
       {mode === 'create' && <p className="mt-3 text-soft">Your password is also the key to your journal. It never leaves this device, so nobody can reset it for you. You’ll get a recovery code next.</p>}
       <div className="mt-6 grid gap-4">
         {mode === 'create' && <label>First name<input className="field mt-1" value={name} onChange={(e) => setName(e.target.value)} autoComplete="given-name" /></label>}
-        <label>Email<input className="field mt-1" type="email" required value={email} onChange={(e) => setEmail(e.target.value)} autoComplete="username" autoCapitalize="none" /></label>
+        {!CLAUDE && <label>Email<input className="field mt-1" type="email" required value={email} onChange={(e) => setEmail(e.target.value)} autoComplete="username" autoCapitalize="none" /></label>}
         {mode === 'recover' && <label>Recovery code<input className="field mt-1" required value={code} onChange={(e) => setCode(e.target.value)} autoCapitalize="characters" autoComplete="off" /></label>}
         <label>{mode === 'recover' ? 'New password' : 'Password'}<input className="field mt-1" type="password" required value={pw} onChange={(e) => setPw(e.target.value)} autoComplete={mode === 'signin' ? 'current-password' : 'new-password'} /></label>
         {mode === 'create' && needsCode && <label>Sign-up code<input className="field mt-1" required value={code} onChange={(e) => setCode(e.target.value)} autoComplete="off" /></label>}
       </div>
       <Problem>{error}</Problem>
-      <button className="btn main mt-5 w-full" disabled={busy}>{busy ? 'One moment…' : mode === 'create' ? 'Create account' : mode === 'signin' ? 'Sign in' : 'Set new password'}</button>
+      <button className="btn main mt-5 w-full" disabled={busy}>{busy ? 'One moment…' : mode === 'create' ? (CLAUDE ? 'Continue' : 'Create account') : mode === 'signin' ? (CLAUDE ? 'Open' : 'Sign in') : 'Set new password'}</button>
       <div className="mt-2 flex justify-between">
         {onBack ? <button type="button" className="link" onClick={onBack}>Back</button> : <span />}
         {mode === 'signin' && <button type="button" className="link" onClick={() => onMode('recover')}>Forgot password</button>}
-        {mode === 'recover' && <button type="button" className="link" onClick={() => onMode('signin')}>Sign in instead</button>}
+        {mode === 'recover' && <button type="button" className="link" onClick={() => onMode('signin')}>{CLAUDE ? 'Use my password' : 'Sign in instead'}</button>}
       </div>
     </form>
   );
@@ -166,7 +167,7 @@ export function LockScreen({ onOpen }: { onOpen: () => void }) {
           <button className="btn mt-3 w-full" disabled={busy}>Open</button>
         </form>
       )}
-      {asking && <button className="link" onClick={() => { if (confirm('Sign out and remove the journal from this device? Anything not yet synced will be lost.')) void logout().then(onOpen); }}>Sign out of this device</button>}
+      {asking && <button className="link" onClick={async () => { if (await ask('Sign out and remove the journal from this device? Anything not yet synced will be lost.', 'Sign out')) void logout().then(onOpen); }}>Sign out of this device</button>}
     </main>
   );
 }

@@ -2,14 +2,28 @@
   "version": 1,
   "agents": {
     "hn-ai": {
-      "lastRun": 1798853558598,
-      "lastOk": 1798853558598,
+      "lastRun": 1798878236076,
+      "lastOk": 1798878236076,
       "errorCount": 0,
       "lastError": null,
       "lastLine": "2 of 20 items match /claude|anthropic|llm|agent/",
       "seen": [],
       "metrics": [],
       "events": [
+        {
+          "t": 1798852487000,
+          "level": "notable",
+          "title": "2026 in LLMs: The year of tools in a loop",
+          "detail": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 210 # Comments: 100",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+        },
+        {
+          "t": 1798821510000,
+          "level": "notable",
+          "title": "Newer Claude seems more willing to implement user tracking",
+          "detail": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 298 # Comments: 107",
+          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+        },
         {
           "t": 1798821510000,
           "level": "notable",
@@ -415,30 +429,19 @@
           "title": "Anthropic's \"shadow company\" of AI agents",
           "detail": "Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/ Comments URL: https://news.ycombinator.com/item?id=51028795 Points: 77 # Comments: 58",
           "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/"
-        },
-        {
-          "t": 1798055785000,
-          "level": "notable",
-          "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-          "detail": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 92 # Comments: 49",
-          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
-        },
-        {
-          "t": 1798053981000,
-          "level": "notable",
-          "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-          "detail": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is.Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in cha",
-          "url": "https://news.ycombinator.com/item?id=51027707"
         }
       ],
       "notifiedAt": {},
       "memo": {}
     },
     "claude-code-releases": {
-      "lastRun": 1798834986490,
+      "lastRun": 1798878236081,
       "lastOk": 1798834986490,
-      "errorCount": 0,
-      "lastError": null,
+      "errorCount": 1,
+      "lastError": {
+        "message": "\"api.github.com\" resolves to a private address — refusing",
+        "t": 1798878236081
+      },
       "lastLine": "latest is anthropics/claude-code v2.1.358",
       "seen": [],
       "metrics": [],
@@ -4312,11 +4315,11 @@
       }
     },
     "portfolio": {
-      "lastRun": 1798853559141,
-      "lastOk": 1798853559141,
+      "lastRun": 1798878236935,
+      "lastOk": 1798878236935,
       "errorCount": 0,
       "lastError": null,
-      "lastLine": "$2,354 (-1.9%) · excludes S&P 500 ETF",
+      "lastLine": "$2,346 (-2.3%) · excludes S&P 500 ETF",
       "seen": [],
       "metrics": [
         {
@@ -5810,9 +5813,27 @@
         {
           "t": 1798853559141,
           "v": 2353.8
+        },
+        {
+          "t": 1798878236936,
+          "v": 2345.65
         }
       ],
       "events": [
+        {
+          "t": 1798878236921,
+          "level": "notable",
+          "title": "Bitcoin is 90.0 points over target",
+          "detail": "100.0% of the USD side, target 10%.",
+          "url": ""
+        },
+        {
+          "t": 1798878236922,
+          "level": "notable",
+          "title": "Couldn't price S&P 500 ETF",
+          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
+          "url": ""
+        },
         {
           "t": 1798853559127,
           "level": "notable",
@@ -6218,31 +6239,25 @@
           "title": "Couldn't price S&P 500 ETF",
           "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
           "url": ""
-        },
-        {
-          "t": 1798113200530,
-          "level": "notable",
-          "title": "Bitcoin is 90.0 points over target",
-          "detail": "100.0% of the USD side, target 10%.",
-          "url": ""
-        },
-        {
-          "t": 1798113200531,
-          "level": "notable",
-          "title": "Couldn't price S&P 500 ETF",
-          "detail": "HTTP 404 Not Found\nThe total below leaves it out, so it is lower than your real position.",
-          "url": ""
         }
       ],
       "notifiedAt": {},
       "memo": {
         "prices": {
-          "BTC": 47076
+          "BTC": 46913
         }
       }
     }
   },
   "runs": [
+    {
+      "t": 1798878236936,
+      "ran": 2,
+      "skipped": 7,
+      "failed": 1,
+      "notified": 0,
+      "held": 4
+    },
     {
       "t": 1798853559142,
       "ran": 5,
@@ -7834,14 +7849,6 @@
       "failed": 1,
       "notified": 0,
       "held": 12
-    },
-    {
-      "t": 1793319263463,
-      "ran": 2,
-      "skipped": 8,
-      "failed": 0,
-      "notified": 0,
-      "held": 6
     }
   ]
 }
